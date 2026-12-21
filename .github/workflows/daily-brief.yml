@@ -1,0 +1,52 @@
+name: Daily Brief
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: '强制重新生成当日早报（会再次调用 API）'
+        type: boolean
+        required: false
+        default: false
+
+concurrency:
+  group: daily-brief
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 生成每日早报
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          QQ_EMAIL: ${{ secrets.QQ_EMAIL }}
+          QQ_AUTH_CODE: ${{ secrets.QQ_AUTH_CODE }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://akulamatata1985.github.io/daily-brief/' }}
+          FORCE_RUN: ${{ inputs.force }}
+        run: python3 generate_brief.py
+
+      - name: 提交网页和释放记录
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/ data/ma_released.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: publish daily brief"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
