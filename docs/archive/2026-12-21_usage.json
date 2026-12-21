@@ -2,54 +2,54 @@
   "sections": {
     "一、AI 与科技前沿": {
       "model": "gpt-6.3-astra",
-      "input": 43719,
-      "cached": 0,
-      "output": 1987,
-      "reasoning": 616,
-      "web_search": 7,
+      "input": 50197,
+      "cached": 4312,
+      "output": 2080,
+      "reasoning": 723,
+      "web_search": 8,
       "attempts": 1,
-      "seconds": 49.48
+      "seconds": 49.61
     },
     "二、国内要闻与商业": {
       "model": "gpt-6.3-astra",
-      "input": 45040,
+      "input": 44273,
       "cached": 0,
-      "output": 2140,
-      "reasoning": 651,
-      "web_search": 9,
+      "output": 2301,
+      "reasoning": 752,
+      "web_search": 7,
       "attempts": 1,
-      "seconds": 43.55
+      "seconds": 50.3
     },
     "三、国际要闻": {
       "model": "gpt-6.3-astra",
-      "input": 46199,
-      "cached": 4312,
-      "output": 2367,
-      "reasoning": 803,
+      "input": 44715,
+      "cached": 0,
+      "output": 2199,
+      "reasoning": 655,
       "web_search": 8,
       "attempts": 1,
-      "seconds": 54.3
+      "seconds": 53.51
     },
     "四、足球头条": {
       "model": "gpt-6.2-sol",
-      "input": 67323,
+      "input": 80277,
       "cached": 0,
-      "output": 3244,
-      "reasoning": 1195,
-      "web_search": 8,
+      "output": 3700,
+      "reasoning": 1689,
+      "web_search": 10,
       "attempts": 1,
-      "seconds": 63.35
+      "seconds": 77.96
     },
     "五、深度长文": {
       "model": "gpt-6.3-astra",
-      "input": 27634,
+      "input": 29548,
       "cached": 4312,
-      "output": 1174,
-      "reasoning": 361,
+      "output": 1235,
+      "reasoning": 368,
       "web_search": 4,
       "attempts": 1,
-      "seconds": 28.33
+      "seconds": 33.26
     }
   },
-  "total_seconds": 63.36
+  "total_seconds": 77.96
 }
