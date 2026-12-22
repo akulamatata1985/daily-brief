@@ -1,0 +1,55 @@
+{
+  "sections": {
+    "一、AI 与科技前沿": {
+      "model": "gpt-6.2-sol",
+      "input": 63811,
+      "cached": 0,
+      "output": 2615,
+      "reasoning": 1260,
+      "web_search": 8,
+      "attempts": 1,
+      "seconds": 48.42
+    },
+    "二、国内要闻与商业": {
+      "model": "gpt-6.2-sol",
+      "input": 73609,
+      "cached": 4312,
+      "output": 3249,
+      "reasoning": 1654,
+      "web_search": 9,
+      "attempts": 1,
+      "seconds": 54.49
+    },
+    "三、国际要闻": {
+      "model": "gpt-6.2-sol",
+      "input": 52915,
+      "cached": 4312,
+      "output": 2430,
+      "reasoning": 874,
+      "web_search": 6,
+      "attempts": 1,
+      "seconds": 43.72
+    },
+    "四、足球头条": {
+      "model": "gpt-6.2-sol",
+      "input": 53428,
+      "cached": 0,
+      "output": 2779,
+      "reasoning": 1329,
+      "web_search": 6,
+      "attempts": 1,
+      "seconds": 50.33
+    },
+    "五、深度长文": {
+      "model": "gpt-6.3-astra",
+      "input": 28812,
+      "cached": 0,
+      "output": 1185,
+      "reasoning": 319,
+      "web_search": 4,
+      "attempts": 1,
+      "seconds": 32.79
+    }
+  },
+  "total_seconds": 54.5
+}

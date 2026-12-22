@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-22",
+  "sections": {
+    "一、AI 与科技前沿": [
+      {
+        "date": "12-21",
+        "source": "安索罗匹克官方博客",
+        "is_en": true,
+        "title": "Claude Opus 5.6 与 Sonnet 5.6 发布：单价不变，推理不可关闭",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "summary": "安索罗匹克推出两款第五代更新模型，维持各自前代的接口单价，并将新一代 Sonnet 设为免费用户的默认模型。",
+        "detail": "官方仓库编码基准中，Opus 5.6 得分57.6%，Sonnet 5.6 得分52.1%；两款模型均不能关闭推理。Sonnet 单价虽没涨，但在 Claude Code 默认档的任务成本约增一成。\n日常修改可先用 Sonnet 低推理档，复杂重构与图表分析再交给 Opus，并用自家回归测试核对提升。",
+        "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
+      },
+      {
+        "date": "12-21",
+        "source": "OpenAI 官方博客",
+        "is_en": true,
+        "title": "OpenAI 启动 Voyager，向少数机构试点开放 GPT-Ada",
+        "url": "https://openai.com/index/voyager/",
+        "summary": "OpenAI 通过 Voyager 向少数合作机构提供 GPT-Ada，并公布其参与开发内部 JavaScript 引擎的案例。",
+        "detail": "一名 Codex 工程师借助 GPT-Ada 在两天内做出引擎初版，约70个智能体同时工作，累计投入约3000个智能体小时。案例展示了并行开发能力，但两天不等于低成本，也不是独立评测。\n普通用户暂无公开入口；拟申请试点的团队宜先准备明确规格、测试集和算力预算。",
+        "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png"
+      },
+      {
+        "date": "12-21",
+        "source": "谷歌 Antigravity 官方博客",
+        "is_en": true,
+        "title": "谷歌推出 Antigravity 手机端，可发起云任务并审阅代码差异",
+        "url": "https://antigravity.google/blog/antigravity-mobile/",
+        "summary": "谷歌发布安卓与苹果移动端，可用手机发起云端编码任务、查看逐行改动，也能接管已配对电脑上的工作会话。",
+        "detail": "云端模式在谷歌托管的隔离环境中执行，合上电脑也能继续；远控模式则把构建留在已配对的工作站。手机可查看测试结果、批注计划并批准关键操作，但欧洲经济区、英国和瑞士暂未上线。\n可先连接测试仓库，派发一项小改动，再通过通知打开差异页，核对测试结果后决定是否批准。",
+        "image": "https://antigravity.google/og/blog/antigravity-mobile.jpg?v=50ece920d7"
+      },
+      {
+        "date": "12-21",
+        "source": "数据营",
+        "is_en": true,
+        "title": "Gemini Helium 对比 Opus 5.5：综合同分，仓库编码仍有差距",
+        "url": "https://www.datacamp.com/blog/gemini-helium-vs-claude-opus-5-5",
+        "summary": "同一独立基准中，两款模型的最高档综合得分持平，谷歌模型单题成本约为对手三成，但仓库编码得分更低。",
+        "detail": "数据营汇总的独立基准显示，两者最高档均为55分，单题成本分别为3.80和12.22美元；仓库编码得分分别为40.2%和46.9%。这些数字只代表该测试，且对手是上一代 Opus。\n可先用 Gemini 跑批量整理和跨应用流程，复杂改码再用自家仓库对照测试。",
+        "image": ""
+      },
+      {
+        "date": "12-21",
+        "source": "AREX 研究",
+        "is_en": false,
+        "title": "Perplexity 支持导入 Claude Code 与 Codex 会话、技能和连接配置",
+        "url": "https://www.arex-research.com/articles/9ef6227c-0ac0-4e72-9aa0-da4c6f3e8634",
+        "summary": "Perplexity 新增迁移入口，可选择导入两款编码工具的历史会话、技能和远程工具连接配置，免去手工重建。",
+        "detail": "在命令行运行 `perplexity computer import`，或在 Mac 应用设置里打开导入，可先查看清单再勾选。旧对话会成为带原始记录的新会话，但钩子和自定义子智能体不会迁移。\n建议先做不写入的预览，只导入确有用途的技能，再核对会话是否含私密信息，并逐个检查连接权限。",
+        "image": "https://www.arex-research.com/api/reports/assets/topics/9ef6227c-0ac0-4e72-9aa0-da4c6f3e8634/ee5ad7da0cafaa71ef7e64a30cc3e7731f644739d44b89b6e223cab5e72c2190/import-preview.jpg"
+      },
+      {
+        "date": "12-21",
+        "source": "液态人工智能官方博客",
+        "is_en": true,
+        "title": "Liquid AI 发布 DFlash2 草稿模型，加速端侧文本与视觉生成",
+        "url": "https://www.liquid.ai/blog/lfm3-dflash2",
+        "summary": "液态人工智能为两款四位量化模型发布配套草稿模型，分别加速端侧文本和视觉语言生成，并开放苹果芯片参考引擎。",
+        "detail": "厂商按推荐设置实测，苹果 M5 Max 的文本解码为每秒1353个词元，Galaxy S26 Ultra 为178个。这是特定硬件的解码速度，不代表首字延迟，也不能直接外推到旧设备。\n可按模型卡用参考引擎对照测同一批输入；算力较少的 M4 可先试官方提供的 DSpark。",
+        "image": "https://www.liquid.ai/og/og-default.jpg"
+      }
+    ],
+    "二、国内要闻与商业": [
+      {
+        "date": "12-21",
+        "source": "世界银行",
+        "is_en": true,
+        "title": "世界银行预计中国经济2026年增长4.5%，2027年放缓至4.3%",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/12/21/investing-in-people-to-unlock-demand-and-opportunity-china-economic-update",
+        "summary": "世界银行发布中国经济简报，预计中国经济今明两年分别增长4.5%和4.3%，出口增速趋缓与房地产调整将拖累增长。",
+        "detail": "高技术投资和出口推动三季度增长回升，但房价下行和就业市场偏弱仍压制家庭支出。世行预计2028年增速进一步放缓至4.2%，并建议加强公共服务和社会保障，以减轻家庭的预防性储蓄压力；地方财政改革则关系到这些支出能否持续。",
+        "image": "https://www.worldbank.org/default-meta-image.png?width=1200&format=pjpg&optimize=medium"
+      },
+      {
+        "date": "12-21",
+        "source": "北京日报",
+        "is_en": false,
+        "title": "年内最后一次LPR公布，两个期限连续19个月不变",
+        "url": "https://xinwen.bjd.com.cn/content/5b16573ae4b02a9fe2d558f9/s6b288a6fe4b039a8e2f50f03.html",
+        "summary": "全国银行间同业拆借中心公布年内最后一次报价，1年期和5年期以上LPR分别维持在3.00%和3.50%，连续19个月未变。",
+        "detail": "央行11月将主要政策利率从7天期逆回购切换到隔夜逆回购，期限变化并非降息；隔夜操作利率维持在1.25%，银行净息差也限制了主动压低报价的空间。基准未动不等于实际贷款利率不降，11月新发企业贷款平均利率约2.9%，同比低约20个基点。",
+        "image": ""
+      },
+      {
+        "date": "12-20",
+        "source": "香港文汇报",
+        "is_en": false,
+        "title": "韩文秀明确化债节点：融资平台2027年6月底前退出，地方隐性债务2028年底前清零",
+        "url": "https://www.wenweipo.com/s/202612/20/AP6b278a0fe4b028ec0198d022.html",
+        "summary": "韩文秀在中国经济年会上表示，地方政府融资平台须在2027年6月底前退出，地方政府隐性债务须在2028年底前清零。",
+        "detail": "两个时点分别对应融资主体转型和存量风险化解，平台退出并不等于原有债务同步结清。韩文秀提出，要落实一揽子化债方案，防止新增隐性债务、虚假化债和变相举债，并完善平台退出后的金融支持。后续要看平台能否靠自身经营现金流承接债务。",
+        "image": "https://dw-media.wenweipo.com/dams/wwpproduct/image/202612/20/6b278752e4b08bfc2108693f1.jpg"
+      },
+      {
+        "date": "12-21",
+        "source": "澎湃新闻",
+        "is_en": false,
+        "title": "易居企业控股债转股生效，计划债权人合计持股近七成",
+        "url": "https://m.thepaper.cn/newsDetail_forward_34755065",
+        "summary": "易居企业控股重组正式生效，公司发行约40.75亿股计划股份以落实债转股，周忻持股比例被稀释至7.09%。",
+        "detail": "方案不安排现金兑付，相关票据和可换股票据按计划注销，计划债权人合计获得约69.97%的股份。对这家房地产渠道服务商而言，债转股减轻了到期现金偿付压力，但不能替代经营复苏；债权人能收回多少，转而取决于公司未来的股权价值。",
+        "image": "https://imgpai.thepaper.cn/newpai/image/media/1797858489611_WdysBz_1797858489611.png"
+      },
+      {
+        "date": "12-20",
+        "source": "新华财经",
+        "is_en": false,
+        "title": "国家数据基础设施行动计划征求意见，拟于2030年形成全国体系",
+        "url": "https://www.cnfin.com/hg-lb/detail/20261220/4511513_1.html",
+        "summary": "国家数据局公布行动计划征求意见稿，拟到2028年推进重点行业试点和标准建设，到2030年初步形成功能完备的国家数据基础设施体系。",
+        "detail": "意见稿提出改造技术标准、业务流程和服务接口，并探索算力、数据与模型一体化供给，为人工智能提供高质量数据。先试点、再推广的安排意味着，建设成效不只看新增算力和存储，还要看不同行业的数据能否按统一规则接入，以及应用能否复制。",
+        "image": ""
+      },
+      {
+        "date": "12-21",
+        "source": "澎湃新闻",
+        "is_en": false,
+        "title": "智飞生物提前结束与葛兰素史克的带状疱疹疫苗合作",
+        "url": "https://m.thepaper.cn/newsDetail_forward_34754892",
+        "summary": "智飞生物与葛兰素史克同意提前终止原拟延续至2034年的带状疱疹疫苗独家经销合作，过渡安排自2027年元旦生效。",
+        "detail": "该产品占智飞生物今年前三季度未经审计收入的33.47%。切换后，上药科园贸易负责进口和分销，葛兰素史克直接负责推广，原先由代理商承担的职能由此拆分。智飞虽已推进同类自研产品，但仍处于早期临床阶段，短期内难以补上代理收入。",
+        "image": "https://imgpai.thepaper.cn/newpai/image/media/1797856603023_nxQKFw_1797856603023.png"
+      },
+      {
+        "date": "12-21",
+        "source": "剑桥科技",
+        "is_en": false,
+        "title": "剑桥科技调整苏州鼎芯入股条款，30%价款与营收和保供挂钩",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-21/1225735528.PDF#page=1",
+        "summary": "剑桥科技拟受让苏州鼎芯20%股权，约定总价仍为15.2亿元，但将附条件支付的价款提高至4.56亿元。",
+        "detail": "固定对价由13亿元降至10.64亿元，其余分两期支付，分别与苏州鼎芯2027年营收超过12亿元、2028年超过15亿元及履行优先供货约定挂钩。剑桥科技不取得控股权，而是延长保供期限，并让部分收购价款取决于供应商的实际履约。",
+        "image": ""
+      }
+    ],
+    "三、国际要闻": [
+      {
+        "date": "12-21",
+        "source": "卫报",
+        "is_en": true,
+        "title": "美国国会通过先进芯片出口管制法案，待特朗普签署",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+        "summary": "美国众议院一致通过收紧先进人工智能芯片出口管制的法案，参议院此前也已通过，目前尚不清楚特朗普是否会签署。",
+        "detail": "围绕英伟达芯片是否经第三国流入中国的争议，促使美国两党推动收紧管制。法案要求商务部在批准特定芯片出口许可前至少十五天向国会提交材料，并加强企业对芯片流向的追踪。\n中国外交部批评美方滥用出口管制，称将采取措施维护中企权益。若法案生效，芯片企业将面临更严格的客户审查和追踪要求。",
+        "image": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=85a24b35c548c5738b1c351e2519e93b"
+      },
+      {
+        "date": "12-22",
+        "source": "中国新闻网",
+        "is_en": false,
+        "title": "联合国安理会推荐波拉德代理秘书长，正式继任者仍未选出",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752671.shtml",
+        "summary": "联合国安理会通过决议，建议联大任命副秘书长波拉德代理秘书长两个月，填补古特雷斯年底卸任后的领导空缺。",
+        "detail": "古特雷斯将于十二月三十一日结束第二个任期，安理会自七月以来举行十一轮意向性投票，仍未能就正式继任者达成一致。\n安理会二十一日通过第2846号决议，建议由主管管理战略、政策和合规事务的波拉德代理至明年二月底。联大仍须批准，且决议明确不考虑任命她为下一任正式秘书长。",
+        "image": ""
+      },
+      {
+        "date": "12-21",
+        "source": "时代周刊",
+        "is_en": true,
+        "title": "以色列新总理艾森科特将首晤特朗普，伊朗居议程首位",
+        "url": "https://time.com/article/2026/12/21/what-to-expect-from-trump-s-first-meeting-with-israel-s-new-prime-minister/",
+        "summary": "以色列新总理艾森科特定于当地时间二十二日在佛州首次会晤特朗普，他已确认伊朗将是这场会谈的首要议题。",
+        "detail": "艾森科特十二月十日接替内塔尼亚胡，此次将赴海湖庄园与特朗普举行就任后首次面对面会谈。艾森科特会前重申，以色列将阻止伊朗获得核武器。\n加沙停火后续以及执行陷入停滞的黎巴嫩停火安排，也可能进入议程。对新政府而言，此行是检验能否在伊朗和加沙问题上与华盛顿协调立场的机会。",
+        "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc4e25028887916ca/6b29a1ea4701314becdea11a/GettyImages-2310091505.jpg?branch=production&width=1024&quality=75&auto=webp&crop=16:9"
+      },
+      {
+        "date": "12-21",
+        "source": "新华网",
+        "is_en": false,
+        "title": "伊拉克中央政府与库尔德自治区就北部口岸联合管理达成协议",
+        "url": "https://www.news.cn/world/20261221/555fdd2171f64a779bfd1303585f6366/c.html",
+        "summary": "伊拉克中央政府与库尔德自治区同意设立联合指挥协调中心，共管北部边境口岸，具体运作办法将由技术委员会拟定。",
+        "detail": "伊拉克北部石油走私案曝光后，总理扎伊迪要求加强对库区油田和口岸的管控，库区拒绝，联邦边防部队随后关闭了通往叙利亚和伊朗的两个口岸。\n伊拉克总理办公室二十日宣布，联合中心将由双方内政部门和部队代表组成，直接向总理汇报。这为缓和口岸争端提供了机制，但并不意味着双方已解决油田控制权之争。",
+        "image": ""
+      },
+      {
+        "date": "12-21",
+        "source": "彭博拉美",
+        "is_en": false,
+        "title": "阿根廷动用对华货币互换额度，获约18亿美元应对偿债压力",
+        "url": "https://www.bloomberglinea.com/latinoamerica/argentina/caputo-suma-dolares-para-enero-y-apela-al-swap-con-china-para-cerrar-el-programa-financiero-2027/",
+        "summary": "阿根廷经济部长卡普托披露，阿方已从对华货币互换的启用额度中获得约十八亿美元，为明年一月偿债筹措资金。",
+        "detail": "米莱政府正筹措美元，以应对明年一月的债务集中到期。卡普托说，中方上周五拨付首笔资金，下一笔预计明年六月到位；阿根廷财政部若要用于偿还本金，须先向本国央行购汇。\n这笔资金有助于缓解近期偿债压力，但并未解决融资难题。阿政府仍在寻求多边机构担保等渠道，以降低明年的融资成本。",
+        "image": "https://www.bloomberglinea.com/resizer/v2/TS4DVL7V3BHCPH3BJWUCRTAQKY.jpeg?auth=16cc4d3474adf44d6f99eb9c7cf377f5b739ba398e149b3c2b597da34802d9d6&width=1200&height=630&quality=80&smart=true"
+      },
+      {
+        "date": "12-22",
+        "source": "西班牙国家报",
+        "is_en": false,
+        "title": "智利铜矿污染首都水源，英美资源集团首席执行官拟赴智利",
+        "url": "https://elpais.com/chile/2026-12-22/el-ceo-global-de-anglo-american-viaja-a-chile-para-reunirse-con-el-gobierno-de-kast-tras-el-desastre-ambiental-en-el-rio-mapocho.html",
+        "summary": "英美资源集团旗下铜矿排放污染圣地亚哥重要水源后，智利已下令矿场暂停运营，集团首席执行官预计本周赴智利。",
+        "detail": "洛斯布龙塞斯铜矿十一月下旬开始出现泄漏，污染物流入马波乔河的一条支流。智利已对圣地亚哥都会区发布卫生警报，环保监管机构传唤了英美资源集团在智利的代理负责人及其他高管。\n总统卡斯特要求采取法律行动追责并索赔。集团首席执行官预计赴智利与政府官员会面，具体日期尚未公布。",
+        "image": "https://imagenes.elpais.com/resizer/v2/OQ2I7NSA6VH6POO6U3FR4DXKKI.jpg?auth=4b7864c55e300fa212808edb332ba92e200457d39beb76f923c9c27fcd476873&width=1200"
+      }
+    ],
+    "四、足球头条": [
+      {
+        "date": "12-21",
+        "source": "西班牙《国家报》",
+        "is_en": false,
+        "title": "阿利松梅开二度，切尔西0比2负于十人维拉",
+        "url": "https://elpais.com/deportes/futbol/2026-12-21/emery-y-el-aston-villa-asaltan-stamford-bridge.html",
+        "summary": "阿利松上半场两度破门，阿斯顿维拉客场2比0击败切尔西，连续12轮英超不败，并反超蓝军升至第七。",
+        "detail": "曼赞比上半场两次助攻阿利松，维拉带着两球优势进入下半场。若昂·戈麦斯随后被罚下，但切尔西的韦尔贝克和若昂·佩德罗先后进球，均经视频回看判定无效。\n维拉拿到3分后以25分升至第七，切尔西仍积23分，跌至第十。",
+        "image": "https://imagenes.elpais.com/resizer/v2/4HTMWPAHFRN7HAT2XEUNIFPI6U.jpg?auth=0ab453a635db412147443028807dfd6fec82f9bc4cad75d2a8ae49384e353c0e&width=1200"
+      },
+      {
+        "date": "12-21",
+        "source": "西班牙塞尔电台",
+        "is_en": false,
+        "title": "国王杯16强赛程敲定：皇马先客战欧罗巴，巴萨次日赴希洪",
+        "url": "https://cadenaser.com/nacional/2026/12/21/el-europa-real-madrid-se-jugara-el-dia-de-reyes-un-dia-antes-el-atletico-de-madrid-y-un-dia-despues-el-barca-en-gijon-cadena-ser/",
+        "summary": "西班牙国王杯公布十六强开球时间，皇马与巴萨将在北京时间明年1月7日和8日凌晨先后客场出战。",
+        "detail": "北京时间2027年1月7日04:00，皇马客战西班牙第三级别球队欧罗巴，两队时隔约百年再度交手。\n1月8日04:00，巴萨在莫利农球场对阵西乙球队希洪竞技。十六强共八场比赛，全部采用单场淘汰制。",
+        "image": "https://cadenaser.com/resizer/v2/XUWOELMSW5HLVOA442JXYBYZ2E.jpg?auth=c2bc3a3ca5279880f2f520be20d9b42bc68a08b69a4402fe7fa4222e94c07e28&quality=70&width=1200&height=675&smart=true"
+      },
+      {
+        "date": "12-20",
+        "source": "曼联官网",
+        "is_en": true,
+        "title": "阿森纳3比2击败曼联，六分领跑，红魔垫底",
+        "url": "https://www.manutd.com/en/news/report-arsenal-v-united-20-dec-2026",
+        "summary": "阿森纳主场3比2击败曼联，将英超榜首优势恢复至6分；布鲁诺·费尔南德斯梅开二度，仍未能阻止曼联垫底。",
+        "detail": "措利斯与因卡皮耶先后破门，布鲁诺·费尔南德斯半场补时罚进点球。哈弗茨第49分钟扩大优势，费尔南德斯随后接拉什福德传中头球追回一球。\n阿森纳增至37分，领先第二名曼城6分；曼联仍积11分，排名末位。",
+        "image": ""
+      },
+      {
+        "date": "12-20",
+        "source": "皇家马德里官网",
+        "is_en": true,
+        "title": "姆巴佩两球一助，皇马3比0客胜拉科鲁尼亚",
+        "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-deportivo-rm-j17-liga-20-12-2026",
+        "summary": "姆巴佩在生日当天打进两球并助攻贝林厄姆，皇马客场3比0击败拉科鲁尼亚，仍落后西甲榜首巴萨8分。",
+        "detail": "姆巴佩第20分钟罚进点球，下半场接居莱尔传球单刀再下一城，随后又在第78分钟助攻贝林厄姆右脚破门。库尔图瓦多次化解主队射门，帮助皇马保住零封。\n皇马拿下年度最后一战，积分升至43分，仍居西甲第二。",
+        "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-LIGA-J17-DEPOR-RM-ALERIA-MBAPPE-BELLINGHAM_AV15805?wid=1200&hei=675"
+      },
+      {
+        "date": "12-20",
+        "source": "AC米兰官网",
+        "is_en": true,
+        "title": "AC米兰官宣：马里奥·希拉左膝手术成功，预计下赛季复出",
+        "url": "https://www.acmilan.com/en/news/articles/media/2026-12-20/official-statement-mario-gila",
+        "summary": "AC米兰确认后卫马里奥·希拉已成功接受左膝手术，将于未来几天开始康复，预计下赛季重返正式比赛。",
+        "detail": "手术在米兰加莱亚齐－圣安布罗焦医院进行，由罗伯托·波佐尼主刀，马尔科·加利和乔瓦尼·拉瓦西奥协助。手术修复了希拉左膝的髌腱，并重建关节囊。米兰确认手术成功，但没有给出具体复出日期，预计他下赛季才能参加正式比赛。",
+        "image": ""
+      },
+      {
+        "date": "12-20",
+        "source": "联合早报",
+        "is_en": false,
+        "title": "拉菲尼亚两射一传，十人巴萨3比0胜皇家社会",
+        "url": "https://www.zaobao.com.sg/news/sports/story20261220-10181268",
+        "summary": "拉菲尼亚开场五分钟内连进两球，坎塞洛再下一城，十人巴萨3比0击败皇家社会，以各项赛事12连胜收官。",
+        "detail": "拉菲尼亚开场33秒接罗德里横传破门，第5分钟直接任意球得分。赫拉德·马丁第38分钟染红，巴萨少打一人，仍在第51分钟由坎塞洛接拉菲尼亚传球远射锁定比分。\n巴萨全取3分，以51分进入西甲冬歇期，领先皇马8分。",
+        "image": "https://cassette.sphdigital.com.sg/image/zaobao/81323f8ad83367474e29342afd908d0a8165e28cf5886d46113eb8afd0904cd6"
+      }
+    ],
+    "五、深度长文": [
+      {
+        "date": "12-21",
+        "source": "技术艺术",
+        "is_en": true,
+        "title": "“答案就是不”：美国人投票反对数据中心之后，接下来会怎样？",
+        "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+        "summary": "美国地方社区抵制已影响逾2600亿美元的数据中心项目，人工智能扩张面临电力成本、环境诉讼与利益分配的多重挑战。",
+        "detail": "美国人工智能产业正在遭遇一种比芯片短缺更难解决的约束：地方社会的许可。中期选举出口民调显示，四分之三的选民反对在所在社区建设数据中心。2026年，公众抵制造成超过2600亿美元的项目受阻，已有41个州的428个地方政府实施建设禁令或暂停措施。\n\n矛盾根源在于投资收益与社会成本的分配失衡。科技企业获得税收优惠，居民却担忧电费上涨、水资源紧张及燃气发电机污染。纽约一个超大型项目因反对声浪被迫将规模削减一半；新泽西州一家开发商因违规安装并运行燃气发电机被罚110万美元。全美尚有44起相关法律纠纷，其中超过半数于今年提起。\n\n反直觉的是，反对数据中心未必意味着反对技术进步。部分社区要求企业承担电网改造费用，甚至按项目成本比例回馈当地。随着两党候选人纷纷承诺加强监管，算力竞争正从资本与工程能力延伸至地方谈判能力，能否让居民分享收益，可能决定下一轮投资的落地速度。",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg"
+      },
+      {
+        "date": "12-18",
+        "source": "技术艺术",
+        "is_en": true,
+        "title": "智能手机早已需要双手操作，宽屏折叠手机终于让这一事实显性化",
+        "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+        "summary": "苹果与三星转向宽屏折叠设计，人体工学研究却发现，消费者早已习惯双手操作，长期主导手机设计的单手假设值得重估。",
+        "detail": "智能手机产业长期围绕单手握持优化产品，但宽屏折叠设备正在打破这一设计传统。苹果采用约1.41比1、接近A4纸的屏幕比例，三星也推出类似形态的折叠手机。相比此前接近正方形的内屏，新比例更适合阅读文档、观看视频，也能直接利用现有平板应用的界面布局。\n\n人体工学研究揭示了背后的历史约束。从苏美尔人的楔形文字泥板到现代手持工具，适合单手握持的器物宽度往往接近两英寸。智能手机屏幕从16比9逐渐拉长至20比9，本质上是在手掌宽度基本不变的前提下扩大显示面积。如今部分折叠设备即使闭合，宽度也已明显超过三英寸。\n\n更值得关注的是，消费者自述与真实行为并不一致。提出拇指操作区域概念的设计研究者后来发现，即使使用小屏手机，人们也会频繁调整握姿，并更擅长点击屏幕中央。宽屏折叠手机的商业机会，可能并非创造新的使用习惯，而是放弃一个长期被产业界高估的设计前提。",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg"
+      }
+    ]
+  },
+  "archive": {
+    "title": "【睡前消息1074】上访要开“进京证”",
+    "date": "2026-07-09",
+    "ep": 1074,
+    "url": "https://github.com/bedtimenews/bedtimenews-archive-contents/blob/main/main/1001-1100/1074.md",
+    "page": "articles/ma_1074.html",
+    "summary": "最新的信访登记工作规定已经生效，如果没有省级单位的文书，国家信访局不会登记。基层干部从此可以松口气，少了很多违法压力。"
+  }
+}
