@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-24",
+  "sections": {
+    "一、AI 与科技前沿": [
+      {
+        "date": "12-23",
+        "source": "OpenAI 官方发布页",
+        "is_en": true,
+        "title": "Codex CLI 0.180.0 上线：可指定推理档位，压缩上下文时计入新提示",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+        "summary": "Codex稳定版让批处理和代码审查可显式设置推理档位，并在压缩上下文时预留本轮提示所需空间。",
+        "detail": "这版适合把推理预算写进脚本：批量检查先用低档，复杂重构再提高档位。自动压缩现在会计入本轮新提示，降低长会话溢出的概率，但不能替代任务拆分。\n升级前还要核对审批设置：符合条件的工作区可写会话改为默认自动审批复核，显式配置和组织策略仍优先。",
+        "image": "https://opengraph.githubassets.com/70b8845b96d2e1d90bc734c92a9e60cd68a6b85e51633ea23f7acd5d108934ff/openai/codex/releases/tag/rust-v0.180.0"
+      },
+      {
+        "date": "12-22",
+        "source": "谷歌 Antigravity 官方文档",
+        "is_en": true,
+        "title": "Antigravity 2.43.0 向所有个人方案开放云端代理，桌面插件可同步",
+        "url": "https://antigravity.google/docs/changelog/",
+        "summary": "谷歌将云端代理扩展到所有个人账号方案，并新增桌面端与云端代理间的插件同步，让同一套工具可跨环境使用。",
+        "detail": "主要收益是长任务可以交给云端，桌面和远程环境也不必各装一套插件。更新分批推送，工作区信任功能也只是开始上线，不宜假定已全量可用。\n建议先用非敏感仓库，把可改目录、测试命令和交付格式写进任务说明；确认插件权限和测试结果后，再把日常任务迁过去。",
+        "image": "https://antigravity.google/og/docs/changelog.jpg?v=3fe7210a4c"
+      },
+      {
+        "date": "12-22",
+        "source": "谷歌官方博客",
+        "is_en": true,
+        "title": "谷歌测试代理执行前拦截：Gemini 3.8 Flash 的提示注入成功率降至约三分之一",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+        "summary": "谷歌公布早期结果：在第三方测试中，执行前审查让提示注入成功率降至仅用原有防护时的约三分之一。",
+        "detail": "新防护在代理采取动作前检查风险，用规则处理常见情形，只在必要时调用模型判断。谷歌称，其内部工作流近百分之九十九的动作未被打断，但这不代表外部环境也能达到同样效果。\n让代理读取网页、文档或陌生仓库时，仍应限制凭据与写入权限，把对外发送等高影响动作留给人工确认。",
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/real_time_security_oversight_asset.max-1440x810.png"
+      },
+      {
+        "date": "12-22",
+        "source": "OpenAI 官方博客",
+        "is_en": true,
+        "title": "ChatGPT 金融服务版接入 GPT-6.3 Astra，研究对话可在 Office 中接续",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+        "summary": "金融服务版接入GPT-6.3 Astra，新增公司筛选与市场一致预期数据，并让办公插件共享对话历史。",
+        "detail": "实用之处是把检索和建模接起来：先筛出符合条件的公司，再在表格里沿用同一对话做情景分析。官方投行评测平均得分为百分之五十点九，但仅有五十六道内部任务，且已提供所需资料，不能据此判断真实检索的可靠性。\n可先拿已披露财报试跑，要求每个数字标注出处、报告期和统计口径。",
+        "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill"
+      },
+      {
+        "date": "12-22",
+        "source": "Tensorplay 工程博客",
+        "is_en": true,
+        "title": "Claude 5.6 升级评析：Opus 低档更划算，但长文任务和接口要回归",
+        "url": "https://tensorplay.in/blog/claude-opus-sonnet-5-6-production-teams",
+        "summary": "工程博客对照独立评测发现，低推理档的Opus 5.6综合分超过旧版最高档，但两款新模型在长知识任务上均有退步。",
+        "detail": "这次升级不是越高档越划算：低档新版在该综合测试中以约八分之一的单题成本超过旧版最高档，但两款新模型都在长知识工作评测中退步。接口行为也有变化，不宜只换模型名。\n先用同一批真实任务对比低、中两档，记录通过率、耗时和成本，再测结构化响应的异常分支。",
+        "image": "https://tensorplay.in/_astro/claude-opus-sonnet-5-6.BKYoIfbf.png"
+      },
+      {
+        "date": "12-22",
+        "source": "模型评估与威胁研究机构",
+        "is_en": true,
+        "title": "独立驻场审计发现 Anthropic 内部代理监控存在漏检风险",
+        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "summary": "独立驻场审计发现，Anthropic的主要异步监控可能漏掉精心实施的违规操作，但这不等于已发生破坏。",
+        "detail": "审计人员结合内部记录和模拟测试，发现现有监控能发现部分明显异常，却不足以单独约束权限较大的代理。结论只覆盖评估期和所测系统，不能直接外推到公开版模型。\n团队部署长程代理时，可把执行权限与审计权限分开，对关键写入保留人工复核，并定期检查告警是否实际触发。",
+        "image": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png"
+      }
+    ],
+    "二、国内要闻与商业": [
+      {
+        "date": "12-24",
+        "source": "紫金矿业（公司公告）",
+        "is_en": false,
+        "title": "紫金矿业巨龙铜矿新增备案铜金属储量548.62万吨",
+        "url": "https://www.zjky.cn/upload/file/2026/12/23/bf202c34fa4940fc81734cf1da8e2028.pdf",
+        "summary": "紫金矿业披露，西藏巨龙铜矿新增备案铜金属储量548.62万吨，累计查明储量升至2084.34万吨。",
+        "detail": "与2024年备案相比，巨龙矿区的铜金属储量增加，但平均品位由0.32%降至0.30%。\n增储扩大了长期开发空间，却不等于近期增产。本次备案包含仍在办理矿业权证的深部储量，实际供给还要看权证进度、采选能力和低品位矿石的开采成本。",
+        "image": ""
+      },
+      {
+        "date": "12-23",
+        "source": "人民日报",
+        "is_en": false,
+        "title": "八部门完善民企参与国家重大项目机制，明确分红与股权退出安排",
+        "url": "https://paper.people.com.cn/rmrb/pc/attachement/202612/23/24ed40c2-0c4d-4064-83ee-415f72e87020.pdf#page=1",
+        "summary": "国家发展改革委等八部门推出13项举措，拓宽民企参与国家重大项目的渠道，并明确收益分配和股权退出要求。",
+        "detail": "方案拟建立全国统一的重大项目信息发布渠道，支持民企通过联合体、特许经营等方式参与，也鼓励符合条件的民企主动发起项目。\n对投资周期长的基础设施项目，开放准入只是第一步；提前明确分红条件和退出规则，民企才更容易测算回报与资金占用。",
+        "image": ""
+      },
+      {
+        "date": "12-23",
+        "source": "界面新闻",
+        "is_en": false,
+        "title": "消费品以旧换新带动相关商品销售额超2.4万亿元",
+        "url": "https://www.jiemian.com/article/15480391.html",
+        "summary": "商务部披露，截至12月22日，今年消费品以旧换新累计带动相关商品销售额超2.4万亿元，惠及超3亿人次。",
+        "detail": "前11个月，限额以上单位通信器材类零售额同比增长15.1%，高等级能效家电零售额增长超两成。地方自主补贴也开始覆盖智能穿戴、智能机器人等产品。\n补贴既能降低换购门槛，也能加快新品普及，但相关商品销售额不等于政策带来的净新增消费。",
+        "image": ""
+      },
+      {
+        "date": "12-23",
+        "source": "21世纪经济报道",
+        "is_en": false,
+        "title": "外汇局推出九项跨境结算便利措施，部分中小外贸企业可免报",
+        "url": "https://m.21jingji.com/article/20261223/herald/8944e2f4ba9ba2c42fdaa4b5d93405f4.html",
+        "summary": "外汇局推出九项经常项目便利措施，优化贸易信贷报告，并将边境贸易收付款抵销后按净额结算的做法推广至九个边境省区。",
+        "detail": "部分合规中小外贸企业可免报贸易信贷信息，内控完备的企业则可选择报送余额，不必逐笔填报。\n新规按企业合规和内控情况简化手续。对经常与同一交易对手双向收付款的企业，按净额结算还能减少汇款笔数、手续费和资金占用。",
+        "image": "https://ocmsmedia.sfccn.com/vod-4310da/image/default/740AEB495A7B4850BBB3F566B4B1618A-6-2.jpg"
+      },
+      {
+        "date": "12-23",
+        "source": "人民财讯",
+        "is_en": false,
+        "title": "华发股份主体及“华发定转”信用评级下调至AA+",
+        "url": "https://stcn.com/article/detail/4393619.html",
+        "summary": "远东资信将华发股份主体及“华发定转”的信用评级由AAA下调至AA+，两者继续留在信用评级观察名单。",
+        "detail": "此次调整同时涉及发行人和定向可转债，但评级下调本身不是违约，也不改变债券合同约定的偿付日。\n降级的影响可能先反映在机构准入和再融资报价上；判断偿债压力是否进一步加大，还要看销售回款、资金到位情况与债务到期节奏。",
+        "image": ""
+      },
+      {
+        "date": "12-23",
+        "source": "新华社",
+        "is_en": false,
+        "title": "怀柔高能同步辐射光源通过国家验收，正式向全球开放",
+        "url": "https://www.xinhuanet.com/politics/20261223/5661646722f54e969d091ece838b9d46/c.html",
+        "summary": "北京怀柔高能同步辐射光源通过国家验收并正式运行，亚洲首个第四代同步辐射光源开始面向全球科研和产业用户开放。",
+        "detail": "装置自2025年12月试运行以来，已支持国内外逾200家单位完成900余项课题实验，涵盖航空发动机叶片检测和电池原位观测等应用。\n对产业用户而言，共享高亮度X射线装置的价值，是在真实工况下观察材料变化，定位失效原因，改进设计和工艺。",
+        "image": ""
+      },
+      {
+        "date": "12-23",
+        "source": "人民日报",
+        "is_en": false,
+        "title": "全国交通固定资产投资预计达3.4万亿元，快递年业务量突破2000亿件",
+        "url": "https://paper.people.com.cn/rmrb/pc/attachement/202612/23/6ea7b8b6-13ce-4586-9342-272eb9fd5eba.pdf#page=1",
+        "summary": "全国交通运输工作会议披露，今年交通固定资产投资预计完成3.4万亿元，同期全国快递年业务量首次突破2000亿件。",
+        "detail": "全年预计新增约2000公里高铁和5500公里高速公路；快递年业务量则在五年内从首次突破千亿件迈过两千亿件。\n前者衡量基础设施投入，后者反映物流网络使用规模。对快递企业而言，件量增长能否改善利润，还取决于单票收入和分拣、运输、派送成本。",
+        "image": ""
+      }
+    ],
+    "三、国际要闻": [
+      {
+        "date": "12-24",
+        "source": "中央社",
+        "is_en": false,
+        "title": "美国财长称中美贸易休战延长至2027年7月10日",
+        "url": "https://www.cna.com.tw/news/aopl/202612240016.aspx",
+        "summary": "美国财长贝森特与贸易代表格里尔宣布，中美同意将原定明年1月到期的贸易休战再延长半年，至2027年7月10日。",
+        "detail": "这次延期接续去年中美元首在韩国釜山达成的安排，短期内可降低企业面临的关税突变风险。中国商务部此前已表示将落实经贸安排进一步延期。\n不过，美国国会本周通过了新的半导体出口管制法案，特朗普尚未签署，中方已警告可能反制。贸易休战延长，并未消除芯片管制争端。",
+        "image": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/800/20261224/800x600_599664306147.jpg"
+      },
+      {
+        "date": "12-23",
+        "source": "阿克西奥斯新闻网",
+        "is_en": true,
+        "title": "俄军在圣诞停火前发动大规模空袭，乌方提议延长停火",
+        "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
+        "summary": "俄军在美国斡旋的首轮节日停火前空袭乌克兰多地，泽连斯基称已要求美方劝阻俄方，并提议把停火延至明年1月8日之后。",
+        "detail": "俄军23日前后连续发动导弹和无人机袭击，基辅一座主要桥梁和能源设施受损，部分区域紧急停电。特朗普证实，泽连斯基此前通话时向他预警。\n双方原定在圣诞节、元旦和东正教圣诞节分三段停火。乌方愿把短暂停火转为更长期的停战，但俄方尚未同意延长。",
+        "image": ""
+      },
+      {
+        "date": "12-23",
+        "source": "美联社",
+        "is_en": true,
+        "title": "特朗普与以色列新总理首次会晤，称暂无对伊朗发动新打击的计划",
+        "url": "https://apnews.com/article/gadi-eisenkot-donald-trump-first-meeting-israel-iran-4e21572b1b28cd56833e137fc63d62ea",
+        "summary": "特朗普与以色列新总理艾森科特首次会晤，双方认为暂无必要立即对伊朗发动新一轮打击，并讨论了加沙停火方案。",
+        "detail": "艾森科特本月10日就任，22日在佛罗里达州与特朗普会谈，23日回国后表示，双方将就伊朗问题保持密切协调，但未宣布新的军事决定。\n加沙方面，艾森科特称会给现有方案下的解除武装进程时间。会谈未公布加沙撤军或部署国际稳定部队的新时间表。",
+        "image": ""
+      },
+      {
+        "date": "12-23",
+        "source": "半岛电视台",
+        "is_en": true,
+        "title": "巴基斯坦空袭阿富汗东部，阿方称已发动报复性打击",
+        "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+        "summary": "巴基斯坦空袭阿富汗东部，联合国确认至少8名平民遇难；阿富汗国防部随后称已对巴基斯坦境内一处设施发动报复性空袭。",
+        "detail": "阿富汗塔利班政府称巴方空袭造成至少12人死亡；巴方则称打击的是武装人员藏身处，击毙19人。联合国驻阿援助团另确认至少19名平民受伤。\n两国关系因本月巴基斯坦一处铜金矿遇袭再度紧张。阿方随后宣布实施报复性打击，伤亡情况尚未得到独立证实。",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/02/AFP__20260227__996M9W9__v1__HighRes__AfghanistanPakistanConflict-1772188583.jpg?resize=1920%2C1440"
+      },
+      {
+        "date": "12-23",
+        "source": "半岛电视台",
+        "is_en": true,
+        "title": "强厄尔尼诺加剧南美洪灾，玻利维亚矿工被困、巴拉圭宣布灾情",
+        "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+        "summary": "强厄尔尼诺加剧南美暴雨和洪灾，玻利维亚一座金矿有30多名矿工被困，巴拉圭政府宣布全国进入气候灾害状态。",
+        "detail": "玻利维亚拉巴斯以北一座金矿遭山洪灌入，泥沙和树干堵住唯一入口。当地官员称，救援人员正抽水并通过管道向井下输氧。\n巴拉圭有逾20万人已离家或面临撤离，政府宣布灾情后可调动军方协助疏散。两国同时面临矿井救援和大规模安置压力。",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2c219a28760-1798054298.jpg?resize=1920%2C1440"
+      },
+      {
+        "date": "12-23",
+        "source": "光伏杂志",
+        "is_en": true,
+        "title": "壳牌拟以14.6亿美元出售所持美国光伏开发商股份",
+        "url": "https://www.pv-magazine.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds/",
+        "summary": "壳牌已签约以14.6亿美元向阿波罗管理的基金出售所持美国光储开发商全部股份，预计2027年上半年交割。",
+        "detail": "壳牌自2018年起持有美国开发商硅牧场的少数股权，2025年年报披露持股31%。这家开发商已有4.5吉瓦项目投运，另有4吉瓦已签约或在建。\n交易仍须监管批准，壳牌预计调整后净得约12.8亿美元，并计划把资金投向电力交易和灵活发电等业务。",
+        "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/krish-parmar-d_Eg3GIi5nE-unsplash-scaled.jpg"
+      },
+      {
+        "date": "12-22",
+        "source": "韩联社",
+        "is_en": true,
+        "title": "韩国预计2027年经济增长3.9%，政策着力改善民生",
+        "url": "https://en.yna.co.kr/view/AEN20261222001200320?section=economy-finance/economy",
+        "summary": "韩国政府预计芯片出口和消费复苏将推动2027年经济增长3.9%，并把就业、民生融资和住房列为政策重点。",
+        "detail": "韩国财政部门预计，人工智能芯片出口和科技投资会逐步带动消费与就业，明年有望新增22万个岗位。政府的增长预测仍低于韩国央行此前给出的4.1%。\n面对出口强、内需偏弱的局面，政府将把支持措施集中在就业、家庭和小企业融资以及住房，力图让出口增长惠及更多家庭。",
+        "image": "https://img3.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222001200320_02_i_P4.jpg"
+      }
+    ],
+    "四、足球头条": [
+      {
+        "date": "12-23",
+        "source": "阿斯报",
+        "is_en": false,
+        "title": "阿森纳官宣与厄瓜多尔后卫因卡皮耶续约至2032年",
+        "url": "https://as.com/futbol/internacional/oficial-hincapie-renueva-con-el-arsenal-f202612-n/",
+        "summary": "阿森纳确认与现年24岁的厄瓜多尔后卫因卡皮耶签下长期新约，这名由租借转为永久加盟的后卫将留队至2032年。",
+        "detail": "因卡皮耶于2025年夏天从勒沃库森租借加盟阿森纳，枪手随后将他正式签下。他能出任中卫和左后卫，首个赛季各项赛事出场39次，并两次当选俱乐部月度最佳球员。上轮英超阿森纳主场3比2击败曼联，他打入球队第二球。",
+        "image": "https://img.asmedia.epimg.net/resizer/v2/KYLTSDSONZBH5N7N3RXDNB7YRY.jpeg?auth=b24197b88d7e0b66d566a754762af75dbdb7b065696a0227084cd38bd4bb0b84&width=1472&height=828&focal=799%2C546"
+      },
+      {
+        "date": "12-23",
+        "source": "利物浦官网",
+        "is_en": true,
+        "title": "利物浦更新伤情：范戴克出战赫尔城存疑，埃基蒂克复出晚于预期",
+        "url": "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
+        "summary": "利物浦主帅伊劳拉确认范戴克本周尚未参加训练，出战赫尔城存疑，埃基蒂克也因恢复慢于预期而尚未归队合练。",
+        "detail": "伊劳拉表示，赫拉芬贝赫虽已能穿球鞋训练，但不太可能赶上客战赫尔城；莱奥尼已踢完一场青年队比赛，接近重返一线队。布拉德利的目标是明年1月初恢复不限量训练，埃基蒂克则恐难赶上欧冠联赛阶段最后两轮。",
+        "image": "https://images.ctfassets.net/rm6ms1yxue4m/74NBSK2huOTprWLa9DByk2/8686225ddfee6cc488d9401dc4c482ed/virgil-van-dijk-liverpool-fc-231226.jpg?w=1200&h=630&fit=crop&f=face"
+      },
+      {
+        "date": "12-23",
+        "source": "曼城官网",
+        "is_en": true,
+        "title": "曼城客战纽卡斯尔前确认科瓦契奇缺席节日赛程",
+        "url": "https://www.mancity.com/news/mens/newcastle-united-v-manchester-city-enzo-maresca-injury-update-and-team-news-63933620",
+        "summary": "曼城主帅马雷斯卡确认，中场科瓦契奇尚未恢复合练，将缺席圣诞节期间的比赛，预计最早明年年初才能复出。",
+        "detail": "科瓦契奇在12月初曼城1比1战平布伦特福德的比赛中受伤离场，目前情况好转，但没有确切的复出日期。曼城将在北京时间12月27日凌晨4时客战纽卡斯尔联，随后客战埃弗顿收官。马雷斯卡未透露有其他新增伤情。",
+        "image": "https://www.mancity.com/meta/media/jgzhi1zw/enzo-newcastle-wide-1.jpg"
+      },
+      {
+        "date": "12-23",
+        "source": "切尔西官网",
+        "is_en": true,
+        "title": "切尔西更新伤情：佩德罗能否首发待定，詹姆斯和哈托预计明年复出",
+        "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry",
+        "summary": "切尔西主帅阿隆索将在12月26日评估若昂·佩德罗能否首发对阵考文垂，队长里斯·詹姆斯和哈托预计明年复出。",
+        "detail": "若昂·佩德罗伤停两个月后已在对阿斯顿维拉时替补出场约半小时，一次破门因越位被判无效。詹姆斯自9月起因膝伤缺阵，目前已恢复草地训练；哈托自10月底对热刺后一直缺阵。切尔西将在当地时间12月27日客战考文垂。",
+        "image": "https://res.cloudinary.com/chelsea-production/image/upload/c_fit,h_630,w_1200/v1/editorial/news/2026/10/27/Xabi_Alonso_conducts_press_conference"
+      },
+      {
+        "date": "12-23",
+        "source": "曼联官网",
+        "is_en": true,
+        "title": "曼联主场迎战诺丁汉森林，四名伤员预计仍缺阵",
+        "url": "https://www.manutd.com/en/news/confirmed-our-boxing-day-press-conference-26-december-2026",
+        "summary": "曼联将在北京时间12月28日凌晨主场迎战诺丁汉森林，俱乐部预计谢什科、约罗、巴莱巴和乌加特仍无法出场。",
+        "detail": "比赛定于北京时间12月28日凌晨0时30分在老特拉福德开球。缺席上轮对阿森纳比赛的利桑德罗·马丁内斯和德利赫特仍需逐日评估。曼联16轮积11分排名垫底，主帅波切蒂诺将在北京时间12月26日22时出席赛前发布会。",
+        "image": ""
+      },
+      {
+        "date": "12-22",
+        "source": "天空体育",
+        "is_en": true,
+        "title": "阿利松梅开二度，切尔西0比2不敌十人阿斯顿维拉",
+        "url": "https://www.skysports.com/football/chelsea-vs-aston-villa/559598",
+        "summary": "阿利松上半场梅开二度，帮助十人阿斯顿维拉客场2比0击败切尔西，维拉升至英超第七，切尔西跌至第十。",
+        "detail": "阿利松第9和第37分钟破门。维拉中场若昂·戈麦斯第55分钟两黄变一红，阿利松随后领到的红牌经视频回看改为黄牌。切尔西的维尔贝克和若昂·佩德罗进球均因越位无效。维拉增至25分，联赛连续12场不败；切尔西仍积23分。",
+        "image": ""
+      },
+      {
+        "date": "12-22",
+        "source": "巴塞罗那官网",
+        "is_en": true,
+        "title": "巴萨领先皇马8分进入西甲冬歇，复赛首战迎加泰德比",
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4627338/leading-the-league-at-the-winter-break-bodes-well/featured",
+        "summary": "巴塞罗那以18场17胜、积51分的成绩进入西甲冬歇期，领先皇家马德里8分，复赛首战将客场挑战西班牙人。",
+        "detail": "弗利克执教的巴萨在已踢的18场联赛中打进71球、丢18球，皇马积43分居次席，马德里竞技再落后5分。巴萨将在当地时间2027年1月2日客战西班牙人。俱乐部统计，本世纪此前14次在冬歇期领跑，最终11次夺冠。",
+        "image": "https://www.fcbarcelona.com/fcbarcelona/photo/2026/12/22/efec509f-3b71-4bfb-86b2-24cc2caf4ce0/DAG-094-_M1A4247.JPG"
+      },
+      {
+        "date": "12-22",
+        "source": "英超官网",
+        "is_en": true,
+        "title": "英超公布2月赛程调整：阿森纳对利物浦推迟一天",
+        "url": "https://resources.premierleague.pulselive.com/premierleague/document/2026/12/22/54ad23ba-e74e-4dc1-a550-793cdec20a66/Fixture-Amendments-10-Season-2026-27.pdf#page=2",
+        "summary": "英超因电视转播调整多场2月比赛，阿森纳主场对利物浦推迟一天，改在北京时间2027年2月8日凌晨进行。",
+        "detail": "阿森纳对利物浦原定英国时间2月6日15时开球，改至2月7日16时30分，即北京时间2月8日0时30分。曼联主场对切尔西仍在英国时间2月6日举行，开球改至17时30分，即北京时间2月7日1时30分，两场均由天空体育直播。",
+        "image": ""
+      }
+    ],
+    "五、深度长文": [
+      {
+        "date": "12-23",
+        "source": "科技艺术（Ars Technica）",
+        "is_en": true,
+        "title": "特朗普警告大规模贸易战，2027年全球芯片短缺恐进一步恶化",
+        "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+        "summary": "美国国会通过新一轮芯片出口管制法案，中国若收紧稀土出口，全球半导体设备及消费电子供应链或遭双重挤压。",
+        "detail": "美国国会一致通过新一轮芯片出口管制法案，试图堵住先进计算芯片流向中国的渠道，却可能触发更广泛的供应链危机。特朗普尚未明确表示将签署法案，并警告其可能引发大规模贸易战。中国则可能根据美方实际执行力度及豁免范围，进一步收紧稀土出口。\n\n2024年，中国占全球磁体用稀土精炼产量的91%。部分美国企业的年度出口许可证已于11月到期，仍在等待续期。与此同时，荷兰光刻机巨头阿斯麦约四分之一的销售额来自中国，新规可能使其损失其中一半。德勤预计，2027年人工智能需求可能消耗全球高达90%的先进芯片，存储芯片短缺或至2028年下半年才有所缓解。\n\n最反直觉的是，管制重点针对英伟达，但该公司在业绩预测中已将中国数据中心收入按零计算，直接冲击反而有限。真正承压的是依赖中国市场的设备商，以及夹在美国合规要求与中国潜在反制之间的盟国企业。限制芯片流通最终可能削弱全球制造能力，而非单纯改变芯片的销售去向。",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg"
+      },
+      {
+        "date": "12-22",
+        "source": "科技艺术（Ars Technica）",
+        "is_en": true,
+        "title": "SpaceX在得州南部滩涂上摘得火箭技术的“圣杯”",
+        "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+        "summary": "SpaceX首次在同一次轨道发射任务中完整回收星舰及超级重型助推器，商业航天竞争焦点随之转向复飞效率。",
+        "detail": "星舰第16次全尺寸飞行完成了火箭工业追寻数十年的目标：同一次轨道任务中完整回收两级火箭。超级重型助推器升空约6分半钟后返回发射塔，星舰则在22.5小时内绕地球飞行14圈，部署24颗星链卫星后，由同一座发射塔的机械臂接住。\n\n文章将此次突破放回百年航天技术史。美国航天飞机虽然能够重复使用，但每次飞行仍要丢弃外部燃料箱，轨道器翻修需要数月。美国国家航空航天局及承包商曾为完全可复用的X-33项目投入按今日币值计算超过20亿美元，却在2001年首次试飞前取消项目。即使成熟的猎鹰9号，至今仍需舍弃第二级火箭。\n\n完整回收并不意味着低成本航天已经实现。真正决定商业价值的是检查、维修、重新加注到下一次发射所需的周转时间。若复飞仍以数周甚至数月计算，大规模卫星部署、月球着陆器在轨补给及火星运输的经济模型依然难以成立。下一阶段的核心竞争力将是高频运营能力。",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg"
+      },
+      {
+        "date": "12-21",
+        "source": "科技艺术（Ars Technica）",
+        "is_en": true,
+        "title": "美国选民向数据中心说“不”之后，人工智能基建将走向何方？",
+        "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+        "summary": "美国地方社区抵制已影响超过2600亿美元的数据中心项目，电力、水资源及环境成本正重塑人工智能投资逻辑。",
+        "detail": "人工智能基础设施扩张正在遭遇一种比芯片短缺更难通过资本解决的约束：地方社区的接受程度。美国全国广播公司的出口民调显示，四分之三的选民反对在所在社区建设数据中心。行业媒体Heatmap Pro统计，2026年公众反对已使超过2600亿美元的数据中心项目受到影响。\n\n截至报道时，美国41个州的428个地方政府实施了相关建设禁令或暂停措施。纽约州一个巨型项目因居民反对而将规划规模削减一半，新泽西州一家建设商因违规安装和运行燃气发电机被罚110万美元。全美目前还有44起相关法律纠纷，超过半数于今年提起，主要涉及土地用途、噪声和用水。\n\n争议的本质是算力收益与基础设施成本的分配失衡。科技企业获得计算能力，居民却可能承担电价上涨、电网扩容和环境污染代价。已有130家组织呼吁国会要求科技企业自行承担能源及电网升级成本。对于投资者而言，未来项目能否落地，可能越来越取决于企业愿意为社区利益让渡多少利润。",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg"
+      }
+    ]
+  },
+  "archive": {
+    "title": "【睡前消息1044】网络上瘾 让社交平台赔600万",
+    "date": "2026-07-09",
+    "ep": 1044,
+    "url": "https://github.com/bedtimenews/bedtimenews-archive-contents/blob/main/main/1001-1100/1044.md",
+    "page": "articles/ma_1044.html",
+    "summary": "在中文互联网平台上，只看自己理性选择的关注列表，已经是一种奢望。平台算法随时给用户推送定制内容。按美国最新的判例，这可能导致巨额赔偿。"
+  }
+}
