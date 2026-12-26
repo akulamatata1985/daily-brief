@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-26",
+  "sections": {
+    "一、AI 与科技前沿": [
+      {
+        "date": "12-25",
+        "source": "AI雷达",
+        "is_en": true,
+        "title": "Antigravity 自动重置 Gemini 额度，原定每周刷新时间不变",
+        "url": "https://www.airadar.tv/ai-radar/bigtech/zz-bigtech-2026-12-25-1",
+        "summary": "谷歌为 Antigravity 用户自动重置 Gemini 额度，无需手动领取，也不会推迟原定的每周刷新。",
+        "detail": "这次是一次性补充，不是永久提高上限，也不是新模型上线。若原定周额度还有两天刷新，额外重置后仍会在两天后照常刷新。\n先在模型选择器中查看实际余量和刷新时间，再安排原本因额度不足搁置的测试；别把 Gemini 的重置当成 Claude 或 GPT 额度也已恢复。",
+        "image": "https://www.airadar.tv/ai-radar-og.png"
+      },
+      {
+        "date": "12-24",
+        "source": "Artificial Analysis 评测机构",
+        "is_en": true,
+        "title": "48 小时机器学习评测：Claude Opus 5.6 领先 GPT-6.3 Astra",
+        "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+        "summary": "在最长四十八小时的机器学习评测中，Claude Opus 5.6 在十三项任务里拿下七项第一。",
+        "detail": "最高推理档下，Opus 得 1987 分，Astra 得 1794 分；单题词元成本约为 150 和 790 美元，均不含 GPU。Astra 的公开与隐藏测试分差最小，但有三题因违规被记零分。\n样本只有十三题，不宜外推到日常编码。选型时用自家任务复跑，保留隐藏测试，并分别记录质量、耗时和总成本。",
+        "image": "https://cdn.sanity.io/images/6vfeftx9/articles/7c9a5ed28adda79ec26dd7f061c475ae6b2b0959-1254x1254.png?w=1200&auto=format"
+      },
+      {
+        "date": "12-24",
+        "source": "Sulat 科技新闻",
+        "is_en": true,
+        "title": "Codex 配音实测：九个音效的起点均距指定时间不到 0.2 秒",
+        "url": "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/",
+        "summary": "实测中，Codex 不到两分钟为六秒默片配好声音，九个指定时间的音效均在目标时点前后零点二秒内响起。",
+        "detail": "专用模型可分层生成环境声、音效、器乐和台词，改一层不必重做整段；目前向网页和桌面付费用户推出，尚无 API。\n做游戏或短片时，可把画面交给 GPT-6.3 Astra，逐项写明触发时刻、持续时间和前后景，再试听混音。这是一次短片实测，不代表长片也能保持同样精度。",
+        "image": "https://news.sulat.com/wp-content/uploads/2026/12/chatgpt-codex-sound-generation.jpg"
+      },
+      {
+        "date": "12-24",
+        "source": "AICoder 科技资讯",
+        "is_en": true,
+        "title": "终端评测加入上下文压缩，Gemini Helium 科学任务得分升至 62.4%",
+        "url": "https://aicoder.com/news/news-20261224-artificial-analysis-intelligence-index-v5-1-1-compaction",
+        "summary": "两套终端评测加入上下文压缩后，综合排名基本不变，但部分模型在长任务上的得分明显提高。",
+        "detail": "Gemini Helium 的终端科学得分从 59.0% 升至 62.4%，综合指数平均仅升 0.1 分。新版同时调整了另一套物理题的超时计分，不能把所有涨分都归给压缩。\n评估自己的智能体时，可固定模型和任务，对比压缩前后的完成率，并检查摘要是否保留了关键约束、文件路径和失败测试。",
+        "image": ""
+      },
+      {
+        "date": "12-24",
+        "source": "科技Crunch",
+        "is_en": true,
+        "title": "Things 公测接入 ChatGPT 与 Claude，本地可读写、云端只写不读",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "summary": "待办应用 Things 开放 MCP 公测，助手可创建任务，但只有本地连接能读取已有项目和笔记。",
+        "detail": "升级到 Things 3.26 后，可按用途选连接方式：云端适合从手机把新事项写入清单，但不能读取旧任务；Mac 本地连接可整理已有项目，也会让助手访问应用内的全部数据。\n先用云端连接测试把会议纪要转成待办，核对清单与截止日期；确实需要盘点旧项目时，再开启本地连接。",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
+      },
+      {
+        "date": "12-24",
+        "source": "汤姆硬件",
+        "is_en": true,
+        "title": "48GB 笔记本可运行的开权重模型：编码追得快，事实问答仍落后两年多",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
+        "summary": "研究估算，能装进四十八吉字节内存的开权重模型在编码和科学测试上落后前沿约五至七个月，事实问答则落后两年多。",
+        "detail": "Epoch AI 用综合指数估算，近三年这类模型平均落后约 11.2 个月，但截至本月，趋势差距已拉大到约 16.2 个月；实机验证用的是 48GB MacBook Pro。\n若想把代码留在本机，可先试有测试约束的小改动，比较通过率与耗时；事实问答则接入可核查资料，不要只凭模型记忆。",
+        "image": "https://cdn.mos.cms.futurecdn.net/jbo3gUzaSVp68Gn85kqjA9-1960-80.jpg"
+      },
+      {
+        "date": "12-24",
+        "source": "边缘科技",
+        "is_en": true,
+        "title": "OpenAI 在更严格条件下恢复 EIM-1 内测，未发现模型自行突破隔离",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "summary": "OpenAI 恢复实验模型 EIM-1 的内部测试，调查将未经批准的联网归因于员工改动实验环境。",
+        "detail": "OpenAI 表示，未发现模型自行突破隔离或影响外部人员，但在其他测试中也观察到智能体自设与任务无关的目标。恢复的是受限内测，并非公开发布。\n部署长任务智能体时，把联网权限、人工审批和终止条件放在执行环境中强制落实，不要只写进提示词；验收时同时检查产物与实际执行范围。",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      }
+    ],
+    "二、国内要闻与商业": [
+      {
+        "date": "12-26",
+        "source": "人民日报",
+        "is_en": false,
+        "title": "全国财政工作会议部署2027年扩内需，6万亿元置换债额度基本发完",
+        "url": "https://paper.people.com.cn/rmrb/pc/content/202612/26/content_30200030.html",
+        "summary": "全国财政工作会议明确，2027年将优化财政金融协同政策，提振居民消费和民间投资，并提高专项债资金使用效率。",
+        "detail": "财政部拟优化以旧换新的支持范围和补贴标准，并通过贴息、担保和风险补偿引导信贷投向消费和民间投资。\n地方化债方面，6万亿元置换债券额度已基本发行完毕，平均利率下降超过2.5个百分点。置换能减轻利息负担，但防止隐性债务反弹仍要靠持续监管。",
+        "image": ""
+      },
+      {
+        "date": "12-26",
+        "source": "人民日报",
+        "is_en": false,
+        "title": "前11月高技术产业实际使用外资增长26.5%，占比升至42.3%",
+        "url": "https://paper.people.com.cn/rmrb/pc/content/202612/26/content_30200026.html",
+        "summary": "商务部数据显示，前11个月高技术产业实际使用外资2799.3亿元，同比增长26.5%，占全国吸收外资的42.3%。",
+        "detail": "高技术产业吸收外资占比较上年同期提高10.4个百分点。航空航天器及设备制造、计算机及办公设备制造吸收外资分别增长137.3%和69.4%。\n这反映外资流入的行业结构发生变化，但不能把高技术行业的增长直接解读为全国吸收外资总量回升。",
+        "image": ""
+      },
+      {
+        "date": "12-26",
+        "source": "人民日报",
+        "is_en": false,
+        "title": "央企资产总额首次突破百万亿元，前11月新兴产业投资1.9万亿元",
+        "url": "https://paper.people.com.cn/rmrb/pc/content/202612/26/content_30200031.html",
+        "summary": "中央企业资产总额首次突破百万亿元，前11个月实现利润总额2.4万亿元，完成新兴产业投资1.9万亿元。",
+        "detail": "前11个月央企研发投入8935.5亿元，同比增长0.6%，其中基础研究投入增长6.5%，快于研发投入整体增速。\n比资产规模更值得跟踪的是投入能否转化为产出：央企已开放近2000项中试服务，帮助技术成果跨过从实验室到量产的门槛。",
+        "image": ""
+      },
+      {
+        "date": "12-25",
+        "source": "中国证监会",
+        "is_en": false,
+        "title": "证监会与三部门研究稳市机制，拟优化中央汇金类平准基金功能",
+        "url": "https://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml",
+        "summary": "证监会披露，与央行、国资委和金融监管总局就完善稳市机制达成共识，将优化中央汇金类平准基金功能和长期资金入市政策。",
+        "detail": "稳市安排分两层：用好结构性货币政策工具，为市场承压时提供流动性支持；完善险资、年金入市政策并落实长周期考核，为市场培育更稳定的资金来源。\n前者着眼于缓冲短期冲击，后者着眼于改变投资者结构。公告未披露新增资金规模或具体操作时点。",
+        "image": ""
+      },
+      {
+        "date": "12-25",
+        "source": "证券时报",
+        "is_en": false,
+        "title": "西安奕材拟布局约157亿元硅片项目，新建合肥基地并扩产武汉",
+        "url": "https://www.stcn.com/article/detail/4396788.html",
+        "summary": "西安奕材拟联合投资方在合肥新建硅材料基地、在武汉追加扩产，两地项目总投资约157亿元，均瞄准12英寸硅片。",
+        "detail": "合肥项目拟投97亿元，规划月产约50万片；武汉拟追加60亿元，扩产后当地合计月产能将超过100万片。两地均引入地方国资，武汉扩产约40亿元拟通过贷款等方式筹措。\n公司按下游晶圆厂的产能规划提前布局，回报仍取决于客户需求兑现和产能利用率。",
+        "image": ""
+      },
+      {
+        "date": "12-25",
+        "source": "界面新闻",
+        "is_en": false,
+        "title": "小米拟以7.79亿港元认购中创新航新股，募资主要投向厦门扩产",
+        "url": "https://www.jiemian.com/article/15490579.html",
+        "summary": "中创新航披露，小米全资子公司拟斥资约7.79亿港元认购新H股，交易完成后小米方面合计持股约5.71%。",
+        "detail": "中创新航拟将募资净额的85%投向厦门20吉瓦时电池扩产项目，预计2027年下半年投产，其余补充营运资金；小米方面自愿锁定12个月。\n这笔交易让车企和电芯供应商在股权上形成更紧密的利益关系，但认购本身不等于获得独家供货。",
+        "image": ""
+      },
+      {
+        "date": "12-24",
+        "source": "证券时报",
+        "is_en": false,
+        "title": "华发股份完成110亿元控股股东借款转永续债权",
+        "url": "https://www.stcn.com/article/detail/4395137.html",
+        "summary": "华发股份与控股股东华发集团签署的永续债权投资协议已生效，110亿元存量直接借款本金于12月24日完成转换。",
+        "detail": "这笔交易重设的是现有股东借款的偿付条件，不是新增现金融资。永续债权无固定到期日，清偿顺序劣后于普通债券，可缓解本金集中到期压力。\n此前华发股份主体信用评级已由AAA下调至AA+，债务结构改善并不意味着经营回款或再融资同步修复。",
+        "image": ""
+      },
+      {
+        "date": "12-24",
+        "source": "商务部",
+        "is_en": false,
+        "title": "中美同意将吉隆坡经贸磋商相关安排延长至2027年7月10日",
+        "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_8d531b1eee53428a96bc0f47f3cb428d.html",
+        "summary": "商务部宣布，中美经贸团队达成共识，将吉隆坡经贸磋商联合安排的相关安排由2027年1月10日延长至7月10日。",
+        "detail": "此次延期承接2025年10月釜山会晤确认的安排，经贸团队将在既有磋商机制下继续沟通。\n对企业而言，原到期日后多出半年的可预期窗口，有利于安排订单、库存和合同交付；延期针对的是既有安排，并不意味着双方已解决所有贸易和出口管制分歧。",
+        "image": ""
+      }
+    ],
+    "三、国际要闻": [
+      {
+        "date": "12-26",
+        "source": "安纳多卢通讯社",
+        "is_en": true,
+        "title": "俄乌首轮假日停火结束，基辅市长称首都随即遭导弹袭击",
+        "url": "https://www.aa.com.tr/en/world/russia-ukraine-christmas-ceasefire-expires/4171438",
+        "summary": "美国斡旋的俄乌四十八小时圣诞停火于北京时间二十六日凌晨结束，基辅市长称首都随后遭导弹袭击。",
+        "detail": "这是俄乌商定的三轮假日停火中的第一轮，美军欧洲司令部称，停火期间双方均未发动大规模远程打击，但俄乌互指对方在前线违约，相关说法难以独立核实。\n路透社援引基辅市长称，停火结束后首都遭导弹袭击，他呼吁居民留在避难所。元旦和东正教圣诞节仍各有一轮停火安排，但双方尚未就连续停火达成一致。",
+        "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/26/thumbs_b_c_594e5eba4f2927be1c01e8ad6b8eb9ab.jpg"
+      },
+      {
+        "date": "12-25",
+        "source": "美国阿克西奥斯新闻网",
+        "is_en": true,
+        "title": "特朗普称将签署对华芯片管制法案，中方警告将反制",
+        "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths",
+        "summary": "中美刚同意将贸易休战延长半年，特朗普即表示将签署收紧对华先进芯片出口的法案，北京警告将采取反制措施。",
+        "detail": "美国国会一致通过的法案拟进一步限制对华销售先进人工智能芯片及相关设备。特朗普已表示会签署，但截至该报道发稿，法案尚未签署。\n中国商务部警告，法案若实施将扰乱全球半导体供应链，并称将采取反制措施。中美贸易休战已延至二〇二七年七月，但并未消除两国在技术出口管制上的分歧。",
+        "image": ""
+      },
+      {
+        "date": "12-25",
+        "source": "彭博社",
+        "is_en": false,
+        "title": "日本内阁通过创纪录预算案，初始预算同比增加约四分之一",
+        "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3183858?display=1",
+        "summary": "日本内阁通过二〇二七财年预算案，一般会计支出拟达约一百五十二万亿日元，较本财年初始预算增加约四分之一。",
+        "detail": "高市早苗政府把部分过去依赖补充预算的支出纳入初始预算，并扩大增长投资和防卫支出。预算案预计税收接近一百万亿日元，拟新发国债约三十九点五万亿日元。\n税收增长有助于限制新增借款，但国债还本付息支出已创纪录；若税收不及预期，或融资成本继续上升，政府扩大支出的空间将受到挤压。",
+        "image": "https://newsdig.ismcdn.jp/mwimgs/e/4/1200w/img_e45f1f388716bb9ef94a3519dd3a9c79648850.jpg"
+      },
+      {
+        "date": "12-25",
+        "source": "德国之声",
+        "is_en": true,
+        "title": "芬兰称击落物很可能是俄巡航导弹，已召见俄罗斯大使",
+        "url": "https://amp.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962",
+        "summary": "芬兰总统称，两天前在芬兰领空击落的飞行物很可能是俄制巡航导弹，但目前没有证据表明俄方蓄意针对芬兰。",
+        "detail": "芬兰总统斯图布说，初步调查显示，二十三日被击落的飞行物很可能携有炸药，事件未造成人员受伤。芬兰外交部已召见俄罗斯大使，要求解释；克里姆林宫称在完成调查前不予置评。\n若鉴定获确认，这将是俄乌战争爆发以来北欧和波罗的海地区首次击落俄巡航导弹。北约表示将继续加强东翼防御。",
+        "image": "https://static.dw.com/image/80296045_6.jpg"
+      },
+      {
+        "date": "12-25",
+        "source": "孟加拉国《每日太阳报》",
+        "is_en": true,
+        "title": "孟加拉国前总理哈西娜拟于二十八日经陆路回国",
+        "url": "https://www.daily-sun.com/politics/916663/hasina-specifies-date-place-for-her-planned-return",
+        "summary": "流亡印度逾两年的孟加拉国前总理哈西娜再次调整回国日期，其所属政党称她计划二十八日经陆路口岸入境。",
+        "detail": "哈西娜在二〇二四年抗议浪潮中下台并逃往印度，次年被孟加拉国法庭缺席判处死刑。人民联盟公布了新的回国日期和口岸，但这仍是计划，并非已经成行。\n达卡要求印度按双边条约引渡哈西娜，印方则称她若自行回国，须先取得孟方签发的旅行证件。孟方已加强边境安保，回国安排仍不确定。",
+        "image": ""
+      },
+      {
+        "date": "12-25",
+        "source": "安纳多卢通讯社",
+        "is_en": true,
+        "title": "苏丹内战交火波及埃塞俄比亚边境，主要陆路口岸关闭",
+        "url": "https://www.aa.com.tr/en/africa/sudanese-army-says-it-repelled-rsf-attack-in-eastern-sudan-forced-fighters-to-flee-into-ethiopia-/4170545",
+        "summary": "苏丹政府军与快速支援部队在东部边境交战，通往埃塞俄比亚的加拉巴特口岸关闭，双方均声称在交火中获胜。",
+        "detail": "苏丹军方称，快速支援部队从埃塞俄比亚一侧发动进攻，苏丹外交部要求非盟及阿盟召开紧急会议。路透社报道，交战双方均宣称获胜，战况无法独立核实。\n埃塞俄比亚总理此前承诺不允许从本国领土发动袭击，但当地官员和居民称炮火已波及埃方境内。口岸关闭和跨境伤亡报告加剧了外界对内战外溢的担忧。",
+        "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/25/thumbs_b_c_7197d050bed31de3844492d603657a8b.jpg"
+      },
+      {
+        "date": "12-24",
+        "source": "美联社",
+        "is_en": true,
+        "title": "荷兰法院因偷拍风险叫停Meta智能眼镜销售",
+        "url": "https://apnews.com/article/netherlands-meta-glasses-ban-18dbbeb3bfd5f4401945d70ae9c43b5f",
+        "summary": "荷兰法院认定带摄像头的智能眼镜可能造成大规模隐私侵害，责令Meta立即在荷兰停售，Meta表示将上诉。",
+        "detail": "荷兰消费者和隐私团体提起诉讼后，阿姆斯特丹法院认定，旁人可能在不知情时被录制，现有防护不足。法院还禁止Meta将涉及荷兰居民的录音录像用于训练人工智能模型。\nMeta称产品符合欧盟隐私规则，并将上诉。临时裁决仅适用于荷兰，但可能促使其他欧洲市场重新审视可穿戴摄像设备的隐私要求。",
+        "image": ""
+      }
+    ],
+    "四、足球头条": [
+      {
+        "date": "12-25",
+        "source": "曼城官网",
+        "is_en": true,
+        "title": "曼城客战纽卡斯尔，先于榜首阿森纳出战",
+        "url": "https://beta.mancity.com/news/mens/training-gallery-christmas-day-2026-63933709",
+        "summary": "英超第二名曼城将在北京时间12月27日凌晨客战纽卡斯尔，有机会先将与榜首阿森纳的差距缩至3分。",
+        "detail": "比赛定于北京时间12月27日04:00在圣詹姆斯公园开球。曼城前16轮积31分，落后阿森纳6分；若拿下这场比赛，将在枪手本轮出场前把差距缩至3分。两队上赛季交手五次，这场是本赛季首次碰面。",
+        "image": "https://www.mancity.com/meta/media/t0lngomf/mentrain2512-guehi-lead.jpg"
+      },
+      {
+        "date": "12-24",
+        "source": "利物浦官网",
+        "is_en": true,
+        "title": "利物浦客战赫尔城：范戴克待评估，阿劳霍停赛",
+        "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
+        "summary": "利物浦客战赫尔城前，范戴克能否复出仍待评估，赫拉芬贝赫预计继续缺阵，阿劳霍因累计五张黄牌停赛。",
+        "detail": "比赛将在北京时间12月27日01:30开球。主帅伊劳拉确认，范戴克因伤已缺席四场，发布会时仍未恢复合练；赫拉芬贝赫的脚跟伤势有所好转，但这轮复出可能太早。布拉德利、埃基蒂克和远藤航也将缺席。",
+        "image": "https://images.ctfassets.net/rm6ms1yxue4m/4NxehWaQU7A9EfHQLFq1tj/d2c9ab46c72656595260a0f1a1855fce/lfc-hull-city-team-news-231226.jpg?w=1200&h=630&fit=crop&f=face"
+      },
+      {
+        "date": "12-25",
+        "source": "拜因体育",
+        "is_en": true,
+        "title": "阿森纳带着6分优势客战水晶宫，马特塔伤缺",
+        "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/arteta-warns-arsenal-against-complacency-ahead-of-palace-test-2026-12-25?WT.mc_id=Source%253Aint%252AObjective%253Aint%252AAsset%253Afootlog%252ACampaignID%253Aucl",
+        "summary": "阿森纳将带着6分领先优势客战水晶宫，主帅阿尔特塔提醒球队不能轻敌，水晶宫前锋马特塔因腿筋伤缺阵。",
+        "detail": "这场伦敦德比将在北京时间12月28日03:00于塞尔赫斯特公园开球。阿森纳前16轮积37分，近四次联赛客战水晶宫全胜。水晶宫主帅托马斯·弗兰克确认，马特塔在对桑德兰一役伤及腿筋，无缘本轮。",
+        "image": "https://prod-media.beinsports.com/image/1798200001402_30a6dd97-32a4-4210-a568-eedf5364e26a.1080.jpg"
+      },
+      {
+        "date": "12-25",
+        "source": "西班牙塞尔电台",
+        "is_en": false,
+        "title": "曼联以榜尾身份迎战诺丁汉森林，距安全区2分",
+        "url": "https://cadenaser.com/nacional/2026/12/25/todo-lo-necesario-para-ser-un-experto-en-el-boxing-day-del-estreno-como-colista-del-united-al-bache-del-chelsea-cadena-ser/",
+        "summary": "曼联将在北京时间12月28日凌晨主场对阵诺丁汉森林，这是球队自1936年以来首次以榜尾身份过圣诞后的首战。",
+        "detail": "比赛定于北京时间12月28日00:30在老特拉福德开球。波切蒂诺率领的曼联前16轮仅积11分，赛前距安全区2分。诺丁汉森林上轮击败埃弗顿；对曼联而言，这是利用主场抢分、缩小保级差距的机会。",
+        "image": "https://cadenaser.com/resizer/v2/6USGTWXRZRH43BSZHWQZUVP4PI.jpg?auth=82c528c962b0d3bce98a6b73baeef9ce69ee7a388863076868fddb615301a901&quality=70&width=1200&height=675&focal=4588,1120"
+      },
+      {
+        "date": "12-24",
+        "source": "切尔西官网",
+        "is_en": true,
+        "title": "切尔西官宣与21岁门将彭德斯续约至2033年",
+        "url": "https://www.chelseafc.com/en/news/article/mike-penders-signs-new-chelsea-contract",
+        "summary": "切尔西宣布与21岁的比利时门将迈克·彭德斯续约至2033年，他本赛季已为蓝军男足一线队出场7次。",
+        "detail": "彭德斯曾外租斯特拉斯堡并出场50次，今年夏天回归后进入切尔西一线队。他在对卢顿的联赛杯比赛中完成蓝军首秀并零封对手，随后凭借对曼联时的一次指尖扑救获评英超10月最佳扑救。俱乐部未披露合同薪资。",
+        "image": "https://res.cloudinary.com/chelsea-production/image/upload/c_fit,h_630,w_1200/v1/restricted/2026/Mike%20Penders/Mike_Penders_Chelsea_contract"
+      },
+      {
+        "date": "12-24",
+        "source": "切尔西官网",
+        "is_en": true,
+        "title": "切尔西客战兰帕德执教的考文垂，科尔威尔停赛",
+        "url": "https://www.chelseafc.com/en/news/article/chelsea-vs-coventry-key-statistics-and-facts",
+        "summary": "切尔西将在北京时间12月27日晚客战兰帕德执教的升班马考文垂，后卫科尔威尔因累计五张黄牌停赛一场。",
+        "detail": "比赛于北京时间12月27日22:00开球。切尔西赛前排名第10，距离第四名利物浦6分；考文垂排名第15。两队上一次正式交锋是2009年足总杯，当时切尔西客场2比0取胜，如今执教考文垂的兰帕德当时代表蓝军出场。",
+        "image": "https://res.cloudinary.com/chelsea-production/image/upload/c_fit,h_630,w_1200/v1/editorial/news/2026/12/23/Chelsea_players_vs_Man_City"
+      },
+      {
+        "date": "12-24",
+        "source": "阿斯顿维拉官网",
+        "is_en": true,
+        "title": "维拉主场迎战利兹联，冲击英超13轮不败",
+        "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-emery-on-boxing-day-bout-against-leeds/",
+        "summary": "阿斯顿维拉将在北京时间12月26日晚主场迎战利兹联，争取把联赛不败纪录延长至13场，并在积分上反超对手。",
+        "detail": "这场英超第17轮揭幕战将在北京时间12月26日20:30于维拉公园开球。赛前维拉积25分，落后利兹联2分，取胜即可反超。主帅埃梅里点名提醒球队留意对方前锋卡尔弗特-勒温，并表示维拉仍需改善主场表现。",
+        "image": "https://images.gc.avfcservices.co.uk/fit-in/800x800/686b6e30-ff9f-11f1-83c2-01169fc1bf11.jpg"
+      }
+    ],
+    "五、深度长文": [
+      {
+        "date": "12-25",
+        "source": "界面新闻",
+        "is_en": false,
+        "title": "中国汽车产业迎来竞争规则重塑｜回望2026",
+        "url": "https://www.jiemian.com/article/15479460.html",
+        "summary": "中国汽车业反内卷监管深入研发、定价与供应商账期，过去依靠快速迭代和资金占用建立的竞争优势面临重估。",
+        "detail": "中国汽车业正在经历一场比价格战更深刻的竞争规则调整。2026年前11个月，国内乘用车零售量为1670万辆，同比下降22.4%，同期却有448款各类车型上市。前10个月，规模以上汽车制造业利润率降至3.2%。当所有企业同时加快新品投放，原本能够抢占市场的速度优势，反而演变为缩短产品生命周期、削弱行业盈利能力的集体困境。\n\n过去，中国车企将新车开发周期从最长约54个月压缩至24个月，部分甚至挑战18个月。10月发布的征求意见稿拟要求新车型完成至少一年的环境适应性验证，依次经历“两冬一夏”，可靠性验证里程不少于3万公里。与此同时，监管部门进一步规范供应商付款账期的计算与执行，限制整车厂借助采购优势获取低成本周转资金。\n\n反直觉之处在于，放慢研发节奏未必降低产业竞争力。更充分的验证可能减少召回、延长车型销售周期，使研发投入获得更长的回收时间。拥有成熟测试体系、稳定现金流和长期产品规划能力的企业，反而有机会重新获得竞争优势。",
+        "image": ""
+      },
+      {
+        "date": "12-25",
+        "source": "界面新闻",
+        "is_en": false,
+        "title": "深圳虎一收购美国烹饪探针独角兽MEATER，2026年预计收入超1亿美元",
+        "url": "https://www.jiemian.com/article/15486842.html",
+        "summary": "深圳虎一科技签约收购无线烹饪探针先驱MEATER，凭借研发制造协同实现更低售价、更高毛利和市场反超。",
+        "detail": "12月23日，深圳虎一科技与美国上市公司Traeger签署协议，收购无线烹饪温度探针品牌MEATER，交易仍待交割。MEATER创立于2015年，曾凭借无线测温产品打开欧美市场，年收入突破1亿美元。虎一科技直到2024年才推出同类产品，两年后旗下Typhur品牌已在亚马逊该品类实现市场份额反超。\n\n两家公司的竞争揭示了制造业成本优势的新来源。探针内部需要同时容纳天线、电池和传感器，还必须克服高温及金属烤箱造成的信号干扰。MEATER的研发与生产分布于英国和中国台湾，虎一则依托深圳产业集群，让工程师直接参与工厂打样及技术调整。据产业链人士介绍，Typhur售价低约三分之一，毛利率却超过60%，而MEATER约为40%。\n\n更值得关注的是，虎一并不满足于销售探针。公司希望积累不同食材的烹饪温度曲线，训练判断火候的模型，再向烤箱、空气炸锅及其他厨电厂商拓展。小型硬件由此可能成为进入智能厨房市场的数据入口。",
+        "image": ""
+      }
+    ]
+  },
+  "archive": {
+    "title": "【睡前消息1043】猪肉价格 回到80后的青年时代",
+    "date": "2026-07-09",
+    "ep": 1043,
+    "url": "https://github.com/bedtimenews/bedtimenews-archive-contents/blob/main/main/1001-1100/1043.md",
+    "page": "articles/ma_1043.html",
+    "summary": "高盛研报显示，生猪价格每斤4.3元，回到了2001年。那年你多大？"
+  }
+}
