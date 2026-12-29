@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-29",
+  "sections": {
+    "一、AI 与科技前沿": [
+      {
+        "date": "12-28",
+        "source": "Tesseract研究报告",
+        "is_en": true,
+        "title": "21款编码代理更新对比：Codex偏新增，Antigravity偏修复",
+        "url": "https://tesseract.dev/reports/coding-agents/",
+        "summary": "对二十一款编码代理的追踪显示，近九十天里，Codex命令行更新较偏向新增功能，Antigravity则以修复为主。",
+        "detail": "在各自可读的变更说明中，Codex命令行的新增条目占百分之三十九，Antigravity命令行的修复条目占百分之七十一。报告提供原始数据，便于追踪更新重点，但不同项目的记账方式不一，更新频次不等于代码质量。\n选型时先锁定版本，再用同一仓库的修复任务对照测试通过率、权限打断次数和人工返工量。",
+        "image": "https://tesseract.dev/images/share/tesseract-finished-work.png"
+      },
+      {
+        "date": "12-28",
+        "source": "阿里通义千问团队",
+        "is_en": true,
+        "title": "Qwen Code 0.33.1：网页会话可引用原回复并跳回原段",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+        "summary": "通义千问编码助手更新后，可在网页会话中摘引已完成的回复并跳回原段，托管会话也能集中显示待审批事项。",
+        "detail": "网页端可把助手回复中的选定文字插入输入框，点击引用卡片即可回到原段；托管会话列表也会显示待审批和待回答事项。好处是长会话追问不必重贴整段输出，局限是引用只能定位旧回复，不能证明判断正确。\n做代码复核时，只引用待核验的一段，再附对应文件、差异和测试命令，让代理回到代码找证据。",
+        "image": "https://opengraph.githubassets.com/e6f16cee41bbb61f5354d189783e482ab7fc4346d9c7c2491f42a80b448bd195/QwenLM/qwen-code/releases/tag/v0.33.1"
+      },
+      {
+        "date": "12-28",
+        "source": "Nous研究团队",
+        "is_en": true,
+        "title": "Hermes Agent发布1.1.2稳定版，小范围试验定时重跑",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "summary": "赫尔墨斯代理稳定版覆盖桌面、命令行和云端，并向部分新安装用户试推卡片，询问是否把已完成任务设为定时运行。",
+        "detail": "新版桌面端可预览、比较和恢复文件历史，也能先审查代理提出的记忆变更。定时建议的优点是能复用已跑通的任务，且不经同意不会保存；局限是仅面向同意共享使用指标的部分新安装用户，不覆盖旧安装和消息应用。\n若看见卡片，可先用只读的周报汇总试跑，明确数据范围、频次和结果去向。",
+        "image": "https://opengraph.githubassets.com/3f7657ac2eb9ee5df8d74b27da20d1ac9b552f5580419a124e7b31176e247c59/NousResearch/hermes-agent/releases/tag/v1.1.2"
+      },
+      {
+        "date": "12-27",
+        "source": "谷歌深度思维",
+        "is_en": true,
+        "title": "Gemini Carbon与Neon开始部署密码分析护栏",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "summary": "谷歌开始为两款高阶模型部署密码分析护栏，限制削弱常用密码保护的请求，同时保留安全审查与后量子迁移支持。",
+        "detail": "这是模型使用边界的调整，不是加密标准更新。谷歌称，使用现成密码库加固软件、开展安全审查和规划后量子迁移仍受支持，也承认护栏可能误拒正常任务。\n实操可先让模型盘点所用密码库及版本，列出兼容性检查和回归测试，再由工程师按官方文档复核迁移建议，不让模型自行决定替换方案。",
+        "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w2000-h2000-n-nu"
+      },
+      {
+        "date": "12-27",
+        "source": "阿克西奥斯新闻网",
+        "is_en": true,
+        "title": "OpenAI与谷歌的主动代理开始试水，难点是何时提醒",
+        "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+        "summary": "阿克西奥斯采访发现，模型厂商正让助手从被动问答转向主动提醒，谷歌代理已可发现日程冲突或未付账单。",
+        "detail": "OpenAI高管把识别何时介入列为明年重点，报道也记录了代理连续发短信造成打扰的案例。优势是用户不必反复查询日程；短板是提醒时机不稳，授权范围越广，越难判断哪些信息值得交给助手。\n试用先只给一个日历的读取权限，限定只报冲突，不代改日程，一周后按有用提醒和误报调整范围。",
+        "image": ""
+      },
+      {
+        "date": "12-27",
+        "source": "汤姆硬件网",
+        "is_en": true,
+        "title": "MiniMax M4参与完成55纳米加速器版图，尚无流片实测",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+        "summary": "稀疏注意力加速器由研究人员定架构、模型编写电路代码并推进至版图，目前只在可编程逻辑器件上验证，尚无流片实测。",
+        "detail": "M4按团队提供的规格编写电路代码和测试，并调用七款国产设计工具迭代版图。实证亮点是原型分担了视频生成中的部分注意力计算；最高七点八六倍的能效优势只是单一负载下的设计估算，不是量产芯片实测。\n复用这套流程时，可先让模型做规格到测试的转换，再以仿真和原型结果设验收门槛。",
+        "image": "https://cdn.mos.cms.futurecdn.net/tLLtFtV8FofFBLJdH48T7g-1920-80.jpg"
+      }
+    ],
+    "二、国内要闻与商业": [
+      {
+        "date": "12-29",
+        "source": "人民日报",
+        "is_en": false,
+        "title": "2025年GDP最终核实：现价总量下修1306亿元，实际增速仍为5.0%",
+        "url": "https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200476.html",
+        "summary": "国家统计局最终核实，2025年国内生产总值为1400573亿元，较初步核算减少1306亿元，实际增速不变。",
+        "detail": "年度GDP先初步核算，再用统计年报、财政决算和有关部门年度财务资料作最终核实。此次下修的是按当年价格计算的经济总量；剔除价格变动后，实际增速仍为5.0%。因此，用GDP作分母计算债务率等指标时应更新基数，但不能把总量下修等同于实际增长放缓。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "新华网",
+        "is_en": false,
+        "title": "2027年关税方案公布：936项商品适用进口暂定税率",
+        "url": "https://www.news.cn/fortune/20261228/22162801a5ee44c3b45aab1606df777f/c.html",
+        "summary": "中国自2027年1月1日起对936项商品实施低于最惠国税率的进口暂定税率，并增列钠离子蓄电池等税目。",
+        "detail": "燃料电池气体扩散层、部分含铌铁合金和人工晶状体等将下调进口关税；液晶玻璃基板等国内供给较充足的商品则恢复最惠国税率。调整并非普遍降税，而是降低关键投入品的采购成本，同时撤销部分已有国产替代的商品的临时优惠。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "新华财经",
+        "is_en": false,
+        "title": "2026年地方债发行10.77万亿元，再融资债占比过半",
+        "url": "https://m.cnfin.com/yw-lb/zixun/20261228/4514645_1.html",
+        "summary": "新华财经统计，截至12月28日，全国地方债全年发行约10.77万亿元，同比增长4.49%，净融资约7.15万亿元。",
+        "detail": "再融资债占发行总额约50.6%，新增专项债占约42.3%；全年2万亿元置换债额度中，逾八成在上半年发行。发债总额不等于新增投资：再融资和置换主要用于接续存量债务、缓解集中偿付压力，而新增专项债能否拉动投资，还取决于项目能否及时开工。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "新华网",
+        "is_en": false,
+        "title": "人工智能法草案首次提请审议，拟建立分级分类治理机制",
+        "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+        "summary": "人工智能法草案首次提请全国人大常委会审议，拟建立分级分类治理机制，并对关键人工智能作出特别规定。",
+        "detail": "草案共6章81条，兼顾研发、应用推广和安全治理，拟建立覆盖人工智能全生命周期的风险防治体系，并明确不履行安全义务的法律责任。对企业而言，值得关注的是研发、部署和运营各环节如何承担责任，以及不同行业的应用如何分级，而非所有场景一刀切。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "新华网",
+        "is_en": false,
+        "title": "价格法修正草案初审，拟约束利用算法和补贴实施不正当定价",
+        "url": "https://www1.xinhuanet.com/politics/20261228/a053f8104a3c43048588ce138ebe89a3/c.html",
+        "summary": "价格法修正草案首次提请审议，拟完善低价倾销认定标准，并禁止借算法、平台规则或补贴实施不正当价格行为。",
+        "detail": "草案拟把借虚设项目、拆分项目或捆绑收费收取不合理费用纳入规制，并允许价格主管部门现场检查、开展成本调查。对平台而言，判断促销是否合法，不是只看折扣有多大，还要看补贴和算法的使用是否构成不正当价格行为，或侵害商家的自主定价权。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "地平线官网",
+        "is_en": false,
+        "title": "比亚迪拟认购地平线约3.9亿港元新股，并取得增持权证",
+        "url": "https://www.horizon.auto/news/partnership/497",
+        "summary": "比亚迪拟以约3.9亿港元认购地平线新股，若认股权证全部行使，投资总额约7.8亿港元，双方另签五年合作协议。",
+        "detail": "认股权证初始行使价为每股4.20港元，较新股认购价高约22.1%，意味着近一半潜在投资尚未承诺投入。双方已有逾30款合作车型量产，此次把合作从辅助驾驶延伸至智能座舱、车规芯片和海外供应链，股权安排让车企可以在观察合作进展后再决定是否增持。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "新华网",
+        "is_en": false,
+        "title": "中国石化扩大全链条国产化生产，聚烯烃弹性体年产能达25万吨",
+        "url": "https://www.news.cn/fortune/20261228/c18a4bb3396f4b5a92cf60c9f80d2e3b/c.html",
+        "summary": "中国石化天津石化第二条产线与镇海炼化装置相继投产，推动公司聚烯烃弹性体年产能增至25万吨。",
+        "detail": "聚烯烃弹性体用于光伏组件封装、汽车减重和高端线缆，高端产品长期依赖进口。此次投产的装置在工艺、主催化剂和设备上均采用国产方案，关键进展是把自主技术用于规模化生产；能否进一步替代进口，还要看稳定供货和下游客户验证。",
+        "image": ""
+      },
+      {
+        "date": "12-27",
+        "source": "国家统计局",
+        "is_en": false,
+        "title": "前11个月规上工业利润增长14.8%，电子与汽车制造业表现分化",
+        "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html",
+        "summary": "前11个月全国规模以上工业企业利润同比增长14.8%，电子设备制造业利润翻倍，汽车制造业下降28.5%。",
+        "detail": "同期规上工业营收增长6.6%，营业收入利润率升至5.68%，但应收账款平均回收期延至72.2天。电子、有色冶炼利润走强，汽车和非金属矿物制品行业利润下滑。总量改善并不意味着各行业同步复苏，账面利润增加也未必意味着回款加快。",
+        "image": ""
+      }
+    ],
+    "三、国际要闻": [
+      {
+        "date": "12-29",
+        "source": "半岛电视台",
+        "is_en": true,
+        "title": "美国空袭哈瓦那后古巴宣布断交，迪亚斯-卡内尔拒绝让步",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
+        "summary": "美国空袭哈瓦那后，古巴宣布与美国断交并拒绝在压力下让步，特朗普则表示不排除采取进一步军事行动。",
+        "detail": "在数月制裁和燃料封锁后，美军于12月28日空袭哈瓦那港。美方称目标与古巴无人机和导弹项目有关；古巴否认曾为攻击美国而获取或研发进攻性武器，并称袭击造成一人受伤。\n古巴外长宣布断交，要求美国外交人员离境，并暂停接收遣返移民的航班。双方的外交与移民合作因此受冲击。",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T213051Z_1198043344_RC28HPAFJNMO_RTRMADP_3_CUBA-CRISIS-USA-PROTEST-2-1798502656.jpg?resize=1920%2C1440"
+      },
+      {
+        "date": "12-28",
+        "source": "美联社",
+        "is_en": true,
+        "title": "俄军袭击乌克兰致4人死亡，基辅在新年停火前再度停电",
+        "url": "https://apnews.com/article/russia-ukraine-war-attacks-truce-3b830643ac825f3c5fafdb6bae79fd01",
+        "summary": "乌克兰官员称，俄军新一轮袭击造成四人死亡并导致基辅停电，美方斡旋的新年临时停火尚未开始。",
+        "detail": "俄乌在首轮圣诞停火期间互指对方违规，第二轮临时停火定于12月31日至1月2日。乌方警告，俄军可能在停火前发动更大规模袭击，已向联合国、欧盟和北约通报。\n与此同时，普京向芬兰总统斯图布承认，一枚俄方导弹上周因技术故障越境。战事延续与导弹越境事件凸显了短暂停火难以缓解的地区安全压力。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "美联社",
+        "is_en": true,
+        "title": "特朗普不签也不否决，美国芯片出口管制法案将于1月1日成法",
+        "url": "https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd",
+        "summary": "特朗普决定不签署也不否决芯片出口管制法案，法案将于明年元旦成法，进一步限制对华芯片设备和服务出口。",
+        "detail": "美国国会两院通过法案后，特朗普改变此前表示将签署的立场。法案在既有禁限措施上增加先进芯片追踪要求，并收紧对华制造设备出口及部分第三国企业提供的设备维护服务。\n欧盟对此表示遗憾，中国商务部警告将采取反制。荷兰光刻机厂商及日韩硬件供应商也可能受到波及。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "日本银行",
+        "is_en": true,
+        "title": "日本央行公布加息会议意见：委员对收紧节奏仍有分歧",
+        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+        "summary": "日本央行加息至百分之一点五后公布会议意见，有委员担心日元走弱推高物价，也有委员主张等待消费改善。",
+        "detail": "日本央行在12月17日至18日的会议上以七票对两票决定加息0.25个百分点。28日公布的意见摘要显示，支持加息者认为金融环境仍宽松，并担心日元贬值进一步推高物价。\n另有意见主张先观察工资、消费及此前加息的滞后影响。此次发布未作出新的利率决定，也未承诺下一次加息时点。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "半岛电视台",
+        "is_en": true,
+        "title": "学生运动支持的化学教授赛契奇赢得塞尔维亚总统选举",
+        "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president",
+        "summary": "塞尔维亚选举委员会初步计票显示，学生运动支持的化学教授赛契奇以约八成五得票赢得总统选举。",
+        "detail": "2024年火车站雨棚坍塌引发反腐抗议，学生运动随后组建政治联盟，并在今年10月的议会选举中拿下250席中的140席。前总统武契奇领导的政党抵制了此次总统选举。\n塞尔维亚行政权主要由总理掌握，但总统参与制定外交政策。新领导层能否推进法治改革，将影响该国的入欧进程。",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3214cba99e-1798444235.jpg?resize=1920%2C1440"
+      },
+      {
+        "date": "12-28",
+        "source": "卫报",
+        "is_en": true,
+        "title": "孟加拉国前总理哈西娜在印孟边境被拒入境",
+        "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+        "summary": "流亡印度两年多的孟加拉国前总理哈西娜试图从陆路回国却在边境被拒，孟方政府坚持只能按引渡程序移交。",
+        "detail": "哈西娜在2024年抗议浪潮中下台并逃往印度，次年因反人类罪被缺席判处死刑。她于28日抵达印孟陆路口岸但未能入境，并称下月将再试。\n现政府拒绝安排她自行回国，坚持按双边条约办理引渡。孟加拉国安全部队与哈西娜所属政党的支持者同日发生致命冲突，现任总理召集多党紧急磋商。",
+        "image": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0e12377a54dde3aae8dea46684e6ec5e"
+      },
+      {
+        "date": "12-28",
+        "source": "海峡时报",
+        "is_en": true,
+        "title": "日本三井住友确认评估增持印度Yes银行，控股尚未敲定",
+        "url": "https://www.straitstimes.com/business/japans-sumitomo-mitsui-set-to-acquire-indias-yes-bank-reports",
+        "summary": "日本三井住友金融集团确认正评估增持印度Yes银行，但未公布交易方案，后者董事会将于30日审议融资。",
+        "detail": "三井住友目前持有印度Yes银行约四分之一股份。日本媒体称，集团正考虑通过注资取得控股权，但各家对投资金额和最终持股比例的报道不一。\n三井住友确认正在评估增持，称暂无须披露的事项。Yes银行也只确认董事会将审议融资。若最终取得控股权，三井住友将扩大在印度零售银行市场的布局。",
+        "image": "https://cassette.sphdigital.com.sg/image/straitstimes/d089f86bc0803ba34e2c3ffa22a0295883d1d08f6900bb742a99a1d969ac5219?t=og"
+      }
+    ],
+    "四、足球头条": [
+      {
+        "date": "12-27",
+        "source": "美国全国广播公司体育频道",
+        "is_en": true,
+        "title": "阿森纳1比1战平水晶宫，榜首优势缩至4分",
+        "url": "https://www.nbcsports.com/soccer/live/crystal-palace-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-27",
+        "summary": "哈弗茨先拔头筹，迪萨西头球扳平，阿森纳客场1比1战平水晶宫，虽以38分继续领跑，但只领先曼城4分。",
+        "detail": "第71分钟，哈弗茨接厄德高直塞破门，进球经视频助理裁判复核后有效；第80分钟，迪萨西接镰田大地的任意球传中头球扳平。\n阿森纳由37分增至38分，仍居榜首；水晶宫由12分增至13分，升至第19位。",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/bef33a4/2147483647/strip/true/crop/8176x4599+0+397/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fa2%2Ff52e3a8d41709c9fe0b0e2f44022%2F2311916934.jpg"
+      },
+      {
+        "date": "12-27",
+        "source": "切尔西官网",
+        "is_en": true,
+        "title": "若昂·佩德罗重返首发戴帽，切尔西3比1胜考文垂",
+        "url": "https://www.chelseafc.com/en/news/article/match-report-coventry-city-1-3-chelsea",
+        "summary": "若昂·佩德罗伤愈后首次重返首发便包办三球，帮助切尔西客场3比1击败考文垂，积分升至26分，排名升至第八。",
+        "detail": "若昂·佩德罗第7分钟接古斯托低传破门，下半场又在第56、62分钟先后接帕尔默和罗杰斯传球得分。梅森-克拉克第76分钟为考文垂扳回一球。\n切尔西由23分增至26分，从第十升至第八；考文垂仍积16分，列第16位。",
+        "image": "https://res.cloudinary.com/chelsea-production/image/upload/c_fit,h_630,w_1200/v1/editorial/match-reports/2026-27/Coventry%20%28A%29/GettyImages-2311895922"
+      },
+      {
+        "date": "12-27",
+        "source": "曼联官网",
+        "is_en": true,
+        "title": "曼联2比0击败诺丁汉森林，从垫底升至第17位",
+        "url": "https://www.manutd.com/en/news/report-manchester-united-2-nottingham-forest-0-dec-2026",
+        "summary": "蒂勒曼斯和拉什福德下半场开局连进两球，曼联主场2比0击败诺丁汉森林，拿到赛季联赛首次零封并脱离降级区。",
+        "detail": "上半场芒特的进球因进攻过程中多尔古越位被判无效。易边后蒂勒曼斯率先破门，拉什福德随后接布鲁诺·费尔南德斯的战术角球低射扩大比分。\n曼联拿到本季联赛第三胜，积分从11分增至14分，由垫底升至第17位。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "阿斯报",
+        "is_en": false,
+        "title": "曼城客战埃弗顿，赢球即可把榜首分差缩至1分",
+        "url": "https://as.com/futbol/internacional/everton-manchester-city-tv-horario-donde-y-como-ver-la-premier-league-online-f202612-n/",
+        "summary": "曼城将在北京时间12月30日凌晨客战埃弗顿，若拿下这场英超第18轮比赛，将暂时把与榜首阿森纳的分差缩至1分。",
+        "detail": "比赛于北京时间12月30日04:15在希尔迪金森球场开球。曼城上轮客场2比1击败纽卡斯尔联，以34分排名第二；埃弗顿上轮主场0比2负于桑德兰。\n本场早于阿森纳客战富勒姆，曼城若胜，将先把积分增至37分。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "利物浦官网",
+        "is_en": true,
+        "title": "利物浦客战维拉争前四，两队仅差2分",
+        "url": "https://lfcbeta.liverpoolfc.com/news/alisson-becker-aston-villa-liverpool-preview",
+        "summary": "利物浦将在北京时间12月31日凌晨客战连续13轮英超不败的阿斯顿维拉，两队分列第四、第五，仅差2分。",
+        "detail": "比赛于北京时间12月31日04:15在维拉公园开球。利物浦积30分，维拉积28分，主队若胜便可反超。\n门将阿利松赛前指出，红军近八场各项赛事有五场被对手扳平，球队必须改善领先后的处理，避免重蹈覆辙。",
+        "image": "https://images.ctfassets.net/rm6ms1yxue4m/4G4a1ew1ICLtJsUhjQpL8b/be53d15d5fb4ffadbc3925b7068aee75/alisson-becker-liverpool-fc-281226.jpg?w=1200&h=630&fit=crop&f=face"
+      },
+      {
+        "date": "12-28",
+        "source": "曼联官网",
+        "is_en": true,
+        "title": "曼联年度末战主场迎桑德兰，昂古洛停赛",
+        "url": "https://www.manutd.com/en/news/how-to-watch-and-follow-united-v-sunderland-on-30-dec-2026",
+        "summary": "曼联将在北京时间12月31日凌晨主场迎战领先自己3分的桑德兰，客队前锋昂古洛累积五张黄牌停赛一场。",
+        "detail": "英超第18轮比赛于北京时间12月31日03:30在老特拉福德开球，是曼联2026年最后一场比赛。\n桑德兰上轮击败埃弗顿，结束各项赛事四场不胜，但该场进球的昂古洛因累积黄牌缺席，队长扎卡与前锋布罗贝也因伤缺阵。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "英超官网",
+        "is_en": true,
+        "title": "阿森纳客战富勒姆，榜首对阵降级区球队",
+        "url": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+        "summary": "英超领头羊阿森纳将在北京时间12月31日凌晨做客富勒姆，面对已连续九轮联赛不胜且近三轮均未进球的对手。",
+        "detail": "伦敦德比于北京时间12月31日03:30开球。富勒姆积13分排名第18，近九轮五平四负，最近三场联赛全败且没有进球。\n英超官网赛前指出，阿森纳近七轮有五场战平，面对富勒姆可能采用的低位防守，创造机会是关键。",
+        "image": ""
+      }
+    ],
+    "五、深度长文": [
+      {
+        "date": "12-28",
+        "source": "界面新闻",
+        "is_en": false,
+        "title": "以投带贸、以贸稳链，贸投一体化重塑企业出海逻辑",
+        "url": "https://www.jiemian.com/article/15493570.html",
+        "summary": "中国将贸易投资一体化提升至战略层面，海外设厂正从传统出口的替代选项转变为拉动国内产业链出口的新动力。",
+        "detail": "2026年中央经济工作会议将深入实施贸易投资一体化战略列为高水平对外开放的首要部署。界面新闻通过采访多位经济学者指出，这一变化背后是全球价值链分工的重构。过去中国企业主要进口设备、技术和关键零部件，在国内加工后出口；如今则开始主动配置全球产能，通过跨境投资创造新的贸易需求。\n\n典型案例是中国企业赴东南亚建设生产线，从国内采购机器设备、零部件及配套服务，再根据当地订单增长决定是否扩大产能。第140届广交会首次设立贸投一体化展区，集中展示海外仓、国际产能合作等业务。2026年7月和12月，两项对外投资管理制度相继实施，为海外经营提供制度保障。\n\n反直觉之处在于，制造环节向海外转移并不必然削弱国内出口，反而可能扩大上游设备和中间品需求。真正决定产业收益的，是国内企业能否掌握技术、供应商网络和全球分销渠道。与此同时，法律合规、汇率管理、信用保险等专业服务，也将成为制造业国际竞争力的重要组成部分。",
+        "image": ""
+      },
+      {
+        "date": "12-23",
+        "source": "Ars Technica（科技艺术）",
+        "is_en": true,
+        "title": "特朗普警告可能爆发大规模贸易战，2027年芯片短缺预计将进一步恶化",
+        "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+        "summary": "美国国会通过新一轮芯片出口管制法案，中国潜在的稀土反制与人工智能需求激增可能共同加剧全球芯片短缺。",
+        "detail": "美国国会通过针对先进芯片出口的新管制法案，但截至报道发布时，特朗普尚未表明将签署该法案。报道指出，如果中国进一步限制稀土及相关设备出口，美国试图限制竞争对手算力的政策，可能反过来削弱全球半导体制造能力。2024年，中国占全球磁体用稀土精炼产量的91%，这种供应集中度构成重要谈判筹码。\n\n产业链承受的冲击并不均衡。英伟达已经在业绩预测中将中国数据中心收入按零计算，新增限制对其直接影响可能有限。相比之下，荷兰光刻机制造商阿斯麦约四分之一的销售额来自中国，其中一半可能因新规而流失。设备供应商既依赖中国市场，又面临关键材料供应受限的风险。\n\n更深层的矛盾是人工智能正在挤占消费电子产能。德勤预计，2027年人工智能需求可能消耗多达90%的先进芯片，存储芯片短缺或到2028年下半年才有所缓解。原本针对高端算力的地缘竞争，最终可能通过设备、材料和产能瓶颈，将成本传导给普通手机与电脑消费者。",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg"
+      }
+    ]
+  },
+  "archive": {
+    "title": "【睡前消息1039】政治死人柯文哲 被赖清德判活了",
+    "date": "2026-07-09",
+    "ep": 1039,
+    "url": "https://github.com/bedtimenews/bedtimenews-archive-contents/blob/main/main/1001-1100/1039.md",
+    "page": "articles/ma_1039.html",
+    "summary": "作为民众党领袖，柯文哲要求民众党拿出经费购买自己的肖像权，既不体面，也违反法律，本来已经是政治死人。但被赖清德强行重判17年之后，柯文哲又变成了有用的政治工具。"
+  }
+}
