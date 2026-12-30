@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-30",
+  "sections": {
+    "一、AI 与科技前沿": [
+      {
+        "date": "12-29",
+        "source": "谷歌官方博客",
+        "is_en": true,
+        "title": "谷歌月报披露 Gemini Helium 效率数据：内部编码测试估算成本下降两至三成",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+        "summary": "谷歌月报称，Helium 在达到 Hydrogen 同等智力测试分数时，输出词元减少逾四成。",
+        "detail": "这是十二月新品回顾，不是当天首发。谷歌称，Helium 已向 Gemini API、AI Studio 和 Antigravity 等入口推送，内部编码测试估算成本降低两至三成，但不能直接外推到自己的项目。\n可用同一批文档抽取和单测编写任务对照 Hydrogen，记录正确率、耗时和每个验收通过任务的成本。",
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-models-2784x1566.width-1300.png"
+      },
+      {
+        "date": "12-29",
+        "source": "阿克西奥斯新闻网",
+        "is_en": true,
+        "title": "Anthropic 停止未预先披露的 Claude Desktop 设备检查试验",
+        "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+        "summary": "Anthropic 停止了此前未披露的桌面端反滥用试验，称覆盖不到一成个人账户，正删除所收集的数据。",
+        "detail": "试验旨在识别批量注册和转售账号。媒体审查发现组件能探查磁盘加密及杀毒状态，但组件能读取的范围不等于实际采集范围；公司称没有读取聊天、文档或键入内容，也未在团队及企业账户运行。\n个人用户可升级桌面端以移除停用代码；在工作电脑上使用个人订阅的团队，应单独核查这类安装。",
+        "image": ""
+      },
+      {
+        "date": "12-29",
+        "source": "Claude Code 公开问题库",
+        "is_en": true,
+        "title": "用户实测：Claude 项目中的旧线程可能不加载新账户指令",
+        "url": "https://github.com/anthropics/claude-code/issues/121335",
+        "summary": "一名用户发现，修改账户指令后，Claude 已开启的项目主对话和云端线程未读到新规则，而新线程读到了。",
+        "detail": "复测中，项目设置里的重启操作让使用 Opus 5.6 的主对话在保留历史的同时读到新规则，但使用 Sonnet 5.6 的旧线程仍未读到。这是单用户报告，并非官方确认的普遍行为。\n交接长任务时，可为规则加版本号，让各线程先复述关键变更；读不到就新建线程并带上任务摘要。",
+        "image": "https://opengraph.githubassets.com/7f1577316cf6d21af391968480e75dd7e59cdd6b645289ad4940bb483a71f20a/anthropics/claude-code/issues/121335"
+      },
+      {
+        "date": "12-28",
+        "source": "OpenAI 开发者社区",
+        "is_en": true,
+        "title": "Codex Cloud 上线 iPhone 和 iPad 应用交互预览",
+        "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+        "summary": "Codex Cloud 现在可从手机或电脑生成苹果手机和平板应用的交互预览，并在同一对话中继续修改。",
+        "detail": "Plus、Pro 和 Business 用户可在 Codex 选云环境，不用先配置 Xcode，就能边聊边点击预览，适合在拿到真机包之前验证页面流程。预览不是原生安装，签名和真机测试仍要回到苹果开发流程。\n先要求生成一条完整操作路径，逐屏核对导航、空状态和错误提示，再决定是否投入原生开发。",
+        "image": "https://us1.discourse-cdn.com/openai1/optimized/4X/6/c/2/6c25486099b37cdf9c19799f5882256f3bbbb304_2_1024x537.png"
+      },
+      {
+        "date": "12-28",
+        "source": "谷歌人工智能开发者论坛",
+        "is_en": true,
+        "title": "Antigravity 可在对话里直接部署网页应用，合资格账户最多免费托管十个",
+        "url": "https://discuss.ai.google.dev/t/build-and-publish-live-web-apps-straight-from-antigravity/218876",
+        "summary": "谷歌让 Antigravity 的远程代理直接生成并托管网页应用，在对话中交付可访问的网址。",
+        "detail": "在远程代理会话里要求构建并部署，按提示连接同一谷歌个人账户，即可配置 Cloud Run 托管、持久数据库和谷歌登录。合资格的个人 Pro、Ultra 账户最多可部署十个免费应用，资格有地区限制。\n适合用假数据做可分享的演示；接入真实数据前，先用两个测试账号检查数据能否跨账号读取。",
+        "image": "https://d3qe71uytubmmx.cloudfront.net/original/3X/a/1/a1a312483275d5005cea37d6b096cfcea649adab.gif"
+      },
+      {
+        "date": "12-28",
+        "source": "亚马逊云科技官方博客",
+        "is_en": true,
+        "title": "AWS 发文详解 Codex 托管代理：会话留在 Bedrock，工具由客户控制",
+        "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+        "summary": "亚马逊云科技演示如何托管 Codex 的代理循环，同时让工具在客户控制的计算环境中执行。",
+        "detail": "这篇教程不是首次发布预览。Bedrock 保留推理与会话状态，沿用 AWS 身份授权，不需要 OpenAI 密钥。预览仅在部分区域可用，不单收托管费，但推理和资源照常计费。\n可照文中的发票案例，用只读权限核对模拟订单，再用同一会话复核更正版本，不给代理付款权限。",
+        "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-featured-image-1-1121x630.png"
+      },
+      {
+        "date": "12-28",
+        "source": "全栈学校开发者专栏",
+        "is_en": true,
+        "title": "同一需求加三十五项盲测：Codex 与 Claude Code 各跑六轮",
+        "url": "https://dev.to/fullstackschool/codex-vs-claude-code-on-one-app-spec-and-a-hidden-test-suite-4dp5",
+        "summary": "同一小型接口项目各跑六次，Claude Code 六次首轮通过全部盲测，Codex 五次，另一次修正后通过。",
+        "detail": "这是一项小样本对照，不能据此给工具排总名次。Claude Code 用的输入词元更少，但没留下可复跑的测试；Codex 每轮都留了测试，却有一轮因数据库残留状态而漏掉排序错误。\n实操上，把验收测试独立于代理生成的代码，每轮重置测试数据库和序号，再检查代理留下的测试能否复跑。",
+        "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ffullstack.school%2Fdevto%2Fcover%2Fcodex-vs-claude-code.png"
+      },
+      {
+        "date": "12-28",
+        "source": "arXiv 预印本平台",
+        "is_en": true,
+        "title": "蚂蚁团队公开双工语音模型 LLaDA3.0-Live，可边说边听用户插话",
+        "url": "https://arxiv.org/abs/2612.44721",
+        "summary": "蚂蚁团队公开中英双工语音模型，用户可打断正在播报的回答，也能在后台任务执行时继续对话。",
+        "detail": "按作者报告，模型约在六百毫秒内响应插话，插话结束后约九百九十毫秒恢复；对话动态得分为九十四点三，但工具委派首轮通过率只有百分之五十三，不能把对话流畅当成办事可靠。\n适合先做可打断的语音问答，用带噪声、停顿和中途改口的录音测延迟，并对工具结果单独验收。",
+        "image": ""
+      }
+    ],
+    "二、国内要闻与商业": [
+      {
+        "date": "12-30",
+        "source": "经济参考报",
+        "is_en": false,
+        "title": "2027年“两新”政策调整：新能源车新购纳入补贴，普通家电和数码产品退出",
+        "url": "https://www.cnfin.com/hg-lb/detail/20261230/4515552_1.html",
+        "summary": "国家发展改革委和财政部明确，明年消费品补贴聚焦新能源车、家庭安全节能及适老改造和北方燃气壁挂炉换新等领域。",
+        "detail": "新能源乘用车和皮卡不必先报废或置换旧车，新购也可获得支持；普通家电和数码产品不再列入全国补贴范围，家庭清洁机器人纳入。\n设备更新增加住宅二次供水设施等项目。资金投向由普遍刺激换新，转向兼顾节能、安全和民生改造。",
+        "image": ""
+      },
+      {
+        "date": "12-29",
+        "source": "财新",
+        "is_en": false,
+        "title": "两笔债券二次展期受挫，万科研究整体处置130.34亿元境内公开债",
+        "url": "https://www.caixin.com/2026-12-29/102520154.html",
+        "summary": "万科两笔中票的二次展期议案先后未获通过，公司转而研究境内公开债整体解决方案，涉及十三只债券和约一百三十亿元本金。",
+        "detail": "纳入研究范围的是七只公司债和六只中票，尚未公布统一兑付条款或时间表。\n逐笔谈判容易让不同批次债权人围绕现金兑付比例和先后顺序反复博弈；整体协商可以统筹有限现金，但不等于展期已经获批，后续仍须看各期持有人的表决。",
+        "image": "https://img.caixin.com/2026-12-29/179853551723172_560_373.jpg"
+      },
+      {
+        "date": "12-29",
+        "source": "新华社",
+        "is_en": false,
+        "title": "单抗类生物药首次全国集采开标，45个产品拟中选",
+        "url": "https://www.xinhuanet.com/politics/20261229/fd0bea0734bf4bd697d35271f1d53fe9/c.html",
+        "summary": "单抗类生物药首次全国集采在合肥开标，八个注射剂品种全部采购成功，二十四家企业的四十五个产品获得拟中选资格。",
+        "detail": "全国七千余家医药机构申报逾一千四百六十万支需求，覆盖肿瘤和多种慢病用药。\n集采只纳入符合条件的成熟品种，医院申报的品牌若中选可直接匹配供应；适应症较少的类似药则降低带量比例，在压低采购成本的同时保留临床选择。",
+        "image": ""
+      },
+      {
+        "date": "12-29",
+        "source": "新华财经",
+        "is_en": false,
+        "title": "国家能源局明确绿电直连、智能微电网等新业态并网规则",
+        "url": "https://www.cnfin.com/dz-lb/detail/20261229/4515385_1.html",
+        "summary": "国家能源局印发暂行规范，明确绿电直连、智能微电网和源网荷储一体化等项目接入公共电网的技术要求和办理流程。",
+        "detail": "过去电源、负荷和储能分别适用不同接入规则，组合成项目后，与公共电网的责任边界不清。\n新规明确电压等级、连接点和各环节办理时限，原则上要求专线接入、鼓励单点并网，为项目自主运营和参与电力交易提供更明确的条件。",
+        "image": ""
+      },
+      {
+        "date": "12-29",
+        "source": "国家统计局",
+        "is_en": false,
+        "title": "2025年数字经济核心产业占GDP的11.0%，数字技术应用业贡献最大",
+        "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261229_1966197.html",
+        "summary": "国家统计局核算显示，2025年数字经济核心产业增加值达15.34万亿元，占国内生产总值的11.0%。",
+        "detail": "数字技术应用业占核心产业增加值的44.9%，高于数字产品制造业的33.6%，两者合计贡献近八成。\n这一口径核算的是提供数字技术、产品和服务，以及依赖数据和数字技术的经济活动，并不等同于所有行业数字化后创造的产出。",
+        "image": ""
+      },
+      {
+        "date": "12-29",
+        "source": "证券日报",
+        "is_en": false,
+        "title": "主流电子布年内涨价近286%，中国巨石等企业推进扩产",
+        "url": "https://www.stcn.com/article/detail/4399327.html",
+        "summary": "卓创资讯数据显示，主流7628电子布年内由每米约4.15元升至16元附近，多家上市公司同时加码电子布产能。",
+        "detail": "算力设备拉动高速、低介电电子布需求，厂商优先排产高附加值品种，反而挤压常规厚布供给；下游印制电路板厂商年末赶工备货，又推高短期需求。\n中国巨石、中材科技等已布局扩产，涨价能否持续要看新增产能投放和下游成本承受力。",
+        "image": ""
+      },
+      {
+        "date": "12-29",
+        "source": "澎湃新闻",
+        "is_en": false,
+        "title": "蚂蚁灵波完成60亿元A轮融资，推进机器人基础模型商业化",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34806506",
+        "summary": "蚂蚁集团旗下灵波科技完成60亿元A轮融资，二十余家机构参投，资金将用于具身智能基础模型研发和商业化。",
+        "detail": "灵波把重点放在感知、预测和动作执行模型，联手机器人本体厂商和系统集成商，在工业上下料、物流分拣等场景验证。\n这一路径能否走通，取决于同一套模型能否适配不同硬件和工序，把单点试用变成可复制的批量交付。",
+        "image": "https://imgpai.thepaper.cn/newpai/image/media/1798511363979_jbdtfA_1798511363979.png"
+      }
+    ],
+    "三、国际要闻": [
+      {
+        "date": "12-29",
+        "source": "半岛电视台",
+        "is_en": true,
+        "title": "安理会紧急讨论美国空袭古巴，会议未采取行动",
+        "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+        "summary": "美军空袭哈瓦那后，联合国安理会召开紧急会议，秘书长古特雷斯谴责打击违反国际法，美方则以自卫为由辩护。",
+        "detail": "美国28日空袭哈瓦那军事设施，应古巴请求，中国和俄罗斯推动安理会次日召开紧急会议。古特雷斯呼吁各方停止进一步军事行动，中俄法批评美方动武。\n美国代表称行动旨在保护本土，古巴代表否认拥有用于攻击美国的武器。安理会未采取行动，哈瓦那已宣布切断剩余对美外交联系。",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33fad1148d-1798568657.jpg?resize=1920%2C1440"
+      },
+      {
+        "date": "12-30",
+        "source": "新华网",
+        "is_en": false,
+        "title": "俄乌拟在白俄罗斯交换1400名被俘人员",
+        "url": "https://www.news.cn/20261230/9a8f6cef849944c1b2d04e6a1503fb4d/c.html",
+        "summary": "俄罗斯总统助理梅金斯基说，俄乌将于12月30日至31日各移交700名被俘人员，新年短暂停火也将启动。",
+        "detail": "梅金斯基说，本轮交换旨在落实俄美乌此前在阿布扎比达成的协议。美国总统特朗普称，双方将在白俄罗斯移交人员，新年停火定于莫斯科时间12月31日零时一分生效。\n此前双方已在美国斡旋下进行过交换，但圣诞停火期间互指对方违约；换俘为被俘人员回家提供机会，尚不意味着长期停火取得突破。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "法国《世界报》",
+        "is_en": true,
+        "title": "欧盟对俄液化天然气长期合同禁令元旦生效",
+        "url": "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html",
+        "summary": "欧盟将于2027年元旦结束俄罗斯液化天然气长期合同的进口过渡期，欧洲冬季补货与俄方寻找新买家都将承压。",
+        "detail": "欧盟正分阶段退出俄罗斯天然气，液化天然气短期合同的过渡期已于4月结束，长期合同禁令定于2027年1月1日生效，管道气另有时间表。\n欧洲入冬时库存偏低，寒潮来临时可能需要在现货市场争购船货；俄罗斯则要为原本销往欧洲的货源寻找亚洲买家，并调整海运安排。",
+        "image": "https://img.lemde.fr/2026/12/23/0/76/5328/3552/1440/960/60/0/d17bddd_upload-1-hewxhbk266ae-afp-20230425-33dt9ac-v1-highres-croatiaeconomygasukrainerussia.jpg"
+      },
+      {
+        "date": "12-29",
+        "source": "联合早报",
+        "is_en": false,
+        "title": "美国11月货物贸易逆差扩大至1627亿美元，创历史新高",
+        "url": "https://www.zaobao.com.sg/finance/world/story20261229-10217808",
+        "summary": "美国11月货物贸易逆差环比扩大8.7%至1627亿美元，创历史新高，人工智能基建带动设备进口是推手之一。",
+        "detail": "美国人口普查局28日公布初值，11月货物进口增至3736亿美元，出口环比下降3%至2109亿美元，逆差超过2025年3月的前高。\n上次创纪录与企业赶在关税生效前备货有关；这一次，人工智能基建推高了资本货物进口。货物逆差扩大可能拖累第四季度经济增速。",
+        "image": "https://cassette.sphdigital.com.sg/image/zaobao/170ae8c24d46d34eadec2d91ea76453da54f48835bc4e2aa84dd5eaaf2cff7f9"
+      },
+      {
+        "date": "12-29",
+        "source": "亚洲新闻台",
+        "is_en": true,
+        "title": "马来西亚改组内阁：扎希不复任副总理，获邀改任部长",
+        "url": "https://www.channelnewsasia.com/asia/malaysia-anwar-zahid-dpm-umno-6740501",
+        "summary": "马来西亚总理安华宣布只保留法迪拉一名副总理，巫统主席扎希不再复任，获邀改任总理署部长，须在年底前答复。",
+        "detail": "扎希领导的国阵上周宣布撤回对安华的支持，引发团结政府能否维持的疑问。安华29日宣布小幅改组内阁，保留多数巫统部长，扎希若接受新职则须重新宣誓。\n砂拉越政党联盟的法迪拉成为唯一副总理，高教部长也改由该联盟人士出任，东马政党在内阁中的分量随之上升。",
+        "image": "https://dam.mediacorp.sg/image/upload/s--Uh2aXl-3--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/29/anwar-ibrahim_ipoh_facebook.jpeg?itok=mO_Q2PbL"
+      },
+      {
+        "date": "12-29",
+        "source": "南华早报",
+        "is_en": true,
+        "title": "蚂蚁孵化的具身智能公司灵波完成60亿元首轮融资",
+        "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+        "summary": "蚂蚁集团孵化的具身智能公司灵波完成60亿元人民币首轮融资，逾20家投资方参与，资金将用于模型研发和商业化。",
+        "detail": "灵波由蚂蚁集团内部项目孵化，面向机器人开发基础模型。公司29日披露，首轮融资获得逾20家产业和财务投资方支持，蓝思科技参与投资的消息获不同媒体信源印证。\n公司称，新资金将用于继续研发面向物理世界的基础模型，并加快商业部署。这笔融资让灵波有更多资源独立拓展机器人软件业务。",
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/29/01230fb7-6b10-4c0b-b919-2d2ea2e9bb14_70f262a3.jpg?itok=EqBZCW5Y&v=1798520170"
+      }
+    ],
+    "四、足球头条": [
+      {
+        "date": "12-29",
+        "source": "曼城官网",
+        "is_en": true,
+        "title": "曼城客场0比0战平埃弗顿，多赛一场距榜首3分",
+        "url": "https://live.mancity.com/news/mens/everton-v-city-29-december-2026-63934169",
+        "summary": "曼城客场与埃弗顿互交白卷，连续八轮英超不败，积分升至35分，在多赛一场的情况下落后榜首阿森纳3分。",
+        "detail": "双方均无进球。下半场哈兰德的凌空射门被塔尔科夫斯基在门线上头球解围；首次出战英超的曼城门将鲁利上半场连续扑出乔治和阿尔卡拉斯的射门。\n曼城由34分增至35分，仍居第二；埃弗顿由18分增至19分。",
+        "image": "https://www.mancity.com/meta/media/1xxo0pq5/drawlossreport.png"
+      },
+      {
+        "date": "12-29",
+        "source": "阿斯报",
+        "is_en": false,
+        "title": "阿森纳客战富勒姆，取胜即可恢复6分领先",
+        "url": "https://as.com/futbol/internacional/fulham-arsenal-tv-horario-donde-y-como-ver-la-premier-league-online-f202612-n/",
+        "summary": "英超领头羊阿森纳将在北京时间12月31日凌晨客战富勒姆，若全取三分，就能把对曼城的领先优势恢复到6分。",
+        "detail": "英超第18轮这场伦敦德比将于北京时间12月31日3时30分在克拉文农场开球。阿森纳上轮客场1比1战平水晶宫，目前以38分领跑；曼城先赛一场积35分。富勒姆上轮主场0比4负于布莱顿，此役将继续坐镇主场。",
+        "image": "https://img.asmedia.epimg.net/resizer/v2/SZQU4WJ2EZKMHEM33JFLYORDNY.jpg?auth=624a47e3d6ab5bb88c522024fff2d2e8587846a0747e0cb4962a46d009e8b14d&width=1472&height=828&focal=4145%2C775"
+      },
+      {
+        "date": "12-29",
+        "source": "利物浦官网",
+        "is_en": true,
+        "title": "利物浦客战维拉：阿劳霍解禁，凯尔凯兹停赛",
+        "url": "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-team-news-december-2026",
+        "summary": "利物浦客战阿斯顿维拉前确认阿劳霍解禁，凯尔凯兹累积五张黄牌停赛一场，范戴克等人能否出战尚未确定。",
+        "detail": "比赛将于北京时间12月31日4时15分在维拉公园开球。利物浦上轮1比1战平赫尔城，巴尔科拉、加克波、赫拉芬贝赫和范戴克均缺席，主帅伊劳拉尚未确认他们能否复出。布拉德利、远藤航和埃基蒂克继续缺阵。",
+        "image": "https://images.ctfassets.net/rm6ms1yxue4m/4yt67graWfYCQFj6385bXe/9b60d67dae1112eadf42953af8e9865f/ronald-araujo-liverpool-fc-271226.jpg?w=1200&h=630&fit=crop&f=face"
+      },
+      {
+        "date": "12-29",
+        "source": "曼联官网",
+        "is_en": true,
+        "title": "曼联主场迎战桑德兰，利桑德罗·马丁内斯恢复训练",
+        "url": "https://www.manutd.com/en/news/team-news-for-united-v-sunderland-30-dec-2026",
+        "summary": "曼联将在老特拉福德迎战桑德兰，伤缺数周的利桑德罗·马丁内斯已恢复训练，波切蒂诺尚未确认他能否登场。",
+        "detail": "比赛将于北京时间12月31日3时30分开球。曼联上轮2比0击败诺丁汉森林；库尼亚因病和轻伤错过该场比赛，周二仍未与德利赫特一同归队训练，芒特和齐尔克泽也未出现在公开训练画面中。桑德兰前锋安古洛累积黄牌停赛。",
+        "image": ""
+      },
+      {
+        "date": "12-29",
+        "source": "切尔西官网",
+        "is_en": true,
+        "title": "切尔西确认帕莱斯特拉伤缺数周，詹姆斯和哈托继续缺阵",
+        "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-updates-on-marco-palestra-reece-james-and-jorrel-hato",
+        "summary": "切尔西主帅哈维·阿隆索确认，帕莱斯特拉因伤将缺阵数周，队长里斯·詹姆斯和哈托也无缘客战伊普斯维奇。",
+        "detail": "切尔西将于北京时间12月31日4时15分在波特曼路球场迎来年度最后一战。帕莱斯特拉上周受伤，未进入对考文垂的比赛名单；詹姆斯自9月以来未出场，哈托自10月底缺阵。阿隆索预计后两人或在新年复出，未给出具体日期。",
+        "image": "https://res.cloudinary.com/chelsea-production/image/upload/c_fit,h_630,w_1200/v1/editorial/news/2026/11/26/Xabi_Alonso_press_conference"
+      },
+      {
+        "date": "12-29",
+        "source": "皇家马德里官网",
+        "is_en": true,
+        "title": "皇马12月30日恢复合练，备战主场对赫塔费的马德里德比",
+        "url": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/el-real-madrid-regresa-este-miercoles-a-los-entrenamientos-29-12-2026",
+        "summary": "皇马官宣男足一线队将于当地时间12月30日结束假期恢复训练，随后在伯纳乌迎战同城对手赫塔费。",
+        "detail": "穆里尼奥将带队在皇家马德里体育城恢复合练，训练定于当地时间12月30日17时开始，即北京时间12月31日零时。\n对赫塔费的比赛是西甲第18轮，定于当地时间2027年1月3日16时15分开球，即北京时间当日23时15分。",
+        "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-ENTRENO-03_AV11609?wid=1200&hei=675"
+      },
+      {
+        "date": "12-29",
+        "source": "布莱顿官网",
+        "is_en": true,
+        "title": "布莱顿客场1比1战平热刺，积34分继续位居第三",
+        "url": "https://www.brightonandhovealbion.com/media-article/spurs-1-albion-1-premier-league-match-report-december-2026",
+        "summary": "科斯图拉斯凌空破门扳平比分，布莱顿客场1比1战平热刺，联赛六轮不败，以34分继续排名英超第三。",
+        "detail": "马尔穆什第4分钟接特尔头球摆渡低射首开纪录，科斯图拉斯第33分钟凌空射门扳平，打进个人本赛季第10球。热刺下半场两次击中门框，未能改写比分。\n布莱顿由33分增至34分，落后曼城1分；热刺由23分增至24分。",
+        "image": ""
+      }
+    ],
+    "五、深度长文": [
+      {
+        "date": "12-28",
+        "source": "界面新闻",
+        "is_en": false,
+        "title": "中国锂电池出口首破千亿美元大关｜回望2026",
+        "url": "https://www.jiemian.com/article/15492647.html",
+        "summary": "中国前11个月锂电池出口突破千亿美元，欧洲电动化与全球储能需求共振，但退税取消前的抢出口也放大了增幅。",
+        "detail": "2026年前11个月，中国锂离子电池出口额达到1007.86亿美元，同比增长45.7%，出口数量增长26.41%，平均单价上涨15.26%。德国以141.21亿美元稳居最大出口市场，美国则仅为96.34亿美元。关税壁垒与欧洲电动化提速，正在重塑全球电池贸易版图。\n\n更值得关注的是储能。同期中国储能电池出口量增长58.5%，超过动力电池的52.4%。人工智能数据中心用电激增和可再生能源并网需求共同推动采购。前三季度，中国企业占全球储能电池出货量的93%，高度集中的供应体系使海外需求迅速转化为国内订单。\n\n但出口繁荣并不完全代表终端需求。2027年元旦起电池出口退税取消，促使企业提前报关，11月储能电池出口量同比翻倍。更反直觉的是，未来出口增速放缓未必意味着竞争力下降：随着中国企业海外工厂投产，部分跨境贸易将转为当地生产销售，海关出口数据与企业全球市场份额可能出现背离。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "界面新闻",
+        "is_en": false,
+        "title": "中国矿产标准加速出海，下一关是国际互认",
+        "url": "https://www.jiemian.com/article/15481613.html",
+        "summary": "中国在关键矿产冶炼领域占据优势，但自主制定的可持续矿业标准仍需突破第三方审核与国际买方认可两道关卡。",
+        "detail": "中国企业在锂、钴、镍等关键矿产冶炼环节占据全球一半以上份额，却未必拥有相应的规则制定权。过去二十年，全球矿产及金属领域的可持续发展倡议和标准数量翻倍，超过100项。不同市场各自设置审核要求，使跨国矿企承担重复认证与合规成本。\n\n2026年，中国五矿化工进出口商会先后修订两项矿业标准，将生物多样性、尾矿管理和原住民权益纳入治理要求。部分条款甚至比既有国际规则更严格，例如将生物多样性关键区域及当地社区传统利用区域列入禁采范围。但自愿性标准缺少独立审核，文本严格并不意味着买方愿意采信。\n\n真正具有商业价值的是互认机制。2022年，伦敦金属交易所有条件认可中国矿产供应链尽责管理指南，使符合条件的生产商能够减少重复审计。作者认为，当前最迫切的任务已不是继续增加标准数量，而是协调国内规则、建立可信验证体系，同时防止国际标准整合以降低保护要求为代价。",
+        "image": ""
+      }
+    ]
+  },
+  "archive": {
+    "title": "【睡前消息1038】删掉“速效”，谁买救心丸？",
+    "date": "2026-07-09",
+    "ep": 1038,
+    "url": "https://github.com/bedtimenews/bedtimenews-archive-contents/blob/main/main/1001-1100/1038.md",
+    "page": "articles/ma_1038.html",
+    "summary": "2017年《中成药通用名称命名技术指导原则》第二条规定：“不应采用夸大、自诩、不切实际的用语。如：强力、速效、御制、秘制以及灵、宝、精等。” "
+  }
+}
