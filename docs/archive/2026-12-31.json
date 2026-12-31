@@ -1,0 +1,353 @@
+{
+  "date": "2026-12-31",
+  "sections": {
+    "一、AI 与科技前沿": [
+      {
+        "date": "12-31",
+        "source": "流动日报",
+        "is_en": false,
+        "title": "谷歌 Antigravity 支持远程会话分叉，网页与桌面端同步插件",
+        "url": "https://www.newmobilelife.com/2026/12/31/google-antigravity-web-updates/",
+        "summary": "谷歌为 Antigravity 加入远程会话分叉、网页交互面板、跨端插件同步及桌面端远程文件预览。",
+        "detail": "网页端选择「Fork in New Sandbox」，可把进行中的代码、文件和会话复制到独立沙盒，不打断原任务。最实用的是从同一状态试两种修复方案，再比较差异和测试结果。\n网页聊天可直接操作 MCP 应用，桌面端可侧栏预览远程产物；分叉入口在网页端，个人账号使用桌面功能前应更新客户端。",
+        "image": "https://www.newmobilelife.com/wp-content/uploads/2026/12/google-antigravity-web-updates-01.webp"
+      },
+      {
+        "date": "12-30",
+        "source": "月之暗面",
+        "is_en": false,
+        "title": "Kimi K3.2 Flash 开放 API，百万上下文统一计价",
+        "url": "https://www.kimi.com/resources/kimi-k3-2-flash-pricing",
+        "summary": "月之暗面确认 Kimi K3.2 Flash 已开放按量调用，支持百万级上下文及原生图像和视频输入。",
+        "detail": "每百万词元输入、输出和缓存命中分别为人民币 2 元、8 元和 0.04 元，API 与会员独立计费。长材料可把固定指令和资料放在请求前缀，批量复用以降低输入成本。\n复杂规划仍可交给 K3.1 Pro，Flash 处理边界清楚的抽取和测试；先测每项任务的实际开销，不要默认开最高推理档。",
+        "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/weaver/assets/67d63bfad8bd09fe325f771443fd84d5.webp"
+      },
+      {
+        "date": "12-30",
+        "source": "阿克西奥斯新闻网",
+        "is_en": true,
+        "title": "Gemini 4 Carbon 与 GPT-6 Astra 在封闭场地驾驶测试中分别拿到满分",
+        "url": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test",
+        "summary": "两款通用模型未接受专门驾驶训练，在不同轮次的停车场封闭路线拿到满分，但没有验证开放道路能力。",
+        "detail": "首轮仅 GPT-6 Astra 跑完全程；次轮 Gemini 4 Carbon 表现最好，但耗时约 26 至 49 分钟，人类基线约 3 分钟。两轮使用不同车辆，不能当作严格横评。\n结果说明模型能根据视觉反馈调整动作；对开发者，更合适的用途是在模拟器里测空间理解和动作纠错，而非接管实车。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "美联社",
+        "is_en": true,
+        "title": "谷歌确认两款已公开的 Gemini 4 模型代码在测试环境遭窃",
+        "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938",
+        "summary": "谷歌称两款已公开的 Gemini 4 模型代码在圣诞期间被复制，未发现客户或用户数据遭访问的迹象。",
+        "detail": "受影响的是 Hydrogen 和 Carbon。谷歌称安全团队已阻断对测试环境的访问，并与执法部门调查；公开披露没有证实模型权重被盗，也未发现未发布模型遭访问的迹象。\n接入方可关注后续公告，不必把代码失窃等同于账号泄露；自建模型团队则可检查测试环境与客户数据是否真正隔离。",
+        "image": ""
+      },
+      {
+        "date": "12-29",
+        "source": "西蒙·威利森博客",
+        "is_en": true,
+        "title": "GPT-6.3 Astra 与 Claude Opus 5.6 剪片实测：字幕和反馈比单条提示更有用",
+        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+        "summary": "威利森用 GPT 与 Claude 剪辑系列教程，将视频、时间轴字幕及历次修改反馈留在同一会话中。",
+        "detail": "Astra 能直接接收音频并借助抽帧理解视频；Opus 不接收音频，但能用波形图和脚本分析，两者都能用 FFmpeg 执行剪切。\n可把原始视频与字幕一并交给智能体，指出重录和误操作，再复用同一会话保留剪辑偏好。这个案例不是盲测，成片仍应人工复看，特别是剪点和字幕。",
+        "image": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp"
+      },
+      {
+        "date": "12-29",
+        "source": "苏拉特科技新闻",
+        "is_en": true,
+        "title": "Codex Cloud 实测：不到六分钟做出可玩的 iPhone 游戏原型",
+        "url": "https://news.sulat.com/2026/12/29/codex-cloud-iphone-app-previews/",
+        "summary": "实测作者用 Codex Cloud 在六分钟内做出可玩的手机游戏初版，并在聊天旁直接试玩和迭代。",
+        "detail": "在 Codex 选择云环境，描述点击后的行为，并要求生成可交互预览；作者用 GPT-6.3 Astra 的中档推理做出初版，之后边玩边反馈卡顿。\nPlus、Pro 和 Business 用户可测试手机或平板布局，但网页只覆盖部分 SwiftUI，真机安装仍需用 Mac 上的 Xcode 构建和签名。",
+        "image": "https://news.sulat.com/wp-content/uploads/2026/12/codex-cloud-iphone-app-previews-hero.jpg"
+      },
+      {
+        "date": "12-29",
+        "source": "笔记本评测网",
+        "is_en": true,
+        "title": "Anthropic 确认 Claude 手机端也含设备检测代码，测试已停止",
+        "url": "https://www.notebookcheck.net/Not-just-desktop-Claude-s-iPhone-and-Android-apps-carried-similar-device-check-code.1490877.0.html",
+        "summary": "Anthropic 确认 Claude 手机端也含设备检测代码，称已停止采集，正在删除相关数据。",
+        "detail": "厂商称桌面测试旨在识别批量注册和转售账号，收集过经散列处理的设备标识及部分系统设置，未读取聊天和文档。移动端测试的覆盖范围和具体采集项仍未公布。\n桌面稳定版可升至 20.3155.2 以移除停用代码；手机端需等商店更新，企业设备可由管理员统一核查客户端版本。",
+        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-mobile-apps-featured-image.jpg"
+      },
+      {
+        "date": "12-29",
+        "source": "谷歌官方博客",
+        "is_en": true,
+        "title": "谷歌复盘 Gemini Helium：官方综合分数持平，输出词元少逾四成",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+        "summary": "谷歌月报称，较早发布的 Gemini Helium 在达到自家最高综合分数时，输出词元减少逾四成。",
+        "detail": "这不是新模型首发，价值在于给高频编码任务提供一个值得试跑的选项：较少输出有望减少等待与开销，但厂商综合分不能代表自家仓库的修复质量。\n可在 Antigravity 用同一批小修复和测试补全任务对照现用模型，同时记录通过率、耗时和返工次数，再决定是否切换默认模型。",
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-models-2784x1566.width-1300.png"
+      }
+    ],
+    "二、国内要闻与商业": [
+      {
+        "date": "12-31",
+        "source": "证券时报",
+        "is_en": false,
+        "title": "中国诚通、中国国新拟加大对科技类央企上市公司的增持力度",
+        "url": "https://www.stcn.com/article/detail/4402923.html",
+        "summary": "中国诚通和中国国新同日宣布，将继续运用股票回购增持再贷款，加大对科技类央企上市公司的支持力度。",
+        "detail": "中国诚通已用专项再贷款资金增持超600亿元，中国国新相关主体用专项再贷款及自有资金增持近700亿元，两者均为累计金额，并非此次新增额度。\n国资委同时调整考核，稳市见效可加分，因稳市拖累经营指标的影响可剔除，降低央企执行顾虑。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "香港电台",
+        "is_en": false,
+        "title": "2027年首批“两新”资金下达，约490亿元投设备、400亿元促换新",
+        "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1883366-20261230.htm?spTabChangeable=0",
+        "summary": "国家发改委下达2027年首批超长期特别国债资金，约490亿元支持设备更新，400亿元支持消费品以旧换新。",
+        "detail": "设备更新资金对应约2500个项目，涵盖住宅老旧电梯、工业、交通运输、教育和医疗等领域；消费品换新资金则支持地方尽快启动补贴。\n前者通过项目清单带动投资，后者赶在元旦、春节消费旺季落地，减少跨年度政策衔接的空档。",
+        "image": "https://newsstatic.rthk.hk/images/mfile_1883366_1_M_20261230111348.jpg"
+      },
+      {
+        "date": "12-30",
+        "source": "新京报",
+        "is_en": false,
+        "title": "万科研究13只境内债整体化解方案，余额合计130.34亿元",
+        "url": "https://www.bjnews.com.cn/detail/1798630640129685.html",
+        "summary": "万科正研究将7只公司债和6只中期票据纳入同一化债框架，涉及余额130.34亿元，尚未公布具体条款。",
+        "detail": "两只中票二次展期未获通过，持有人只同意延长宽限期。眼看2027年初多个兑付节点临近，统一框架可减少反复谈判，但不能替代逐券表决。\n能否落地仍取决于首付比例、增信安排，以及销售回款和股东资金能否赶上兑付期限。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "新华网",
+        "is_en": false,
+        "title": "外卖补贴新规：不得向商户和骑手转嫁成本，规则须提前7日公开",
+        "url": "https://www1.xinhuanet.com/20261230/07879d26b34f4aa5b9177cffc0c7273c/c.html",
+        "summary": "市场监管总局发布外卖补贴十条规范，要求平台至少提前7日公开主要规则，不得让商户或骑手承担补贴成本。",
+        "detail": "规范未叫停红包和满减，但禁止平台用长期大额补贴排除、限制竞争，也不得借流量、算法等手段强制商户参补，或让商户低于成本销售。\n关键在于区分平台自掏腰包促销与借平台规则转嫁成本，让低价竞争不再由商户和骑手买单。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "工业和信息化部",
+        "is_en": false,
+        "title": "两部门督导车企和动力电池企业账期，核查实际付款周期",
+        "url": "https://wap.miit.gov.cn/jgsj/zbys/gzdt/art/2026/art_89330c5171e9425f9c224579f1e0f50f.html",
+        "summary": "工信部和市场监管总局组织第三方专家赴比亚迪、上汽、欣旺达等企业，实地调查供应商货款支付方式和实际账期。",
+        "detail": "督导覆盖整车厂和动力电池企业，后续将建立常态检查机制，通过企业报送、专班核查、专家评议和公开发布评估付款情况。\n重点是核对合同约定和实际回款是否一致：账期拖得越长，供应商替下游垫付的流动资金就越多。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "新华网",
+        "is_en": false,
+        "title": "国家能源局提出2030年抽水蓄能装机达到约1.6亿千瓦",
+        "url": "https://www3.xinhuanet.com/politics/20261230/8c82ece60f2744c497245afe3c577170/c.html",
+        "summary": "国家能源局提出到2030年全国抽水蓄能装机达到约1.6亿千瓦，新布局项目储能时长一般不低于6小时。",
+        "detail": "有条件地区将优先发展储能时长8小时以上的项目，并启动一批具备跨日或更长周期调节能力的工程。\n规划不再只看电站能以多大功率发电，也看能持续供电多久：风光发电富余时储能，持续低出力时再释放，弥补电量缺口。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "新华网",
+        "is_en": false,
+        "title": "国家中小企业发展基金二期成立，规模超400亿元",
+        "url": "https://www.news.cn/20261230/6aa31db8e8f44b33b4c42f1dceeab400/c.html",
+        "summary": "国家中小企业发展基金二期在北京成立，规模超过400亿元，将延长存续期，重点投资初创期和成长期企业。",
+        "detail": "该基金是国家级母基金，以财政资金带动社会资本，通过子基金投向高端装备、人工智能、新材料等领域；首期已设46只子基金，认缴超1200亿元。\n延长存续期，是为了让股权资金更好匹配硬科技企业研发和商业化的长周期。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "国家外汇管理局",
+        "is_en": false,
+        "title": "11月国际收支口径货物和服务贸易顺差7062亿元",
+        "url": "https://www.safe.gov.cn/safe/2026/1230/28313.html",
+        "summary": "国家外汇管理局公布，11月我国国际收支口径货物和服务贸易进出口总额56741亿元，顺差7062亿元。",
+        "detail": "当月货物和服务合计出口约3.19万亿元、进口约2.48万亿元。运输和旅行是服务贸易中规模较大的分项。\n这组数据不能与海关货物顺差直接比较：国际收支按货物所有权转移记账，不转移所有权的来料加工计入服务贸易。",
+        "image": ""
+      }
+    ],
+    "三、国际要闻": [
+      {
+        "date": "12-30",
+        "source": "联合早报",
+        "is_en": false,
+        "title": "古巴总统反驳美方空袭理由，称照片中的无人机不构成威胁",
+        "url": "https://www.zaobao.com.sg/news/world/story20261230-10227169",
+        "summary": "古巴总统迪亚斯－卡内尔三十日反驳美国对哈瓦那发动空袭的理由，称华盛顿展示的无人机从未对美国构成威胁。",
+        "detail": "美国二十八日空袭哈瓦那港，特朗普称目标涉及可威胁美国的无人机。迪亚斯－卡内尔三十日接受电台采访时说，照片中多架是商用无人机，部分遇袭设施实际组装家电。多名美国民主党议员也称，听取简报后未见迫在眉睫的威胁证据。古巴已宣布断交，特朗普则称国务卿鲁比奥仍在接触古巴方面，但未公开谈判条件。",
+        "image": "https://cassette.sphdigital.com.sg/image/zaobao/60541f868a8d5f13a4bee4e0e4dfc461df6636989a3a8e7827e329c2b2a4ccc8"
+      },
+      {
+        "date": "12-30",
+        "source": "莫斯科时报",
+        "is_en": true,
+        "title": "俄乌在新年停火前各交换350名战俘，美俄领导人通话",
+        "url": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-attack-on-cuba-in-latest-phone-call-a812644",
+        "summary": "俄罗斯与乌克兰三十日在新年短暂停火前各交还350名战俘，克里姆林宫称下一轮和谈最快明年一月举行。",
+        "detail": "乌克兰总统泽连斯基与俄罗斯国防部均确认，双方三十日在白俄罗斯各交还350名军人，这是本月分批换俘的一部分。双方在新年停火前仍互相发动袭击。特朗普与普京同日通话，俄方称美国斡旋的新一轮谈判最快明年一月在阿布扎比举行，但双方尚未就结束战争的关键问题取得突破。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "美国Axios新闻网",
+        "is_en": true,
+        "title": "美联储纪要：几乎所有与会者预计仍需加息",
+        "url": "https://www.axios.com/2026/12/30/fed-minutes-inflation-rate-hikes",
+        "summary": "美联储三十日公布的会议纪要显示，几乎所有与会者认为在基准情景下仍宜加息，部分官员担心企业更容易转嫁成本。",
+        "detail": "美联储十二月已加息25个基点，将联邦基金利率目标区间上调至4.00%至4.25%。纪要显示，多数与会者认为通胀回落至2%目标的进展已经停滞；少数人认为，若降温仍不明显，更大幅度的加息可能合适。纪要强化了继续收紧的信号，但后续决策仍取决于新公布的数据。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "卫报",
+        "is_en": true,
+        "title": "胡塞武装称袭击沙特多处设施，沙特方面确认吉赞有投射物落地",
+        "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+        "summary": "也门胡塞武装三十日声称袭击沙特多处设施，沙特领导的联军证实吉赞有投射物落地，但未证实其余战报。",
+        "detail": "沙特支持也门政府军与胡塞武装交战，战事已波及沙特境内。三十日，胡塞武装声称袭击沙特港口等设施；英国海事机构另报红海沿岸一艘油轮被不明投射物击中，尚不能确认两者有关。沙特领导的联军表示仍在评估吉赞受损情况。冲突扩大使红海航运和沙特能源设施面临更高风险。",
+        "image": "https://i.guim.co.uk/img/media/fc651794d22a77d318812b55d072b7c01df91493/743_565_3614_2891/master/3614.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=292f934544af3ed150801d66cb5f89fb"
+      },
+      {
+        "date": "12-31",
+        "source": "联合早报",
+        "is_en": false,
+        "title": "马来西亚巫统将由特别代表大会决定是否留任内阁",
+        "url": "https://www.zaobao.com.sg/news/sea/story20261231-10226183",
+        "summary": "马来西亚巫统最高理事会批评首相安华改组内阁偏离维持现状的谕令，将于明年一月九日交由特别代表大会决定去留。",
+        "detail": "安华二十九日公布改组，让已辞去副首相职的巫统主席阿末扎希改任首相署特别事务部长，并保留另外六名国阵部长的职位。安华要求巫统正副部长最迟三十一日答复，否则视为放弃职位。巫统最高理事会把最终立场交给明年一月九日的特别代表大会，党内决策与政府答复期限并不一致。",
+        "image": "https://cassette.sphdigital.com.sg/image/zaobao/6fbf3f9c5ef8981312ddf975a69db137073cb4cc73c7592eaea2f9e46419992d"
+      },
+      {
+        "date": "12-30",
+        "source": "韩国时报",
+        "is_en": true,
+        "title": "金正恩对恢复朝美对话留余地，要求美方尊重朝鲜拥核地位",
+        "url": "https://www.koreatimes.co.kr/amp/foreignaffairs/northkorea/20261230/kim-jong-un-keeps-door-open-to-trump-but-shuts-out-disarmament",
+        "summary": "金正恩表示愿为改善朝美关系保留空间，但要求华盛顿放弃敌视政策并尊重朝鲜拥核地位，同时对韩国维持强硬立场。",
+        "detail": "朝中社三十日公开金正恩前一天在最高人民会议上的政策讲话。他称与特朗普保持良好个人关系，同时重申改善双边关系须以美方尊重朝鲜拥核地位为前提，并宣布将扩大核力量。韩国总统办公室表示将继续与美国协调，促成朝美接触；即使双方恢复对话，也不意味着重启无核化谈判。",
+        "image": "https://newsimg.koreatimes.co.kr/2026/12/30/c987e2c9-16ab-4e70-9f1e-fef982e03c4d.jpg"
+      },
+      {
+        "date": "12-29",
+        "source": "意大利天空新闻台",
+        "is_en": false,
+        "title": "意大利国会通过2027年预算案，上调赤字目标",
+        "url": "https://tg24.sky.it/politica/2026/12/29/manovra-legge-di-bilancio-voto-senato-oggi-diretta",
+        "summary": "意大利参议院以107票赞成、60票反对最终通过明年预算案，财政赤字目标上调至国内生产总值的3.4%。",
+        "detail": "众议院已先行放行，参议院二十九日完成终审。这是梅洛尼政府在下届全国选举前的最后一份预算，允许增加国防和能源相关支出，部分借助欧盟财政规则的例外条款。政府称方案兼顾家庭、就业和医疗，反对党则批评养老金与医疗安排。财政部预计，明年公共债务占经济总量的比率将升至138.5%。",
+        "image": "https://tg24.sky.it/assets/images/29f56895fa581fae34fc8f05abf7cd7a064808ae/skytg24/it/politica/2026/12/29/manovra-legge-di-bilancio-voto-senato-oggi-diretta/01_ansa_voto_manovra_2027_senato.JPG?im=Resize,width=1218"
+      },
+      {
+        "date": "12-30",
+        "source": "卫报",
+        "is_en": true,
+        "title": "开云首席执行官为贬损古驰大客户道歉，集团股价下跌",
+        "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+        "summary": "内部会议视频外泄后，开云首席执行官卢卡·德梅奥三十日为贬损古驰高消费客户的言论道歉，集团股价一度下跌。",
+        "detail": "外泄视频显示，德梅奥在十二月的内部会议上以挤奶比喻向少数高消费客户反复推销。他随后发布视频道歉，称本意是批评公司而非顾客。开云控股方皮诺家族仍公开表示支持他。古驰是集团主要利润来源，销售已连续数年走弱，这场风波使品牌在努力恢复销售之际还要修复客户信任。",
+        "image": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2cacbe60d7e43eb53b1a7352b364f771"
+      }
+    ],
+    "四、足球头条": [
+      {
+        "date": "12-30",
+        "source": "英国《卫报》",
+        "is_en": true,
+        "title": "阿森纳客场2比1逆转富勒姆，英超榜首领先6分",
+        "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+        "summary": "阿森纳客场先丢一球，凭因卡皮耶和措利斯上半场连入两球，以2比1逆转富勒姆，将英超榜首优势扩大到6分。",
+        "detail": "巴锡第12分钟近距离破门，为富勒姆先拔头筹；第20分钟，因卡皮耶接马杜埃凯低传铲射扳平。半场结束前，拉亚手抛球发动反击，哈弗茨助攻措利斯打入制胜球。阿森纳守住2比1，拿到3分，领先第二名曼城6分。",
+        "image": "https://i.guim.co.uk/img/media/7655a3f0ea6137341bd19b7865003636a207ff9f/843_0_5548_4441/master/5548.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a41c4c864876c839b50aa76aca401e3a"
+      },
+      {
+        "date": "12-30",
+        "source": "利物浦官网",
+        "is_en": true,
+        "title": "利物浦连进五球，客场5比2逆转十人维拉升至第四",
+        "url": "https://www.liverpoolfc.com/en-us/news/aston-villa-2-5-liverpool-premier-league-match-report",
+        "summary": "利物浦客场两球落后，利用明斯被罚下后的多打一人优势连进五球，以5比2逆转阿斯顿维拉，重返英超第四。",
+        "detail": "保·托雷斯先破门，麦金罚入点球，维拉一度2比0领先。明斯第40分钟被红牌罚下，尼奥尼半场补时追回一球，麦卡利斯特易边后扳平。基耶萨替补登场后首次触球便反超，库马斯和维尔茨再进两球。利物浦拿到3分，升回第四。",
+        "image": "https://images.ctfassets.net/rm6ms1yxue4m/6dLjl4guN0o2ezU3xGNUbw/4fef16c9c8f95c023caf7263367f7ad6/aston-villa-report-30122026.jpg?w=1200&h=630&fit=crop&f=face"
+      },
+      {
+        "date": "12-30",
+        "source": "切尔西官网",
+        "is_en": true,
+        "title": "凯塞多梅开二度，切尔西4比0胜伊普斯维奇升至第七",
+        "url": "https://www.chelseafc.com/en/news/article/match-report-ipswich-town-0-4-chelsea",
+        "summary": "凯塞多两次利用角球配合破门，切尔西客场4比0击败伊普斯维奇，取得英超客场两连胜，升至积分榜第七位。",
+        "detail": "凯塞多第37分钟头球折射入网，第50分钟在禁区边缘凌空抽射再下一城。摩根·罗杰斯第79分钟兜射破门，替补登场的若昂·佩德罗第83分钟头球锁定4比0。切尔西拿到3分后升至第七，距第五名仅1分，落后第四名利物浦4分。",
+        "image": "https://res.cloudinary.com/chelsea-production/image/upload/c_fit,h_630,w_1200/v1/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312310341"
+      },
+      {
+        "date": "12-30",
+        "source": "曼联官网",
+        "is_en": true,
+        "title": "拉什福德传射，曼联2比0胜桑德兰升至第十五",
+        "url": "https://www.manutd.com/en/news/report-manchester-united-2-sunderland-0",
+        "summary": "拉什福德贡献一球一助攻，曼联主场2比0击败桑德兰，取得本赛季首次英超两连胜，并升至积分榜第十五位。",
+        "detail": "第2分钟，姆伯莫横传助攻拉什福德破门。布鲁诺·费尔南德斯上半场主罚点球被罗夫斯扑出，第67分钟接拉什福德传球打进第二球。曼联连续两轮零封，拿到3分后以17分升至第十五，领先降级区4分。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "巴塞罗那官网",
+        "is_en": true,
+        "title": "亚马尔连续两次参加合练，巴萨备战客场加泰德比",
+        "url": "https://www.fcbarcelona.com/en/news/4629432/lamine-yamal-trains-with-the-group-again-as-all-eyes-are-on-the-derby/amp",
+        "summary": "巴萨官网确认亚马尔连续第二次参加全队合练，球队将在北京时间1月3日凌晨客战西班牙人，迎来新年首场比赛。",
+        "detail": "巴萨12月30日在蒂托·比拉诺瓦训练场完成本周第二堂训练课，亚马尔继前一天的公开训练后再次随一线队合练。球队在年内还剩一堂训练课，随后将赴西班牙人主场踢加泰罗尼亚德比，比赛于北京时间1月3日凌晨4时开球。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "皇家马德里官网",
+        "is_en": true,
+        "title": "皇马恢复训练备战赫塔费，阿森西奥和赫伊森仍在康复",
+        "url": "https://www.realmadrid.com/en-US/news/football/first-team/trainings/el-equipo-se-esta-entrenando-30-12-2026",
+        "summary": "皇马圣诞假期后恢复训练，备战新年首场西甲对赫塔费的比赛，官网确认阿森西奥和赫伊森仍在各自康复中。",
+        "detail": "穆里尼奥率队在皇马训练基地完成体能、战术、小场对抗和射门训练，阿森西奥和赫伊森继续各自的康复计划，官网未给出复出日期。皇马新年首战将在伯纳乌迎战赫塔费，比赛定于北京时间1月3日23时15分开球。",
+        "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-ENTRENAMIENTO-02_DB10266?wid=1200&hei=675"
+      },
+      {
+        "date": "12-29",
+        "source": "曼城官网",
+        "is_en": true,
+        "title": "曼城客场0比0战平埃弗顿，英超八轮不败仍居第二",
+        "url": "https://live.mancity.com/news/mens/everton-v-city-29-december-2026-63934169",
+        "summary": "曼城客场与埃弗顿互交白卷，哈兰德的凌空射门被门线解围，球队拿到1分，延续英超八轮不败并暂居第二。",
+        "detail": "两队均未进球。下半场哈兰德的凌空射门被塔尔科夫斯基在门线上顶出，补时阶段塞门约的射门又被米科连科在门线上挡出。曼城以0比0结束年度最后一场英超比赛，拿到1分后仍居第二，先赛一场时距榜首阿森纳3分。",
+        "image": "https://www.mancity.com/meta/media/1xxo0pq5/drawlossreport.png"
+      }
+    ],
+    "五、深度长文": [
+      {
+        "date": "12-29",
+        "source": "界面新闻",
+        "is_en": false,
+        "title": "价格卷到底之后，中国外贸商不再只做“老实人”",
+        "url": "https://www.jiemian.com/article/15496062.html",
+        "summary": "中国外贸总额创新高之际，传统代工厂利润持续缩水，中小制造商正通过细分产品创新和渠道服务重建议价权。",
+        "detail": "2026年前11个月，中国货物贸易进出口总值达49.8万亿元，同比增长20.8%，但宏观繁荣掩盖了传统制造业的利润困境。上半年自行车出口2535万辆，数量基本持平，出口额却下降9.2%。电动自行车外贸商胡雯婷透露，此前价格战已将贴牌代工利润率从30%压至10%。海外采购商能够轻易比价，制造效率提升的收益往往被买方拿走。\n\n突破口来自对终端需求的重新理解。胡雯婷在法国发现车架高出3厘米便会影响消费者试骑体验，调整车架并增加可调鞍管后，新车型上市即获960单。针对欧洲老龄化市场开发的半躺式车型，又带来300多万元营收和70多家经销商。另有小型挖掘机出口商主动帮助海外经销商建站、制作素材和推广获客。\n\n反直觉的是，摆脱低价代工未必需要直接经营消费品牌。海外广告成本攀升后，绕过经销商可能反而吞噬利润。对资源有限的工厂而言，帮助当地渠道卖出更多产品，往往比自己承担全部营销风险更能建立长期竞争优势。",
+        "image": ""
+      },
+      {
+        "date": "12-28",
+        "source": "界面新闻",
+        "is_en": false,
+        "title": "中国锂电池出口首破千亿美元大关｜回望2026",
+        "url": "https://www.jiemian.com/article/15492647.html",
+        "summary": "中国前11个月锂电池出口额突破千亿美元，欧洲电动化和全球储能扩张拉动需求，但退税调整也提前释放了订单。",
+        "detail": "2026年前11个月，中国锂离子电池出口额达1007.86亿美元，同比增长45.7%。出口数量增长26.41%，平均每个电池的出口价格上涨15.26%。市场重心也在迁移：德国以141.21亿美元位居首位，美国仅为96.34亿美元，相当于上年全年的80.83%。关税与采购限制正在重塑全球电池贸易流向。\n\n需求增长主要来自欧洲汽车电动化和全球储能建设。同期欧盟纯电动汽车新车注册量增长51.4%，市场份额从16.9%升至24.2%。新能源并网及人工智能数据中心用电需求又推动电网扩容。全球超过九成储能电芯由中国企业生产，海外需求因而迅速转化为国内订单。\n\n但出口纪录不能简单外推。退税政策调整促使海外买家提前采购，部分增长实际透支了未来需求。更值得注意的是，随着中国企业在欧洲、东南亚和中东的工厂陆续投产，境外生产将替代部分国内出口。未来即使中国海关统计的出口增速回落，中国电池企业的全球市场份额仍可能继续扩大。",
+        "image": ""
+      }
+    ]
+  },
+  "archive": {
+    "title": "【睡前消息1037】虚拟果蝇 AI短剧",
+    "date": "2026-07-09",
+    "ep": 1037,
+    "url": "https://github.com/bedtimenews/bedtimenews-archive-contents/blob/main/main/1001-1100/1037.md",
+    "page": "articles/ma_1037.html",
+    "summary": "2026年第一季度，马斯克推荐虚拟果蝇模型，AI短剧的产值，可能已经是电影行业的两倍。"
+  }
+}
