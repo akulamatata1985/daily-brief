@@ -1,0 +1,343 @@
+{
+  "date": "2027-01-01",
+  "sections": {
+    "一、AI 与科技前沿": [
+      {
+        "date": "12-31",
+        "source": "谷歌 Antigravity 官方文档",
+        "is_en": true,
+        "title": "Antigravity CLI 1.6.7 加强会话清理和工具审批",
+        "url": "https://antigravity.google/docs/changelog/",
+        "summary": "谷歌更新 Antigravity 命令行工具，新增会话清理筛选，并改进工具审批显示和多代理配额处理。",
+        "detail": "这次更新改善的是代理工作流，不是 Gemini 模型能力。清理会话时可以缩小筛选范围，审批界面会转义控制字符，让待确认的操作更容易看清；新版也修复了部分远程会话和 Windows 输入问题。\n升级后先用临时项目试跑一轮多代理任务，核对额度和审批提示，再清理旧会话；重要任务的决定和测试结果应先保存。",
+        "image": "https://antigravity.google/og/docs/changelog.jpg?v=9a55c7f792"
+      },
+      {
+        "date": "12-30",
+        "source": "汤姆硬件",
+        "is_en": true,
+        "title": "两款 Gemini 4 测试环境代码被复制，Alphabet 提交重大事件报告",
+        "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+        "summary": "谷歌确认两款 Gemini 4 模型的测试环境代码遭复制，母公司已提交重大网络安全事件报告。",
+        "detail": "涉及 Gemini 4 Hydrogen 和 Carbon。Alphabet 在提交给美国证交会的文件中说，访问已被切断，产品照常运行，未见模型被篡改或用户数据遭访问的迹象；文件没有说明被复制的材料是否包含权重。\n企业用户可继续按既有数据分级使用服务，重点关注后续调查是否扩大影响范围。",
+        "image": "https://cdn.mos.cms.futurecdn.net/D5SCWBXrqqLEfXw83KGGS5-2000-80.jpg"
+      },
+      {
+        "date": "12-30",
+        "source": "霍尔律师事务所",
+        "is_en": true,
+        "title": "Claude Desktop 设备检查引发拟议集体诉讼",
+        "url": "https://www.hallattorneys.com/news/anthropic-class-action",
+        "summary": "两名个人订阅用户就 Claude 桌面端的设备检查提起拟议集体诉讼，法院尚未认证集体或认定责任。",
+        "detail": "原告称，设备指纹检查随常规更新进入桌面应用，运行前未征求用户同意。Anthropic 说，试验用于反欺诈，覆盖不到一成使用桌面端的相关个人套餐账户，未读取聊天或文档，现已关闭并在删除所收集的数据。\n桌面端用户可更新客户端；企业评估这类工具时，应把设备遥测与聊天训练设置分开核对。",
+        "image": "https://www.hallattorneys.com/social-image"
+      },
+      {
+        "date": "12-30",
+        "source": "阿里云百炼",
+        "is_en": true,
+        "title": "通义千问发布 Qwen-Audio-4：实时对话、转写和合成分开选",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+        "summary": "阿里云上线新一代通义语音模型，覆盖实时对话、带说话人标记的转写和合成，实时对话可在后台任务执行时继续。",
+        "detail": "Live 版原生支持双工，用户可在后台任务运行时插话、补充要求或取消；ASR 版可标注发言人和时间戳，TTS 版可分别调节音色和表达风格。\n会议纪要可先试带说话人区分的转写，语音助手再试 Live。官方发布说明未提供可复现的延迟对照，上线前宜用真实噪声和多人抢话样本测误判。",
+        "image": "https://img.alicdn.com/tfs/TB1xpNqnmslXu8jSZFuXXXg7FXa-1200-630.png_.webp"
+      },
+      {
+        "date": "12-30",
+        "source": "蚂蚁集团 InclusionAI",
+        "is_en": true,
+        "title": "LLaDA 3.0 Air 开放预览权重，同模型通用任务自测提速 3.27 倍",
+        "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+        "summary": "蚂蚁团队公开百亿级激活规模以下的视觉语言模型权重，模型可并行起草多个词元，再用自身一次校验。",
+        "detail": "模型总参数为1240亿，每个词元激活约55亿参数。团队用同一模型对照常规解码，通用任务端到端快3.27倍；代理任务的2.44倍只计模型步骤，不含外部工具等待。\n权重约233 GiB，官方参考部署用四张显卡。试用可先拿自有图表和文档，对比两种解码的正确率、延迟和显存占用。",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/LLaDA3.0-Air-Preview.png"
+      },
+      {
+        "date": "12-30",
+        "source": "新运行时",
+        "is_en": true,
+        "title": "Codex 和 Claude Code 可接本地推理，先检查模型的上下文与工具支持",
+        "url": "https://newruntime.com/posts/unsloth-start-launches-local-gguf-or-mlx-models-20149a/",
+        "summary": "Unsloth 的启动工具可把 Codex 和 Claude Code 接到本地模型，减少手动配置推理接口的工作。",
+        "detail": "本地接入适合用不便上传的代码做试验，但不会保留原厂模型的能力。这两个客户端要求经 llama-server 提供 GGUF，或在苹果芯片 Mac 上使用 MLX，不支持 Unsloth 的 Transformers 后端。\n先用内置诊断检查上下文和工具调用，再拿小仓库试跑一项有明确验收测试的修改。",
+        "image": "https://newruntime.com/og/articles/9f8e1e8bd8fa98ebd85dc411.png"
+      },
+      {
+        "date": "12-30",
+        "source": "亚马逊云科技官方博客",
+        "is_en": true,
+        "title": "SageMaker 支持在自有 HyperPod 集群实测并推荐推理配置",
+        "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+        "summary": "亚马逊云允许在自有 HyperPod 集群按实际流量压测模型服务，并按吞吐、首词元延迟或成本排序。",
+        "detail": "新功能在由 EKS 编排的 HyperPod 上自动比较容器、并行度和批量大小，并输出可部署的配置。优点是能按实际流量选型；局限是压测占用集群配额并收费，优化方案也不一定赢过基线。\n先用脱敏样本还原请求长度和并发，选定一个主目标，再复跑排名靠前的配置及基线。",
+        "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-22347-featured-image-1121x630.png"
+      }
+    ],
+    "二、国内要闻与商业": [
+      {
+        "date": "12-31",
+        "source": "新华社",
+        "is_en": false,
+        "title": "金融法获通过，银行业监管法和央行法同步修改",
+        "url": "https://www1.xinhuanet.com/fortune/20261231/adb817b2da974e478c1316c61b2e055f/c.html",
+        "summary": "全国人大常委会通过金融法、新修订的银行业监督管理法和修改中国人民银行法的决定，三项均自2027年4月1日起施行。",
+        "detail": "金融法给银行、证券、保险等分领域立法确立共同框架。银行业监管延伸至金融机构的主要股东和实际控制人，央行法则明确货币政策与宏观审慎政策的双支柱地位。\n这意味着监管既要追溯谁在控制机构、如何使用资金，也要监测风险是否在整个金融体系累积。",
+        "image": ""
+      },
+      {
+        "date": "12-31",
+        "source": "国家统计局",
+        "is_en": false,
+        "title": "12月制造业PMI微升至49.5%，新订单指数回落",
+        "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966220.html",
+        "summary": "12月制造业PMI较上月回升0.1个百分点至49.5%，连续三个月低于荣枯线，生产扩张但新订单走弱。",
+        "detail": "生产指数升至51.2%，新订单指数降至49.3%。大型企业PMI回到扩张区间，中型和小型企业指数则分别降至48.1%和47.0%。\n总指数微升主要体现生产和大型企业景气改善；订单未同步回暖，尚不足以判断需求已全面复苏。",
+        "image": ""
+      },
+      {
+        "date": "12-31",
+        "source": "新华社",
+        "is_en": false,
+        "title": "国常会部署“两重”建设，要求加快项目施工和资金拨付",
+        "url": "https://www1.xinhuanet.com/20261231/4b690b04deb448939b207b93b3416599/c.html",
+        "summary": "国务院常务会议部署国家重大战略和重点领域安全能力建设，要求加快项目建设与资金拨付，并与“十五五”重大工程衔接。",
+        "detail": "2026年，8000亿元超长期特别国债支持了1417个“两重”项目，覆盖重大水利、城市地下管网等领域。\n本次会议没有公布新增额度，重点是协调项目布局、加快拨款和施工，并通过项目吸纳就业、带动民间投资，使财政投入更快形成实际需求。",
+        "image": ""
+      },
+      {
+        "date": "12-31",
+        "source": "财联社",
+        "is_en": false,
+        "title": "地方隐债整改追查虚假退出，融资平台新增融资每半年自查",
+        "url": "https://www.cls.cn/detail/2577713",
+        "summary": "地方债务审计整改披露融资平台虚假退出等问题，央行组织地方政府和金融机构每半年自查一次平台新增融资。",
+        "detail": "审计发现，不仅有平台在违规债务未偿清时退出，还有地方经所属国企绕道举债，四省曾虚减债务余额66.82亿元。\n整改要求逐笔核查新增融资，财政部门还将随平台退出核验存量隐债是否清零。判断化债进度，不能只看平台名单或账面余额。",
+        "image": ""
+      },
+      {
+        "date": "12-31",
+        "source": "人民日报",
+        "is_en": false,
+        "title": "2027年首批“两新”资金落地：设备更新约490亿元，消费换新400亿元",
+        "url": "https://finance.people.com.cn/n1/2026/1231/c1004-40860852.html",
+        "summary": "发改委下达首批超长期特别国债资金，约490亿元支持约2500个设备更新项目，另有400亿元用于消费品以旧换新。",
+        "detail": "设备更新覆盖老旧住宅电梯、工业、交通、教育和医疗等领域；消费品换新资金则在元旦、春节消费旺季前下达地方。\n两笔资金分别支持设备采购和居民消费。首批金额不等于全年额度，实际拉动还要看项目开工、设备采购以及地方补贴兑现的进度。",
+        "image": ""
+      },
+      {
+        "date": "01-01",
+        "source": "香港文汇报",
+        "is_en": false,
+        "title": "中国今起两年内不对部分加拿大商品加征反歧视关税",
+        "url": "https://www.wenweipo.com/a/202701/01/AP6b36bb29e4b0ab208cde55df.html",
+        "summary": "加拿大延长并扩大部分中国钢铝产品的关税豁免后，中国自2027年元旦起两年内不对部分加拿大商品加征反歧视关税。",
+        "detail": "此次调整承接2026年2月达成的初步安排，是中加多轮磋商后对部分关税措施的相互调整。加方扩大钢铝产品豁免，中方将部分加拿大商品的相关关税安排延至2028年底。\n对企业而言，两年期限提高了采购成本的可预期性，但不意味着双方全面取消额外关税。",
+        "image": "https://wwp-static.wenweipo.com/defaultCovers/wenwei-news.jpg"
+      },
+      {
+        "date": "12-31",
+        "source": "每日经济新闻",
+        "is_en": false,
+        "title": "中远海控再订12艘集装箱船，全年披露订单增至72艘",
+        "url": "https://www.nbd.com.cn/articles/2026-12-30/4692047.html",
+        "summary": "中远海控全资子公司斥资约67.53亿元订造12艘集装箱船，预计2029年至2030年交付，全年披露订船达72艘。",
+        "detail": "新船每艘可装6000个标准箱，可灵活配置到区域航线和新兴市场，也可用于替换旧船。中远海控2026年披露的订船交易额超过723亿元。\n订单并不等于当期新增运力，真正影响供给的是交付节奏；投资回报还取决于届时运价和旧船退出速度。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "新华社",
+        "is_en": false,
+        "title": "美团外卖、淘宝闪购因擅改商家价格等行为各被罚200万元",
+        "url": "https://www.xinhuanet.com/20261230/21cb239bcde84df8a16b9f362860b3f1/c.html",
+        "summary": "京沪市场监管部门分别对美团外卖、淘宝闪购罚款200万元，原因是平台未经商家同意擅自上架活动或修改商品价格。",
+        "detail": "两家平台在部分协议中要求商家交出商品信息和价格录入权限，随后未经同意或授权代商家上活动、改价格。监管部门责令停止违法行为，两家平台已开展整改。\n监管划出的边界是：平台可以组织促销，但系统操作权限不能替代商家的定价授权。",
+        "image": ""
+      }
+    ],
+    "三、国际要闻": [
+      {
+        "date": "01-01",
+        "source": "联合早报",
+        "is_en": false,
+        "title": "美国将加拿大汽车及零部件关税从25%调至35%",
+        "url": "https://www.zaobao.com.sg/news/world/story20270101-10232476",
+        "summary": "特朗普签署公告，把加拿大进口汽车及零部件关税从25%提高至35%，具体生效日期尚待美国联邦公报通知。",
+        "detail": "美加贸易谈判去年8月破裂后，特朗普已预告加税。新税率依据美国《贸易扩展法》第232条实施，符合《美墨加协定》的车辆及零部件仅就非美国成分计税。\n加拿大总理卡尼称此举违反协定义务，但未立即宣布反制。北美汽车产业长期依赖跨境分工，加税可能推高整车和零部件成本。",
+        "image": "https://cassette.sphdigital.com.sg/image/zaobao/42d3857df750d8f3f080f988b11503a1e7ad5316c85acad30fd8b3657b83e8b4"
+      },
+      {
+        "date": "12-31",
+        "source": "半岛电视台",
+        "is_en": true,
+        "title": "俄乌新年停火期间交换700名战俘，双方互指违约",
+        "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
+        "summary": "俄乌在白俄罗斯各释放350名战俘，双方互指对方违反为期48小时的新年停火，乌方称停火开始后已有三人死亡。",
+        "detail": "这是美国斡旋的三轮节日停火中的第二轮。俄国防部称前线交战强度下降，同时指责乌军违约；乌军总参谋部也指责俄军发动袭击，联合国人权事务高级专员敦促双方遵守停火。\n第三轮停火拟于1月6日至8日实施。换俘让更多战俘得以回家，但持久停战谈判仍未取得突破。",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-31T145752Z_696298954_RC29IPAR0OQF_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-POWS-1798729534.jpg?resize=1920%2C1440"
+      },
+      {
+        "date": "12-31",
+        "source": "时代周刊",
+        "is_en": true,
+        "title": "古巴总统称不会屈服，美国驻哈瓦那使馆建议公民考虑离境",
+        "url": "https://time.com/article/2026/12/31/surrender-never-cuban-president-us-embassy-havana-warning/",
+        "summary": "美军空袭哈瓦那后，古巴总统迪亚斯-卡内尔称不会屈服，美国驻古巴使馆则发布新安全警示，建议美国公民考虑离境。",
+        "detail": "美国12月28日打击哈瓦那一处军用船厂，华盛顿称行动旨在应对安全威胁，法国谴责空袭，英国称尚未看到足以支持行动的证据。\n美国使馆警告当地安全形势可能迅速变化，建议公民减少公开露面，并考虑搭乘商业航班离境；哈瓦那主要机场仍在运作，部分赴美航班已恢复。",
+        "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltee850e65b0f6bea8/6b364adb5e5d8e823ec7d3f5/diaz-canel-surrender-cuba-dec31.jpg?branch=production&width=1024&quality=75&auto=webp&crop=16:9"
+      },
+      {
+        "date": "12-31",
+        "source": "美联社",
+        "is_en": true,
+        "title": "习近平新年贺词呼吁更多台湾民众参与推动两岸和平发展与统一",
+        "url": "https://apnews.com/article/china-xi-new-year-address-acba983f8ed38049053ad720c378c5ed",
+        "summary": "习近平在新年贺词中呼吁更多台湾民众参与推动两岸关系和平发展和统一，但未提出具体时间表或公布新的对台措施。",
+        "detail": "与上年强调统一趋势不可阻挡相比，习近平这次把重点放在邀请台湾民众参与。此前，特朗普近期有关台湾属于中国的说法，引发外界对华盛顿立场是否变化的疑问。\n美方承认北京持有这一立场，但并未明确认同；赖清德近日会见美国议员时则强调台湾民主对全球科技产业的重要性。",
+        "image": ""
+      },
+      {
+        "date": "12-31",
+        "source": "阿克西奥斯新闻网",
+        "is_en": true,
+        "title": "美国对进口精炼铜开征15%关税，纽约和伦敦铜价盘中大涨",
+        "url": "https://www.axios.com/2026/12/31/trump-tariff-copper-ai",
+        "summary": "美国宣布自元旦起对进口精炼铜征收15%关税，消息公布后纽约铜期货盘中一度上涨18%，伦敦铜价一度上涨9%。",
+        "detail": "美国依据《贸易扩展法》第232条对进口精炼铜加税，税率定于2028年1月1日升至30%。在政策落地前，贸易商已把部分库存运往美国，令其他市场供应趋紧。\n铜是电网和人工智能数据中心的重要原料；美国本土冶炼产能有限，关税可能先改变贸易流向并抬高采购成本。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "印度报业托拉斯",
+        "is_en": true,
+        "title": "日本三井住友拟控股印度Yes银行，交易总额最高约75亿美元",
+        "url": "https://www.theweek.in/wire-updates/business/2026/12/30/japan-s-smbc-to-become-yes-bank-promoter-by-acquiring-62-pc-stake-to-infuse-rs-53-180-cr.amp.html",
+        "summary": "日本三井住友银行签署协议，拟将其在印度Yes银行的持股从24.9%提高至至少62%，交易仍待股东和监管审批。",
+        "detail": "印度Yes银行董事会已批准方案。三井住友拟认购新股、向公众股东发起要约，并将四家印度分行并入Yes银行；计入分行合并及要约，交易总额最高约75亿美元。\n若获批准，交易预计于2027年完成，既能补充印度银行的资本，也将扩大三井住友在印度的企业银行业务。",
+        "image": ""
+      }
+    ],
+    "四、足球头条": [
+      {
+        "date": "12-31",
+        "source": "皇家马德里官网",
+        "is_en": false,
+        "title": "皇马官方：恩德里克左脚第一跖骨基底部骨折，将接受手术",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/partes-medicos/parte-medico-de-endrick-31-12-2026",
+        "summary": "皇家马德里公布恩德里克的检查结果，确认他左脚第一跖骨基底部骨折，将在未来几天接受手术。",
+        "detail": "皇马医疗团队于当地时间12月31日为恩德里克进行了检查，确诊骨折位于左脚第一跖骨基底部。俱乐部通报称，这名前锋将在未来几天接受手术，但没有公布具体手术日期，也未说明受伤经过、预计缺阵时间或复出安排。",
+        "image": "https://assets.realmadrid.com/is/image/realmadrid/ND_ENDRICK_DB15654?wid=1200&hei=675"
+      },
+      {
+        "date": "12-31",
+        "source": "卫报",
+        "is_en": true,
+        "title": "阿森纳与17岁道曼签下首份职业合同，基本期限至2029年",
+        "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+        "summary": "阿森纳一线队小将马克斯·道曼在17岁生日当天签下首份职业合同，基本期限至2029年6月，另有两年续约选项。",
+        "detail": "道曼在12月31日正式签约，双方早在2026年1月就已达成协议，待他年满17岁才签署职业合同。合同基本期限至2029年6月，若行使选项可延至2031年。这名进攻球员8岁加入阿森纳青训，已创下欧冠最年轻出场纪录。",
+        "image": "https://i.guim.co.uk/img/media/2216012e48569d23b5977e44516f998ec4a0d860/756_918_5581_4465/master/5581.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c8f2f92ec9c84fd017e60c26308348ac"
+      },
+      {
+        "date": "12-30",
+        "source": "英超官网",
+        "is_en": true,
+        "title": "阿森纳2比1逆转富勒姆，以6分优势领跑英超",
+        "url": "https://www.premierleague.com/en/news/4813852/fulham-1-2-arsenal",
+        "summary": "阿森纳客场2比1逆转富勒姆，因卡皮耶扳平、措利斯打进制胜球，枪手积41分领跑英超，领先曼城6分。",
+        "detail": "巴锡为富勒姆先拔头筹，因卡皮耶接马杜埃凯横传扳平，卡斯塔涅随后头球击中横梁。半场结束前，拉亚手抛球发动反击，哈弗茨横传助攻措利斯完成反超。阿森纳拿到3分后以41分居首，领先本轮战平埃弗顿、积35分的曼城6分。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "英超官网",
+        "is_en": true,
+        "title": "利物浦连进五球，客场5比2逆转十人阿斯顿维拉",
+        "url": "https://www.premierleague.com/en/news/4814326/aston-villa-2-5-liverpool",
+        "summary": "利物浦在两球落后时连进五球，客场5比2逆转十人阿斯顿维拉，拿到3分后以33分位列英超第四。",
+        "detail": "保·托雷斯破门、麦金罚进点球，维拉一度2比0领先，明斯第40分钟被罚下。尼奥尼在上半场补时扳回一球，麦卡利斯特扳平，基耶萨替补登场后反超，库马斯和维尔茨再入两球。利物浦积33分列第四，维拉积28分列第八。",
+        "image": ""
+      },
+      {
+        "date": "12-30",
+        "source": "切尔西官网",
+        "is_en": true,
+        "title": "凯塞多梅开二度，切尔西客场4比0胜伊普斯维奇",
+        "url": "https://www.chelseafc.com/en/news/article/match-report-ipswich-town-0-4-chelsea?ssoc=1",
+        "summary": "切尔西客场4比0击败伊普斯维奇，凯塞多两度破门，罗杰斯和若昂·佩德罗各入一球，球队积29分升至第七。",
+        "detail": "凯塞多第37分钟头球折射破门，第50分钟又借角球配合凌空抽射得分。罗杰斯第79分钟兜射扩大比分，替补登场的若昂·佩德罗第83分钟头球锁定胜局。切尔西拿到3分后积29分升至第七，距第五名利兹联1分。",
+        "image": "https://res.cloudinary.com/chelsea-production/image/upload/c_fit,h_630,w_1200/v1/editorial/match-reports/2026-27/Ipswich%20away/GettyImages-2312310341"
+      },
+      {
+        "date": "12-30",
+        "source": "曼联官网",
+        "is_en": true,
+        "title": "曼联2比0击败桑德兰，拿下赛季首次英超连胜",
+        "url": "https://www.manutd.com/en/matches/mens-team/manchester-united-v-sunderland-premier-league-20261230",
+        "summary": "拉什福德和布鲁诺·费尔南德斯各进一球，曼联主场2比0击败桑德兰，取得本赛季首次英超两连胜。",
+        "detail": "开场第2分钟，姆伯莫横传助攻拉什福德推射得手。费尔南德斯上半场的点球被罗埃夫斯扑出，但他在第67分钟接拉什福德助攻破门。曼联连续两轮零封取胜，积分增至17分，英超第18轮结束后排在第15位。",
+        "image": ""
+      },
+      {
+        "date": "12-31",
+        "source": "巴塞罗那官网",
+        "is_en": true,
+        "title": "巴萨新年首战客战西班牙人，北京时间1月3日凌晨开球",
+        "url": "https://www.fcbarcelona.com/en/news/4628739/when-and-where-to-watch-rcd-espanyol-v-fc-barcelona",
+        "summary": "巴萨的新年首战是客场对阵西班牙人的同城德比，比赛将在北京时间1月3日凌晨4时于RCDE球场开踢。",
+        "detail": "这场西甲第18轮德比定于西班牙当地时间1月2日21时开球，是巴萨结束圣诞休赛后的首场比赛，也是球队2027年的首战。俱乐部发布的观赛指南将央视和咪咕列为中国大陆转播平台，具体播出安排以平台节目表为准。",
+        "image": "https://www.fcbarcelona.com/fcbarcelona/photo/2026/12/28/160db1ac-ca64-4c49-a10a-12dc2ebc0bf9/WhatsApp-Image-2026-12-28-at-10.52.45.jpeg"
+      },
+      {
+        "date": "12-31",
+        "source": "皇家马德里官网",
+        "is_en": true,
+        "title": "皇马新年首战主场迎赫塔费，北京时间1月3日23时15分开球",
+        "url": "https://www.realmadrid.com/en-US/news/football/first-team/trainings/el-equipo-completo-un-entrenamiento-muy-especial-31-12-2026",
+        "summary": "皇马将在北京时间1月3日23时15分坐镇伯纳乌迎战赫塔费，穆里尼奥已带队在公开训练中备战这场联赛。",
+        "detail": "西甲第18轮皇马主场对阵赫塔费，定于马德里当地时间1月3日16时15分开球。这是皇马2027年的首场正式比赛。球队在12月31日把年度最后一练移至迪斯蒂法诺球场，持票会员到场观看了穆里尼奥带队备战。",
+        "image": "https://assets.realmadrid.com/is/image/realmadrid/ND-ENTRENAMIENTO-01_HE11809?wid=1200&hei=675"
+      }
+    ],
+    "五、深度长文": [
+      {
+        "date": "12-29",
+        "source": "卫报",
+        "is_en": true,
+        "title": "欧洲需要团结与勇气，应对中国经济挑战并避免政坛进一步右转",
+        "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+        "summary": "中国出口结构日益接近欧洲，德国七成制造业产值面临竞争压力，产业冲击正加速重塑欧洲政治与贸易政策。",
+        "detail": "牛津大学中国研究中心研究员乔治·马格努斯认为，第二轮“中国冲击”与当年美国传统制造业遭遇的进口竞争存在本质区别。随着中国企业向研发、设计和标准制定等上游环节延伸，其出口结构越来越接近欧洲，双方不仅争夺欧洲本土市场，还在中国及第三国市场直接竞争。\n\n法国政府战略委员会估算，德国、意大利、西班牙和法国分别有70%、60%、40%和36%的制造业产值面临其认定的中国不公平竞争。欧盟对华贸易逆差已超过每日10亿欧元，接近数年前的四倍。作者援引研究指出，进口竞争与多个欧洲国家选民右转存在关联，产业衰退可能进一步影响2027年的关键选举。\n\n值得关注的是，欧洲贸易防御的逻辑正在改变。新提出的DiversifyEU立法允许依据供应链依赖程度采取干预措施，而不必先证明存在不公平贸易行为。这意味着即便进口商品完全符合传统贸易规则，过度依赖单一供应来源本身也可能成为限制进口的理由。",
+        "image": "https://i.guim.co.uk/img/media/22c9b757be6daaf421065ddfd239aaeb7c859372/1023_0_6204_4963/master/6204.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=153eef63a94e11f639ce5acde1a12fae"
+      },
+      {
+        "date": "12-30",
+        "source": "技术艺术",
+        "is_en": true,
+        "title": "特朗普政府并非只有一套科学政策，而是四套",
+        "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+        "summary": "特朗普政府内部四股力量分别主导科研预算、公共卫生、产业创新和研究改革，彼此冲突正在削弱美国创新体系。",
+        "detail": "美国政府一边宣称要开启科学黄金时代，一边削减科研经费、限制移民并向大学施压。科学编辑约翰·蒂默认为，这些矛盾不能用单一政策目标解释，实际上有四股力量同时塑造美国科学政策，各自追求不同目标，几乎不考虑其他部门的行动。\n\n预算管理部门试图削弱大学和同行评审对科研资源的控制；卫生部门倾向于围绕既有政治立场重新组织研究；白宫科技政策团队则希望把资源集中于人工智能、量子技术和核聚变。与此同时，美国国立卫生研究院负责人试图借资助机制改革，回应疫情期间积累的学术争议。总统科技顾问委员会全部来自科技产业，没有一名专职学术机构研究人员。\n\n最值得警惕的是，直接扶持科技企业未必能够增强长期技术竞争力。当科研预算总体停滞，政府继续向私人资本已经大量投入的领域集中资源，反而可能挤压基础研究。企业需要的技术人才和原创知识，恰恰来自正在受到削弱的大学科研体系。",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg"
+      },
+      {
+        "date": "12-30",
+        "source": "技术艺术",
+        "is_en": true,
+        "title": "2026年，消费者为智能设备厂商的成长阵痛埋单",
+        "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+        "summary": "智能冰箱停机、联网喂食器失灵及免费功能转为订阅，暴露硬件一次性销售与长期软件维护之间的商业矛盾。",
+        "detail": "智能硬件行业面临一个尚未解决的商业难题：消费者通常只在购买时支付一次费用，厂商却需要多年承担云服务器、软件更新和安全维护成本。随着设备保有量扩大，一些企业通过取消旧功能、引入订阅收费或压缩维护投入，将持续经营的成本和风险转移给消费者。\n\n2026年9月，三星一次软件更新测试失误导致韩国部分智能冰箱断电，其中一些购入不足一年。此前，Petlibro云服务器故障使部分宠物喂食器未能按时投放食物。厂商原本承诺断网仍可执行计划，事后却承认部分设备离线计时能力有限。气象站厂商AcuRite则将原本免费的数据共享功能纳入订阅服务。\n\n这些案例揭示了智能化的反直觉后果：增加联网功能可能降低产品最基本的可靠性。传统家电的使用寿命主要取决于机械和电子部件，智能设备还取决于厂商的服务器、软件支持及商业模式能否持续。无需联网也能稳定运行，正在重新成为一种具有商业价值的产品优势。",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp"
+      }
+    ]
+  },
+  "archive": {
+    "title": "【睡前消息1036】方大集团证明，东北国企配不上东北人",
+    "date": "2026-07-09",
+    "ep": 1036,
+    "url": "https://github.com/bedtimenews/bedtimenews-archive-contents/blob/main/main/1001-1100/1036.md",
+    "page": "articles/ma_1036.html",
+    "summary": "高调的海航集团，被低调的方大公司收购，已经好几年了。但很少有人解释，方大集团从哪里来，正在往哪里去"
+  }
+}
