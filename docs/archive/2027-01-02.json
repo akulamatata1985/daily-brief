@@ -1,0 +1,323 @@
+{
+  "date": "2027-01-02",
+  "sections": {
+    "一、AI 与科技前沿": [
+      {
+        "date": "01-01",
+        "source": "Sysnote 技术通讯",
+        "is_en": true,
+        "title": "Codex 关闭分析后仍上传本地代码差异，OpenAI 开始批量删除",
+        "url": "https://sysnote.net/news/openai-now-says-deleting-codex-turn-diff-event-data-takes-about-five-days-the-ca",
+        "summary": "OpenAI 已停用 Codex 的误上传功能，并开始批量删除此前收集的本地代码差异，预计约需五天。",
+        "detail": "问题涉及桌面端和 VS Code 扩展：即使关闭使用分析，未提交的代码变更也可能被上传。OpenAI 已停用相关功能，但尚未公布受影响人数，五天是删除预估，不代表已经完成。\n若曾在受影响客户端打开含生产密钥的仓库，先核对密钥存放位置与访问记录，对可能暴露的凭据执行轮换。",
+        "image": "https://sysnote.net/og-image.png"
+      },
+      {
+        "date": "01-01",
+        "source": "Axios 新闻网",
+        "is_en": true,
+        "title": "Claude 网页和桌面端曾误传对话标题，团队与企业版也受影响",
+        "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude",
+        "summary": "Anthropic 确认曾向反欺诈供应商误传对话、项目和产物标题，少数情况下还传送了移动端位置数据。",
+        "detail": "Anthropic 称，网页和桌面端各套餐均受影响，时间最早追溯至二〇二四年六月。完整对话未被共享，但自动生成的标题可能引用提示词；公司正与供应商协作删除相关数据。\n终端版 Claude Code 不在此次标题误传范围内。团队处理敏感项目时，可优先使用经审批的入口，并避免在标题中写入客户名或项目代号。",
+        "image": ""
+      },
+      {
+        "date": "01-01",
+        "source": "Lamplit 实验室",
+        "is_en": true,
+        "title": "回放逾万次代码编辑：文件变动后，整文件覆写最容易静默偏离",
+        "url": "https://blogs.lamplitlabs.com/posts/stale-file-edits-coding-agents-measured/",
+        "summary": "实验回放一万余次真实代码编辑，发现文件版本变化后，整文件覆写最常在不报错的情况下偏离实际合并结果。",
+        "detail": "作者用五个公开仓库的合并历史比较六种写入方式：整文件覆写有百分之九十八点七静默偏离，三方合并为百分之零点六，但约两成操作被拒绝。实验没有运行模型，差异也不等于缺陷。\n用 Codex 或 Claude Code 并行改代码时，优先给每个任务独立工作树；必须共享文件时，写入前校验版本，遇冲突就重读。",
+        "image": "https://blogs.lamplitlabs.com/assets/img/headers/ai/stale-file-edits-coding-agents-measured.webp"
+      },
+      {
+        "date": "12-31",
+        "source": "谷歌官方文档",
+        "is_en": true,
+        "title": "Antigravity CLI 1.6.7 改进命令审批，子代理配额耗尽不再擅自换模型",
+        "url": "https://antigravity.google/docs/changelog/?tab=cli&version=1.6.7",
+        "summary": "谷歌更新 Antigravity 命令行版，让隐藏字符在审批中可见，并停止子代理在配额用尽时自动换模型。",
+        "detail": "新版会把工具审批中的控制字符和不可见字符显示为转义文本，方便看清实际命令；并行任务的子代理耗尽配额后会报告并等待，不再悄悄消耗另一模型的额度。\n代价是批量任务可能停住。升级后可先在测试仓库跑一轮并行任务，保留人工审批，并约定何时换模型、缩减任务或等待额度恢复。",
+        "image": "https://antigravity.google/og/docs/changelog.jpg?v=9a55c7f792"
+      },
+      {
+        "date": "12-31",
+        "source": "SpaceX 超级智能官方博客",
+        "is_en": true,
+        "title": "Grok 5 开放申请测试，综合分接近 GPT-6.3 Astra",
+        "url": "https://spacexsi.com/news/grok-5",
+        "summary": "Grok 5 开放申请测试，面向编程、工程和知识工作，发布表中的综合分仍低于同表的 OpenAI 和 Anthropic 旗舰。",
+        "detail": "官方对比表显示，Grok 5 的综合指数为六十分，低于 Astra 的六十一分和 Opus 5.6 的六十五分，但在特斯拉内部工程评测中领先。测试期接口半价，内部跑分不能代表你的代码库。\n拿到资格后，用同一批历史工单盲测，比较测试通过率、人工返工时间和按原价折算的单任务成本。",
+        "image": "https://spacexsi.com/images/news-covers/cards/grok-5.png"
+      },
+      {
+        "date": "12-31",
+        "source": "River AI 官方博客",
+        "is_en": true,
+        "title": "River-1-Base 开放权重，原生上下文达百万词元",
+        "url": "https://river.ai/river-1-base",
+        "summary": "River AI 发布原生支持百万词元上下文的基础模型，总参数达二点六六万亿，并开放权重供下载。",
+        "detail": "模型每个词元激活五百二十八亿参数，适合评估长代码和长文档任务，但激活参数少不代表权重易部署，基础模型也不能直接当成成熟助手。许可允许商用和微调，但分发衍生模型时须保留品牌名。\n试用时，先比较整库输入与检索后输入，记录跨文件定位准确率、延迟和显存，再决定是否自建。",
+        "image": "https://river.ai/assets/river-1-base-og.jpg?v=4"
+      }
+    ],
+    "二、国内要闻与商业": [
+      {
+        "date": "01-02",
+        "source": "经济日报",
+        "is_en": false,
+        "title": "多家银行发布消费贷贴息细则，合规信用卡分期也可享受",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34837170",
+        "summary": "工行、农行等发布实施细则，符合条件的个人消费贷款和信用卡分期可继续享受最长一年的财政贴息，年化贴息一个百分点。",
+        "detail": "这次落地的是财政金融协同促内需政策的银行执行细则，覆盖符合条件的消费，并非所有贷款或刷卡都能享受。与直接发消费券不同，贴息通过降低借款成本影响家庭的支出决策；能否带来额外消费，还取决于居民的收入预期和借款意愿。",
+        "image": "https://file.thepaper.cn/clt/img/mediaWxSharePic.png"
+      },
+      {
+        "date": "12-31",
+        "source": "新华社",
+        "is_en": false,
+        "title": "首部金融法通过，与银行业监管法、央行法修改同步施行",
+        "url": "https://www1.xinhuanet.com/fortune/20261231/adb817b2da974e478c1316c61b2e055f/c.html",
+        "summary": "全国人大常委会通过金融法、修订银行业监督管理法并修改中国人民银行法，三项立法均于2027年4月1日起施行。",
+        "detail": "金融法为银行、证券、保险等分领域立法确立共同规则；银行业监管延伸至主要股东和实际控制人，央行法则明确货币政策与宏观审慎政策的双支柱地位。监管既要管住单家机构的违规关联交易，也要防范风险通过市场和机构之间的联系扩散。",
+        "image": ""
+      },
+      {
+        "date": "01-01",
+        "source": "澎湃新闻",
+        "is_en": false,
+        "title": "境外债务重组满一年，碧桂园再度暂停偿付",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34832615",
+        "summary": "碧桂园宣布自2026年12月30日起暂停偿付部分境外融资债务，涉及三笔票据、四笔美元贷款和两笔强制可转债。",
+        "detail": "上一轮境外债务重组于2025年12月30日完成。碧桂园称，境外销售未达预期、融资环境仍严峻，有限资金还须保障经营和项目交付。展期能推迟还款，却无法替代销售回款；此次停付还可能触发部分债权人要求提前还款。",
+        "image": "https://imgpai.thepaper.cn/newpai/image/media/1798782283253_iEkMGj_1798782283253.png"
+      },
+      {
+        "date": "12-31",
+        "source": "新京报",
+        "is_en": false,
+        "title": "12月制造业PMI微升至49.5%，生产改善但新订单转弱",
+        "url": "https://www.bjnews.com.cn/detail/1798684617129026.html",
+        "summary": "12月制造业PMI环比微升0.1个百分点至49.5%，仍低于荣枯线，综合PMI产出指数则回升至50.4%。",
+        "detail": "制造业生产指数回升，但新订单与新出口订单指数均较上月下降，出厂价格指数也进一步走低。综合产出重返扩张与制造业景气仍低于荣枯线并不矛盾：生产好转尚未带动订单和价格同步改善，需求能否跟上仍是判断工业景气的关键。",
+        "image": ""
+      },
+      {
+        "date": "12-31",
+        "source": "新华社",
+        "is_en": false,
+        "title": "国务院部署“两重”建设，要求与“十五五”重大工程和“六张网”衔接",
+        "url": "https://cpc.people.com.cn/n1/2026/1231/c64094-40861586.html",
+        "summary": "国务院常务会议部署国家重大战略实施和重点领域安全能力建设，要求统筹重大工程、加快建设与拨款，并带动民间投资。",
+        "detail": "会议要求将项目建设与运营管护统筹起来，同时强化跨部门协调、加快资金拨付。政策考量不只是用公共投资拉动当期需求，也包括让项目在建设期吸纳就业、带动民间资本，并在建成后建立可持续的运营和管护机制。",
+        "image": ""
+      },
+      {
+        "date": "01-01",
+        "source": "新华网",
+        "is_en": false,
+        "title": "美国网联汽车安全法案成法，商务部称将适时公布反制措施",
+        "url": "https://www.xinhuanet.com/20270101/319a3adb56d845ed809cfa70c099f6a0/c.html",
+        "summary": "美国总统签署《2026年网联汽车安全法案》后，中国商务部表示坚决反对，将采取反制措施，具体内容尚未公布。",
+        "detail": "商务部认为，美方做法违反世贸组织最惠国待遇和国民待遇等原则。对车企而言，这类市场准入限制与加征关税不同：成本上升尚可通过定价或降本消化，准入受限则可能迫使企业重估产品和供应链布局。中方反制的范围仍待公布。",
+        "image": ""
+      },
+      {
+        "date": "01-01",
+        "source": "香港01",
+        "is_en": false,
+        "title": "比亚迪全年销量逾460万辆、同比近乎持平，海外增长76.5%",
+        "url": "https://global.hk01.com/%E5%8D%B3%E6%97%B6%E4%B8%AD%E5%9B%BD/60428105/%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%8D%96%E8%BD%A6%E9%80%BE460%E4%B8%87%E8%BE%86%E5%90%8C%E6%AF%94%E6%8C%81%E5%B9%B3-%E6%B5%B7%E5%A4%96%E9%94%80%E9%87%8F%E7%AA%81%E7%A0%B4180%E4%B8%87",
+        "summary": "比亚迪2026年全年销量超过460万辆，与上年基本持平，海外销量首次突破180万辆，同比大增76.5%。",
+        "detail": "总销量几乎不变、海外销量却大幅增长，意味着海外增量主要用于对冲其他市场的销量下滑，而非推动集团总量扩张。销量结构变了，盈利未必同幅改善；评估出海成效，还要看海外售价能否覆盖渠道、售后和本地化投入。",
+        "image": "https://cdn.hk01.com/di/media/images/dw/20261017/1188135022389891072765394.jpeg/p4ytua_HRpN-sxYYAVEaJtbM2XGKFYvlX7OUrl-zlK4?v=w1280r16_9"
+      },
+      {
+        "date": "01-01",
+        "source": "新华社",
+        "is_en": false,
+        "title": "2026年全国电影票房341.1亿元，均价降至近六年最低",
+        "url": "https://www.xinhuanet.com/20270101/d92576477a20442b9277653bdd10ce42/c.html",
+        "summary": "国家电影局公布2026年全国电影票房为341.1亿元、观影人次为8.69亿，平均票价降至39.25元。",
+        "detail": "城市院线全年净增2886块银幕，平均票价却降至2021年以来最低。银幕增加并不直接等于单店收入增长，影院仍要提高上座率和每位观众带来的收入。全国已有16个城市试点把电影与旅游、市集等消费结合，探索票房之外的收入。",
+        "image": ""
+      }
+    ],
+    "三、国际要闻": [
+      {
+        "date": "01-02",
+        "source": "香港01",
+        "is_en": false,
+        "title": "美以恢复对伊朗大规模空袭，以军称伊朗发射导弹反击",
+        "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60428171/%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%8A%E4%BB%A5%E8%BB%8D%E8%AD%89%E5%AF%A6%E5%B0%8D%E4%BC%8A%E6%9C%97%E7%99%BC%E5%8B%95%E6%96%B0%E8%BC%AA%E7%A9%BA%E8%A5%B2-%E4%BC%8A%E6%9C%97%E5%90%91%E4%BB%A5%E6%96%B9%E7%99%BC%E5%B0%84%E5%B0%8E%E5%BD%88-%E6%9C%80%E6%96%B0",
+        "summary": "美以证实对伊朗发动新一轮联合空袭，伊朗媒体报道多地传出爆炸声，以军称伊朗向以色列发射导弹。",
+        "detail": "美以与伊朗的战争始于2026年2月，美伊同年6月一度停火，协议随后破裂。北京时间1月2日，特朗普和以军证实恢复大规模打击，伊朗媒体报道德黑兰等地传出爆炸声。\n以军称已启动拦截，以色列暂停商业航班。战事升级使本已受扰的霍尔木兹海峡航运和能源供应面临更大风险。",
+        "image": "https://cdn.hk01.com/di/media/images/dw/20270102/1215940782926598144165893.jpeg/yndjE6oeSg-aVLEuNMy5qMrTmuN1jOa6Eo1sURKNbFE?v=w1280r16_9"
+      },
+      {
+        "date": "01-01",
+        "source": "卫报",
+        "is_en": true,
+        "title": "俄乌新年停火结束，双方互指违约，乌方称6人死亡",
+        "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+        "summary": "俄乌为期两天的新年停火结束，双方互指对方违反协议，乌方称俄军袭击造成六人死亡、十五人受伤。",
+        "detail": "这是美国斡旋的三轮节日停火中的第二轮。乌军通报南部和东部前线发生袭击，俄国防部则指责乌方多次违约。美国欧洲司令部确认接触线仍有军事活动，但未记录到远程打击。\n俄乌跨年期间各交换了350名被俘军人。下一轮停火暂定1月6日开始，局部交火说明短期休战尚难转化为持久停火。",
+        "image": "https://i.guim.co.uk/img/media/05fdf4a5d6ac25c008aad996bb23106f12f0af5d/295_30_1243_994/master/1243.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=39fbef371dda06e457148c39dbd9c0c3"
+      },
+      {
+        "date": "01-01",
+        "source": "法国《世界报》",
+        "is_en": true,
+        "title": "欧盟对俄罗斯液化天然气禁令扩至长期合同",
+        "url": "https://www.lemonde.fr/en/economy/article/2027/01/01/eu-bans-russian-lng-posing-major-challenges-for-both-europe-and-russia_6814513_20.html",
+        "summary": "欧盟从元旦起将俄产液化天然气进口禁令扩大至长期合同，俄方失去就近销路，欧洲买家须寻找替代货源。",
+        "detail": "欧盟在俄乌战争爆发后逐步降低对俄能源依赖。1月1日起，此前仍可履行的长期液化天然气合同也纳入禁令，管道气则按另一时间表退出。\n欧洲已增加美国等地的供应，但仍可能为争取现货而提高报价。俄罗斯若把原输往欧洲的货物改销亚洲，面临航程拉长和买家难以迅速补位的问题。",
+        "image": "https://img.lemde.fr/2026/12/23/0/76/5328/3552/1440/960/60/0/d17bddd_upload-1-hewxhbk266ae-afp-20230425-33dt9ac-v1-highres-croatiaeconomygasukrainerussia.jpg"
+      },
+      {
+        "date": "01-01",
+        "source": "卫报",
+        "is_en": true,
+        "title": "英国启动碳边境调节机制，首批覆盖钢铁等五个行业",
+        "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+        "summary": "英国元旦启动碳边境调节机制，首批涵盖钢铁、铝、水泥、化肥和氢，进口商首年须留存记录，首次缴款在明年五月底。",
+        "detail": "英国本土生产商已承担碳排放成本，新规旨在缩小它们与来自碳约束较宽松地区的进口商品之间的成本差距，减少企业为规避碳成本而外迁的动机。\n机制从1月1日起生效，首次缴款安排在2028年5月底。英国行业组织认为新规有助公平竞争，印度气候政策人士则担心小型出口商更难承担合规成本。",
+        "image": "https://i.guim.co.uk/img/media/990c6efcbd756384530aa2d46fdff72bd1edc1b7/960_0_4566_3656/master/4566.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=49149da37d7531452d3964c1f93a0463"
+      },
+      {
+        "date": "12-31",
+        "source": "阿克西奥斯新闻网",
+        "is_en": true,
+        "title": "美国拟将加拿大乘用车关税从25%提高至35%",
+        "url": "https://www.axios.com/2026/12/31/trump-trade-canada-autos",
+        "summary": "白宫宣布将加拿大乘用车关税从25%提高至35%，关键汽车零部件也适用新税率，确切生效日尚未公布。",
+        "detail": "美加贸易谈判曾在夏季破裂，随后恢复。特朗普签署公告，税率低于他此前威胁的50%，将在美国商务部发布正式通知后一周内生效。\n符合《美墨加协定》优惠条件的车辆和零件，只对其中非美国成分征税。加拿大总理卡尼警告此举会伤及北美汽车业，同时表示仍愿继续谈判。",
+        "image": ""
+      },
+      {
+        "date": "12-31",
+        "source": "美联社",
+        "is_en": true,
+        "title": "美国对进口精炼铜加征15%关税，铜价应声上扬",
+        "url": "https://apnews.com/article/copper-tariffs-trump-88066bd6a635b91e5f14e7f0351b4995",
+        "summary": "美国自元旦起对进口精炼铜征收15%关税，并定于2028年元旦将税率提高至30%，消息推升欧美铜价。",
+        "detail": "美国此前已对半成品铜加征关税，进口商转而增加精炼铜采购，推高了美国库存。白宫称新税旨在降低进口依赖、扩大本土产量，但新增冶炼产能需要数年。\n消息公布后，纽约和伦敦铜期货均上涨。现有库存或缓冲短期冲击，但贸易流向可能先于产能调整，建筑、电网和数据中心也面临成本上升压力。",
+        "image": ""
+      }
+    ],
+    "四、足球头条": [
+      {
+        "date": "01-01",
+        "source": "海湾时报",
+        "is_en": true,
+        "title": "阿森纳客场2比1逆转富勒姆，英超领先优势扩大至6分",
+        "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2027/01/01/sport-20270101-1-1798752418.pdf?ts=1798752418#page=4",
+        "summary": "阿森纳客场2比1逆转富勒姆，因卡皮耶扳平、措利斯打进制胜球，枪手积41分，领先第二名曼城6分。",
+        "detail": "英超第18轮，巴锡第12分钟为富勒姆首开纪录，因卡皮耶第20分钟扳平。第41分钟，拉亚手抛球发动反击，哈弗茨横传助攻措利斯破门。阿森纳拿到3分，以41分领跑；曼城本轮战平埃弗顿后积35分，双方差距由4分扩大到6分。",
+        "image": ""
+      },
+      {
+        "date": "12-31",
+        "source": "利物浦官网",
+        "is_en": true,
+        "title": "利物浦客场5比2逆转十人维拉，积33分重返前四",
+        "url": "https://www.liverpoolfc.com/news/aston-villa-liverpool-premier-league-highlights-full-match",
+        "summary": "利物浦在两球落后的情况下客场5比2逆转阿斯顿维拉，维尔茨贡献一球两助攻，红军拿到3分重返英超前四。",
+        "detail": "保·托雷斯与点球破门的麦金为维拉取得两球优势，明斯第40分钟被罚下。尼奥尼半场补时扳回一球，麦卡利斯特扳平，基耶萨替补登场后首次触球便反超，库马斯与维尔茨随后扩大比分。利物浦积33分升至第四，维拉跌至第八。",
+        "image": "https://images.ctfassets.net/rm6ms1yxue4m/5FlTerKVvjmiRxYYqn1YF8/13d045b3e2b63f62ebca7fea539d481e/Villa_highlights_-_30.12.2026.jpg?w=1200&h=630&fit=crop&f=face"
+      },
+      {
+        "date": "12-31",
+        "source": "切尔西官网",
+        "is_en": true,
+        "title": "凯塞多梅开二度，切尔西客场4比0胜伊普斯维奇",
+        "url": "https://www.chelseafc.com/en/news/article/gusto-delighted-for-chelsea-academy-debutant-ezenwata-after-ipswich-win",
+        "summary": "切尔西客场4比0击败伊普斯维奇，凯塞多两次利用定位球机会破门，蓝军拿到3分后升至英超第七。",
+        "detail": "凯塞多第37分钟头球首开纪录，第50分钟凌空抽射再下一城。摩根·罗杰斯第79分钟远射得分，替补登场的若昂·佩德罗第83分钟头球锁定比分。切尔西连赢两轮后积29分升至第七，距第四名利物浦还有4分，伊普斯维奇继续垫底。",
+        "image": "https://res.cloudinary.com/chelsea-production/image/upload/c_fit,h_630,w_1200/v1/editorial/news/2026/12/31/GettyImages-2312320997"
+      },
+      {
+        "date": "12-31",
+        "source": "皇家马德里官网",
+        "is_en": false,
+        "title": "皇马官方：恩德里克左脚第一跖骨基底部骨折，将接受手术",
+        "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/partes-medicos/parte-medico-de-endrick-31-12-2026",
+        "summary": "皇家马德里确认，巴西前锋恩德里克左脚第一跖骨基底部骨折，未来几天将接受手术，俱乐部未公布复出时间。",
+        "detail": "皇马医疗团队12月31日为恩德里克完成检查，确认骨折位于左脚第一跖骨基底部。俱乐部表示他将在未来几天接受手术，未公布具体手术日期或预计缺阵时长。皇马新年首战是北京时间1月3日23时15分主场迎战赫塔费。",
+        "image": "https://assets.realmadrid.com/is/image/realmadrid/ND_ENDRICK_DB15654?wid=1200&hei=675"
+      },
+      {
+        "date": "01-01",
+        "source": "巴塞罗那官网",
+        "is_en": true,
+        "title": "巴萨客战西班牙人开启新年，埃里克·加西亚缺席赛前训练",
+        "url": "https://www.fcbarcelona.com/en/news/4629976/first-training-session-of-the-year-with-the-derby-on-the-horizon/amp",
+        "summary": "西甲领头羊巴萨将在北京时间1月3日凌晨客战西班牙人，后卫埃里克·加西亚缺席了球队新年首次训练。",
+        "detail": "巴塞罗那德比定于北京时间1月3日4时在西班牙人的主场RCDE球场开球。弗里克率队在1月1日恢复训练，埃里克·加西亚是唯一缺席的一线队球员，俱乐部未在训练通报中说明缺席原因。巴萨将在这场德比中迎来冬歇后的首场正式比赛。",
+        "image": ""
+      },
+      {
+        "date": "01-01",
+        "source": "曼联官网",
+        "is_en": true,
+        "title": "曼联今晚客战布赖顿，库尼亚恢复单独训练",
+        "url": "https://www.manutd.com/en/news/team-news-for-uniteds-trip-to-brighton-jan-2027",
+        "summary": "曼联将于北京时间1月2日晚客战布赖顿，波切蒂诺确认库尼亚已恢复单独训练，但尚未归队合练。",
+        "detail": "比赛定于北京时间1月2日20时30分开球，曼联将争取英超三连胜。库尼亚因病和轻伤缺席此前两轮，波切蒂诺未给出复出日期。芒特因对阵诺丁汉森林时受伤将缺阵数周，安德雷·桑托斯则因累计五张黄牌停赛一场。",
+        "image": ""
+      },
+      {
+        "date": "01-01",
+        "source": "AC米兰官网",
+        "is_en": true,
+        "title": "AC米兰新年首战客场对蒙扎，1月将踢三项赛事共9场",
+        "url": "https://www.acmilan.com/en/news/articles/agenda/2027-01-01/january-the-new-year-kicks-into-gear",
+        "summary": "AC米兰将于北京时间1月3日凌晨客战蒙扎，开启新年首场意甲比赛，球队1月将在三项赛事中出战9场。",
+        "detail": "意甲第17轮，米兰将在北京时间1月3日3时45分作客蒙扎。随后球队将主场迎战佛罗伦萨、客场对阵罗马，还将在意大利杯十六强赛再次碰到蒙扎。1月另有两场欧联杯联赛阶段比赛，对手是索菲亚列夫斯基和亚拉拉特亚美尼亚。",
+        "image": ""
+      },
+      {
+        "date": "01-01",
+        "source": "曼城官网",
+        "is_en": true,
+        "title": "曼城新年首战主场迎热刺，赛前落后榜首6分",
+        "url": "https://www.mancity.com/news/mens/tottenham-hotspur-opta-analysis-january-2027-63934419",
+        "summary": "曼城将在北京时间1月5日前迎来新年首战，坐镇伊蒂哈德球场对阵热刺，本轮开始前积35分暂列英超第二。",
+        "detail": "本场英超第19轮比赛将于北京时间1月5日前的1月5日零时之前举行，准确开球时间为1月5日前一日零时30分。曼城前18轮拿到35分，落后榜首阿森纳6分；热刺积24分排第12，近六轮仅胜一场，但最近两次联赛作客伊蒂哈德均取胜。",
+        "image": "https://www.mancity.com/meta/media/g4tic1t2/spurs-opta-cele.jpg"
+      }
+    ],
+    "五、深度长文": [
+      {
+        "date": "12-31",
+        "source": "财新周刊",
+        "is_en": false,
+        "title": "门槛上的世界经济",
+        "url": "https://weekly.caixin.com/2026-12-31/102520795.html",
+        "summary": "能源危机与人工智能投资繁荣同时重塑全球经济，产业链位置正在决定不同经济体分享增长或承担成本的程度。",
+        "detail": "2026年世界经济受到两股方向相反的力量牵引：中东军事冲突推高能源成本，人工智能资本开支激增却为部分经济体创造了新的出口需求。财新将能源冲击、贸易分化、关税壁垒与利率周期放在同一框架下，解释为什么全球经济的总体表现越来越难以代表具体行业和国家的真实处境。\n\n2月28日爆发的美以伊冲突演变为持久战，霍尔木兹海峡出现历史性断航，冲击迅速从原油传导至成品油和化工衍生品市场，一度令人担忧上世纪70年代的石油危机会重演。与此同时，人工智能基础设施建设带动相关产品跨境贸易，进入这条产业链的经济体获得额外增长动力。\n\n反直觉之处在于，出口繁荣与经济承压完全可以同时发生。人工智能投资形成的需求高度集中，能源涨价带来的成本却广泛分布。判断2027年的经济前景，除了观察全球增长率，更应区分哪些经济体能够获得技术投资订单，哪些经济体主要承担能源进口、贸易壁垒和融资成本上升的压力。",
+        "image": "https://img.caixin.com/2027-01-01/179876223903336_560_373.jpg"
+      },
+      {
+        "date": "12-31",
+        "source": "财新网",
+        "is_en": false,
+        "title": "2026年A股：从暴涨到暴跌、从科技转向红利",
+        "url": "https://finance.caixin.com/2026-12-31/102521251.html",
+        "summary": "2026年A股经历剧烈的估值与风格逆转，逾八成个股全年收跌，上证红利指数却逆势上涨12.05%。",
+        "detail": "财新复盘2026年A股行情，最值得关注的并非上证指数全年下跌9.02%，而是这一数字掩盖了市场内部截然不同的资产定价。年初沪指从接近4000点起步，5月14日升至4258.86点，创近11年新高；随后持续回落，11月26日触及3455.04点，年底收于3610.97点。\n\n不同指数之间的收益差距更加惊人。深证成指全年下跌22.38%，创业板指下跌30.47%，北证50跌幅达到46.04%，科创50则下跌7.87%。与之形成鲜明对照的是，上证红利上涨12.05%，中证红利上涨2.46%。上证红利与北证50的年度表现相差58.09个百分点。\n\n反直觉之处在于，同一市场既能出现接近十一年高点的行情，也能以超过八成股票下跌收场。下半年去杠杆过程中，科技成长与现金分红资产的相对表现发生逆转。仅凭大盘点位判断市场冷暖，容易低估多数投资者经历的实际回撤，也容易忽略不同企业现金流确定性在风险偏好下降时的定价差异。",
+        "image": "https://img.caixin.com/2026-12-31/179872713182138_560_373.jpg"
+      }
+    ]
+  },
+  "archive": {
+    "title": "【睡前消息1035】韩国+尼日利亚 摸中国石头过河",
+    "date": "2026-07-09",
+    "ep": 1035,
+    "url": "https://github.com/bedtimenews/bedtimenews-archive-contents/blob/main/main/1001-1100/1035.md",
+    "page": "articles/ma_1035.html",
+    "summary": "韩国行政区划改革，尼日利亚货币改革，都让我们看到了当代中国的影子。"
+  }
+}
